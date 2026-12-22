@@ -1,0 +1,14 @@
+{
+  "item.create_computercraft_integration.integrated_circuit": "Integrated Circuit",
+  "item.cc_better_recipes.integrated_circuit": "Integrated Circuit",
+  "item.ccbr.integrated_circuit": "Integrated Circuit",
+  "item.create_computercraft_integration.basic_integrated_circuit": "Basic Integrated Circuit",
+  "item.ccbr.lapis_sheet": "Lapis Sheet",
+  "item.create_cc.lapis_sheet": "Lapis Sheet",
+  "item.create_cc.basic_integrated_circuit": "Basic Integrated Circuit",
+  "item.ccbr.basic_integrated_circuit": "Basic Integrated Circuit",
+  "item.cc_better_recipes.lapis_sheet": "Lapis Sheet",
+  "item.create_computercraft_integration.lapis_sheet": "Lapis Sheet",
+  "item.cc_better_recipes.basic_integrated_circuit": "Basic Integrated Circuit",
+  "item.create_cc.integrated_circuit": "Integrated Circuit"
+}

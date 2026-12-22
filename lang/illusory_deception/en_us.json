@@ -1,0 +1,10 @@
+{
+  "entity.illusory_deception.fake_wandering_trader": "Wandering trader",
+  "item.illusory_deception.fake_wandering_trader_spawn_egg": "Wandering trader Spawn Egg",
+  "entity.illusory_deception.illusioner_raider": "Illusioner",
+  "item.illusory_deception.illusioner_raider_spawn_egg": "Illusioner Spawn Egg",
+  "entity.illusory_deception.fake_llama": "Trader llama",
+  "item.illusory_deception.fake_llama_spawn_egg": "Trader llama Spawn Egg",
+  "subtitles.illusioner_trick": "Illusioner trick",
+  "entity.illusory_deception.fake_llama_spawner": "Fake Llama Spawner"
+}

@@ -1,0 +1,16 @@
+# Registry dump
+# Registry: neoforge:entity_data_serializers
+# Minecraft: 1.21.1
+# Entries: 10
+# Generated: 2026-12-22T17:08:22.2784663-05:00
+
+cataclysm:optional_vec_3 raw_id=0 class=net.minecraft.network.syncher.EntityDataSerializer$$Lambda/0x000001cb89e64ae0
+create:carriage_data raw_id=7 class=com.simibubi.create.content.trains.entity.CarriageSyncDataSerializer
+immersive_paintings:resource raw_id=9 class=net.minecraft.network.syncher.EntityDataSerializer$$Lambda/0x000001cb89e64ae0
+minecraft:copper_golem_state raw_id=2 class=net.minecraft.network.syncher.EntityDataSerializer$$Lambda/0x000001cb89e64ae0
+minecraft:dye_color raw_id=3 class=net.minecraft.network.syncher.EntityDataSerializer$$Lambda/0x000001cb89e64ae0
+minecraft:weathering_copper_state raw_id=1 class=net.minecraft.network.syncher.EntityDataSerializer$$Lambda/0x000001cb89e64ae0
+moonlight:wood_type raw_id=8 class=net.minecraft.network.syncher.EntityDataSerializer$$Lambda/0x000001cb89e64ae0
+simulated:vec3 raw_id=6 class=dev.simulated_team.simulated.index.SimEntityDataSerializers$1
+the_beyond:movement_data raw_id=4 class=com.thebeyond.common.registry.BeyondEntityDataSerializers$1
+the_beyond:target raw_id=5 class=com.thebeyond.common.registry.BeyondEntityDataSerializers$2

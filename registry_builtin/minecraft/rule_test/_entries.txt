@@ -1,0 +1,17 @@
+# Registry dump
+# Registry: minecraft:rule_test
+# Minecraft: 1.21.1
+# Entries: 11
+# Generated: 2026-12-22T17:08:21.8241264-05:00
+
+integrated_api:matter_phase_rule_test raw_id=6 class=com.craisinlord.integrated_api.modinit.IAPredicates$$Lambda/0x000001cb8d5147a8
+kubejs:all_match raw_id=9 class=dev.latvian.mods.kubejs.level.ruletest.KubeJSRuleTests$$Lambda/0x000001cb8caa0d50
+kubejs:always_false raw_id=8 class=dev.latvian.mods.kubejs.level.ruletest.KubeJSRuleTests$$Lambda/0x000001cb8caa0d50
+kubejs:any_match raw_id=10 class=dev.latvian.mods.kubejs.level.ruletest.KubeJSRuleTests$$Lambda/0x000001cb8caa0d50
+kubejs:invert raw_id=7 class=dev.latvian.mods.kubejs.level.ruletest.KubeJSRuleTests$$Lambda/0x000001cb8caa0d50
+minecraft:always_true raw_id=0 class=net.minecraft.world.level.levelgen.structure.templatesystem.RuleTestType$$Lambda/0x000001cb89eb7488
+minecraft:block_match raw_id=1 class=net.minecraft.world.level.levelgen.structure.templatesystem.RuleTestType$$Lambda/0x000001cb89eb7488
+minecraft:blockstate_match raw_id=2 class=net.minecraft.world.level.levelgen.structure.templatesystem.RuleTestType$$Lambda/0x000001cb89eb7488
+minecraft:random_block_match raw_id=4 class=net.minecraft.world.level.levelgen.structure.templatesystem.RuleTestType$$Lambda/0x000001cb89eb7488
+minecraft:random_blockstate_match raw_id=5 class=net.minecraft.world.level.levelgen.structure.templatesystem.RuleTestType$$Lambda/0x000001cb89eb7488
+minecraft:tag_match raw_id=3 class=net.minecraft.world.level.levelgen.structure.templatesystem.RuleTestType$$Lambda/0x000001cb89eb7488

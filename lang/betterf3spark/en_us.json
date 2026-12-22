@@ -1,0 +1,11 @@
+{
+  "text.betterf3.module.spark": "Spark",
+  "text.betterf3.line.spark_tps": "TPS (5s, 10s, 1m, 5m, 15m)",
+  "text.betterf3.line.spark_mspt": "MSPT",
+  "text.betterf3.line.spark_cpu": "CPU",
+  "text.betterf3.line.spark_gc_young": "GC Young",
+  "text.betterf3.line.spark_gc_full": "GC Full",
+  "text.betterf3.line.spark_gc_concurrent": "GC Concurrent",
+  "text.betterf3.value.spark_server_missing": "Better Spark Addon not installed on server",
+  "text.betterf3.value.spark_server_not_responding": "Server not responding"
+}

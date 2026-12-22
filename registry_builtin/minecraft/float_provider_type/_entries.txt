@@ -1,0 +1,10 @@
+# Registry dump
+# Registry: minecraft:float_provider_type
+# Minecraft: 1.21.1
+# Entries: 4
+# Generated: 2026-12-22T17:08:21.4852542-05:00
+
+minecraft:clamped_normal raw_id=2 class=net.minecraft.util.valueproviders.FloatProviderType$$Lambda/0x000001cb89f8c690
+minecraft:constant raw_id=0 class=net.minecraft.util.valueproviders.FloatProviderType$$Lambda/0x000001cb89f8c690
+minecraft:trapezoid raw_id=3 class=net.minecraft.util.valueproviders.FloatProviderType$$Lambda/0x000001cb89f8c690
+minecraft:uniform raw_id=1 class=net.minecraft.util.valueproviders.FloatProviderType$$Lambda/0x000001cb89f8c690

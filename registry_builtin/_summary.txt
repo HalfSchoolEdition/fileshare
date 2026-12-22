@@ -1,0 +1,7 @@
+# Built-in registry dump summary
+# Mod ID: registry_dumper_3000
+# Minecraft: 1.21.1
+# Generated: 2026-12-22T17:08:22.5518247-05:00
+
+# Registries written: 154
+# Total entries written (sum): 28963

@@ -1,0 +1,24 @@
+{
+    "enchantment.notenoughtrials.daredevil":"悍勇爆破", 
+    "enchantment.notenoughtrials.daredevil.desc": "若用重击命中对手，会引发爆炸并对其造成巨额伤害，但自身也会根据与爆炸中心的距离而受到相应伤害。",
+
+    "enchantment.notenoughtrials.equity":"平均势力",
+    "enchantment.notenoughtrials.equity.desc": "在攻击持剑的实体时，斧头会模仿火焰附加 II 和击退 II 的效果，同时附带小幅伤害提升。",
+    
+    "enchantment.notenoughtrials.razor_tip":"利刃尖端",
+    "enchantment.notenoughtrials.razor_tip.desc": "若在矛的攻击范围最远端命中目标，将造成双倍伤害。",
+    
+    "enchantment.notenoughtrials.storm_front":"风暴前线",
+    "enchantment.notenoughtrials.storm_front.desc": "投掷撞击时释放风弹爆炸。可作为可再生风弹使用，但落地时会承受摔落伤害。",
+
+    "enchantment.notenoughtrials.sturdy_legs": "铁腿",
+    "enchantment.notenoughtrials.sturdy_legs.desc": "抵消针对腿部的小却烦人的伤源。包括来自蠹虫，仙人掌和小型岩浆怪的伤害。",
+
+    "filled_map.notenoughtrials.vertical_trial_chambers": "深层试炼探险家地图",
+    "filled_map.notenoughtrials.trial_safehouse": "试炼安全屋寻回地图",
+
+    "item.notenoughtrials.secret_key_single": "密钥 甲",
+    "item.notenoughtrials.ominous_secret_key_single": "不祥密钥 甲",
+    "item.notenoughtrials.secret_key_multiple": "密钥 乙",
+    "item.notenoughtrials.ominous_secret_key_multiple": "不祥密钥 乙"
+}

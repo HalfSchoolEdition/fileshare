@@ -1,0 +1,12 @@
+# Registry dump
+# Registry: minecraft:rule_block_entity_modifier
+# Minecraft: 1.21.1
+# Entries: 6
+# Generated: 2026-12-22T17:08:21.8142252-05:00
+
+lithostitched:apply_all raw_id=4 class=dev.worldgen.lithostitched.worldgen.blockentitymodifier.ApplyAll$$Lambda/0x000001cb8bebe2d8
+lithostitched:apply_random raw_id=5 class=dev.worldgen.lithostitched.worldgen.blockentitymodifier.ApplyRandom$$Lambda/0x000001cb8bec8d60
+minecraft:append_loot raw_id=3 class=net.minecraft.world.level.levelgen.structure.templatesystem.rule.blockentity.RuleBlockEntityModifierType$$Lambda/0x000001cb89ebac00
+minecraft:append_static raw_id=2 class=net.minecraft.world.level.levelgen.structure.templatesystem.rule.blockentity.RuleBlockEntityModifierType$$Lambda/0x000001cb89ebac00
+minecraft:clear raw_id=0 class=net.minecraft.world.level.levelgen.structure.templatesystem.rule.blockentity.RuleBlockEntityModifierType$$Lambda/0x000001cb89ebac00
+minecraft:passthrough raw_id=1 class=net.minecraft.world.level.levelgen.structure.templatesystem.rule.blockentity.RuleBlockEntityModifierType$$Lambda/0x000001cb89ebac00

@@ -1,0 +1,12 @@
+# Registry dump
+# Registry: simulated:property_tooltip
+# Minecraft: 1.21.1
+# Entries: 6
+# Generated: 2026-12-22T17:08:22.3836761-05:00
+
+simulated:airtight raw_id=4 class=dev.simulated_team.simulated.client.BlockPropertiesTooltip$Entry
+simulated:floating raw_id=5 class=dev.simulated_team.simulated.client.BlockPropertiesTooltip$Entry
+simulated:fragile raw_id=3 class=dev.simulated_team.simulated.client.BlockPropertiesTooltip$Entry
+simulated:friction raw_id=1 class=dev.simulated_team.simulated.client.BlockPropertiesTooltip$Entry
+simulated:mass raw_id=0 class=dev.simulated_team.simulated.client.BlockPropertiesTooltip$Entry
+simulated:restitution raw_id=2 class=dev.simulated_team.simulated.client.BlockPropertiesTooltip$Entry

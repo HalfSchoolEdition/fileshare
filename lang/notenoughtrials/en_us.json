@@ -1,0 +1,27 @@
+{
+    "enchantment.notenoughtrials.daredevil":"Daredevil",
+    "enchantment.notenoughtrials.equity":"Equity",
+    "enchantment.notenoughtrials.razor_tip":"Razor Tip",
+    "enchantment.notenoughtrials.storm_front":"Storm Front",
+    "enchantment.notenoughtrials.sturdy_legs":"Sturdy Legs",
+
+    "enchantment.notenoughtrials.daredevil.desc": "Sets off an explosion on the opponent if hit with a smash attack to deal massive damage, but also damages the user depending on how close they are.",
+    "enchantment.notenoughtrials.razor_tip.desc": "Spears deal 2x damage if a hit is landed right at the tip of the attacker's attack range.",
+    "enchantment.notenoughtrials.equity.desc": "Axes mimic Flame II and Knockback II (along with a small damage increase) when attacking an entity holding a sword.",
+    "enchantment.notenoughtrials.storm_front.desc": "Releases a wind charge explosion when thrown at anything. Acts as a renewable wind charge but with fall damage.",
+    "enchantment.notenoughtrials.sturdy_legs.desc": "Negates many small and annoying damage sources localized at your legs. Includes silverfish, cacti and small magma cubes.",
+
+    "notenoughtrials.tip.chiseled_copper": "Every block of chiseled copper inside trial chambers will activate something when scraped.",
+    "notenoughtrials.tip.chamber_count": "All standard trial chambers contain seven chambers and a boss chamber.",
+    "notenoughtrials.tip.boss_reward": "Completing a boss chamber will award you with either a trident on standard difficulty or a heavy core on ominous difficulty.",
+    "notenoughtrials.tip.vault_category": "Vaults are split between armor, valuables and weapons.",
+    "notenoughtrials.tip.vault_luck": "Vaults give much better loot after drinking a luck potion!",
+
+    "filled_map.notenoughtrials.vertical_trial_chambers": "Trial Depths Explorer Map",
+    "filled_map.notenoughtrials.trial_safehouse": "Trial Safehouse Recovery Map",
+
+    "item.notenoughtrials.secret_key_single": "Secret Key A",
+    "item.notenoughtrials.ominous_secret_key_single": "Ominous Secret Key A",
+    "item.notenoughtrials.secret_key_multiple": "Secret Key B",
+    "item.notenoughtrials.ominous_secret_key_multiple": "Ominous Secret Key B"
+}

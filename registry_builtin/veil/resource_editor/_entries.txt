@@ -1,0 +1,12 @@
+# Registry dump
+# Registry: veil:resource_editor
+# Minecraft: 1.21.1
+# Entries: 6
+# Generated: 2026-12-22T17:08:22.5146943-05:00
+
+veil:block_model raw_id=1 class=foundry.veil.api.client.registry.VeilResourceEditorRegistry$$Lambda/0x000001cb8d6ee358
+veil:flare_effect raw_id=4 class=foundry.veil.api.client.registry.VeilResourceEditorRegistry$$Lambda/0x000001cb8d6efc80
+veil:flare_shell raw_id=3 class=foundry.veil.api.client.registry.VeilResourceEditorRegistry$$Lambda/0x000001cb8d6ef298
+veil:framebuffer raw_id=2 class=foundry.veil.api.client.registry.VeilResourceEditorRegistry$$Lambda/0x000001cb8d6eeaf8
+veil:override raw_id=5 class=foundry.veil.api.client.registry.VeilResourceEditorRegistry$$Lambda/0x000001cb8d6f02c0
+veil:text raw_id=0 class=foundry.veil.api.client.registry.VeilResourceEditorRegistry$$Lambda/0x000001cb8d6edbb8

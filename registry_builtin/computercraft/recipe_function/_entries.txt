@@ -1,0 +1,7 @@
+# Registry dump
+# Registry: computercraft:recipe_function
+# Minecraft: 1.21.1
+# Entries: 1
+# Generated: 2026-12-22T17:08:21.1637975-05:00
+
+computercraft:copy_components raw_id=0 class=dan200.computercraft.shared.recipe.function.RecipeFunction$Type

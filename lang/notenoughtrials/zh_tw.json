@@ -1,0 +1,20 @@
+{
+    "enchantment.notenoughtrials.daredevil":"悍勇爆破", 
+    "enchantment.notenoughtrials.daredevil.desc": "若用重击命中对手，会引发爆炸并对其造成巨额伤害，但自身也会根据与爆炸中心的距离而受到相应伤害。",
+
+    "enchantment.notenoughtrials.equity":"平均势力",
+    "enchantment.notenoughtrials.equity.desc": "在攻击持剑的实体时，斧头会模仿火焰附加 II 和击退 II 的效果，同时附带小幅伤害提升。",
+    
+    "enchantment.notenoughtrials.razor_tip":"利刃尖端",
+    "enchantment.notenoughtrials.razor_tip.desc": "若在矛的攻击范围最远端命中目标，将造成双倍伤害。",
+    
+    "enchantment.notenoughtrials.storm_front":"风暴前线",
+    "enchantment.notenoughtrials.storm_front.desc": "投掷撞击时释放风弹爆炸。可作为可再生风弹使用，但落地时会承受摔落伤害。",
+
+    "filled_map.notenoughtrials.vertical_trial_chambers": "深層試煉探險家地圖",
+
+    "item.notenoughtrials.secret_key_single": "密鑰 甲",
+    "item.notenoughtrials.ominous_secret_key_single": "不詳密鑰 甲",
+    "item.notenoughtrials.secret_key_multiple": "密鑰 乙",
+    "item.notenoughtrials.ominous_secret_key_multiple": "不詳密鑰 乙"
+}

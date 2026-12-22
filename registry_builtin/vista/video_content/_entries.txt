@@ -1,0 +1,11 @@
+# Registry dump
+# Registry: vista:video_content
+# Minecraft: 1.21.1
+# Entries: 5
+# Generated: 2026-12-22T17:08:22.5354582-05:00
+
+vista:cassette raw_id=3 class=com.mojang.serialization.MapCodec$2
+vista:live raw_id=2 class=com.mojang.serialization.MapCodec$2
+vista:noise raw_id=1 class=com.mojang.serialization.MapCodec$2
+vista:none raw_id=0 class=com.mojang.serialization.MapCodec$2
+vista:pictures raw_id=4 class=com.mojang.serialization.MapCodec$2

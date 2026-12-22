@@ -1,0 +1,8 @@
+# Registry dump
+# Registry: neoforge:synced_attachment_types
+# Minecraft: 1.21.1
+# Entries: 2
+# Generated: 2026-12-22T17:08:22.3442558-05:00
+
+livingwind:mob_balloons raw_id=0 class=net.neoforged.neoforge.attachment.AttachmentType
+supplementaries:slimed_data raw_id=1 class=net.neoforged.neoforge.attachment.AttachmentType

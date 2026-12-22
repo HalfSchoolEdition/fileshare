@@ -1,0 +1,11 @@
+# Raw resource rule dump summary
+# Mod ID: registry_dumper_3000
+# Minecraft: 1.21.1
+# Generated: 2026-12-22T17:08:40.7784067-05:00
+
+# Rule name: Lang
+# Side: assets/client
+# Source prefix: lang
+# Files written: 2213
+# Stack files written (optional): 0
+# Path collisions observed: 1

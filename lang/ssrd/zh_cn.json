@@ -1,0 +1,8 @@
+{
+    "ssrd.options.physics_render_distance.name": "子层级渲染距离",
+    "ssrd.options.physics_render_distance.tooltip": "设置子层级渲染的最大距离（以区块为单位）。此滑块的最大值取决于你的 Distant Horizons 或 Voxy LOD 渲染距离，并受服务器 ssrdMaxRenderDistance 上限的限制。",
+    "ssrd.config.physics_render_distance": "子场景距离",
+    "ssrd.config.min_physics_render_distance": "最小子场景距离",
+    "ssrd.config.max_physics_render_distance": "最大子场景距离",
+    "ssrd.screen.config.title": "SSRD 渲染设置"
+}

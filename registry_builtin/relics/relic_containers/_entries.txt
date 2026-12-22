@@ -1,0 +1,9 @@
+# Registry dump
+# Registry: relics:relic_containers
+# Minecraft: 1.21.1
+# Entries: 3
+# Generated: 2026-12-22T17:08:22.3525217-05:00
+
+relics:curios raw_id=0 class=it.hurts.sskirillss.relics.relic_containers.CuriosRelicContainer
+relics:hands raw_id=2 class=it.hurts.sskirillss.relics.relic_containers.HandRelicContainer
+relics:inventory raw_id=1 class=it.hurts.sskirillss.relics.relic_containers.InventoryRelicContainer

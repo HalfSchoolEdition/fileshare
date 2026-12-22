@@ -1,0 +1,22 @@
+{
+  "itemGroup.ironsable.spells": "Sorts d'Ironsable",
+  "spell.ironsable.maelstrom": "Maelström",
+  "spell.ironsable.maelstrom.guide": "Le reflet de Rafale : là où Rafale chasse tout devant vous, Maelström attire tout à vous, créatures comme structures assemblées. La portée augmente avec le niveau.",
+  "spell.ironsable.tempests_grasp": "Étreinte de la tempête",
+  "spell.ironsable.tempests_grasp.guide": "Lève une tornade sur une structure ou une créature lointaine et la tire vers vous tant que vous canalisez. Visez un peu à côté du centre pour faire tourner une coque. La portée et la traction augmentent avec le niveau.",
+  "spell.ironsable.gyroscopic_spin": "Rotation gyroscopique",
+  "spell.ironsable.gyroscopic_spin.guide": "Canalisez pour faire tourner une structure assemblée sur son axe vertical sans la déplacer d'un pouce : plus vous tenez, plus elle tourne vite. Visez d'un côté ou de l'autre du centre de la coque pour choisir le sens. La portée et le couple augmentent avec le niveau.",
+  "spell.ironsable.downburst": "Rafale descendante",
+  "spell.ironsable.downburst.guide": "Se charge un instant en marquant au sol l'endroit de l'impact, puis plaque vers le bas toutes les structures assemblées de cette zone, même celle qui plane hors de portée. Ce qui vous appartient n'est pas épargné. La portée, le rayon et la force augmentent avec le niveau.",
+  "spell.ironsable.stasis_lock": "Stase",
+  "spell.ironsable.stasis_lock.guide": "Canalisez pour saisir la structure que vous regardez : elle perd toute vitesse et toute rotation en une fraction de seconde et reste figée sur place, gravité comprise. Un nuage de particules de l'End marque ce que vous tenez, d'autant plus dense que vous lui retirez de mouvement. Relâchez et elle dérive de nouveau librement. La portée augmente avec le niveau.",
+  "spell.ironsable.kinetic_barrier": "Barrière cinétique",
+  "spell.ironsable.kinetic_barrier.guide": "Canalisez pour dresser une sphère de force bleue translucide autour du vaisseau sur lequel vous vous tenez : elle repousse toute autre structure qui s'approche trop. Sans effet si vous n'êtes pas à bord. Le champ englobe toujours la coque ; sa portée augmente avec le niveau.",
+  "spell.ironsable.puppet_chains": "Chaînes du marionnettiste",
+  "spell.ironsable.puppet_chains.guide": "Lance une chaîne depuis votre main. Elle s'enroule mollement autour de la première créature, du premier joueur ou de la première petite structure qu'elle rencontre, puis se tend et l'immobilise : plus de déplacement, plus d'attaque, plus de sort. Tant que vous canalisez, votre prise suit votre regard : promenez-la, posez-la en douceur, ou fouettez votre visée pour la projeter contre un mur, avec des dégâts qui croissent avec la vitesse du choc. La molette la ramène ou l'éloigne. Lâchez-la et elle garde son élan. Les créatures robustes se débattent et se libèrent plus tôt, et un joueur capturé peut marteler ses touches de déplacement pour s'échapper. La durée de prise et la taille des structures soulevables augmentent avec le niveau.",
+  "spell.ironsable.puppet_chains.too_heavy": "Trop lourd pour cette chaîne : %s blocs pour une limite de %s.",
+  "death.attack.ironsable.slammed": "%1$s a été écrasé contre le décor",
+  "death.attack.ironsable.slammed.player": "%1$s a été écrasé contre le décor par %2$s",
+  "spell.ironsable.elastic_tether": "Lien élastique",
+  "spell.ironsable.elastic_tether.guide": "De la colle arcanique, en trois lancers. Le premier marque l'endroit visé : une coque, une machine ou le simple terrain. Le deuxième marque un second endroit, et la colle rapproche les deux points jusqu'à ce qu'ils se touchent : deux vaisseaux se collent bloc contre bloc, alors que le terrain ne bouge jamais, si bien qu'un vaisseau collé au sol y reste bloqué. Le troisième lancer rompt le lien. Il cède de lui-même au bout de huit secondes. La portée augmente avec le niveau."
+}

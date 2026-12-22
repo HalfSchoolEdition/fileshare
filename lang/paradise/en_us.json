@@ -1,0 +1,197 @@
+{
+  "itemGroup.paradise": "Paradise",
+  "itemGroup.paradise_creative": "Paradise (Creative Only)",
+
+  "block.paradise.digital_grass_block": "Digital Grass Block",
+  "item.paradise.digital_grass_block": "Digital Grass Block",
+  "block.paradise.digital_grass_barrier": "Digital Grass Barrier",
+  "item.paradise.digital_grass_barrier": "Digital Grass Barrier",
+  "block.paradise.digital_grass_layer": "Digital Grass Layer",
+  "item.paradise.digital_grass_layer": "Digital Grass Layer",
+
+  "block.paradise.digital_pillar": "Digital Pillar",
+  "item.paradise.digital_pillar": "Digital Pillar",
+  "block.paradise.digital_pillar_slab": "Digital Pillar Slab",
+  "item.paradise.digital_pillar_slab": "Digital Pillar Slab",
+  "block.paradise.digital_pillar_barrier": "Digital Pillar Barrier",
+  "item.paradise.digital_pillar_barrier": "Digital Pillar Barrier",
+
+  "block.paradise.digital_asparagus": "Digital Asparagus",
+  "item.paradise.digital_asparagus": "Digital Asparagus",
+
+  "block.paradise.digital_uploader": "Digital Uploader",
+  "item.paradise.digital_uploader": "Digital Uploader",
+
+  "block.paradise.data_downloader": "Data Downloader",
+  "item.paradise.data_downloader": "Data Downloader",
+
+  "block.paradise.whitelist_controller": "Whitelist Controller",
+  "item.paradise.whitelist_controller": "Whitelist Controller",
+
+  "block.paradise.digital_whitelister": "Digital Whitelister",
+  "item.paradise.digital_whitelister": "Digital Whitelister",
+
+  "block.paradise.digital_intruder_detector": "Digital Intruder Detector",
+  "item.paradise.digital_intruder_detector": "Digital Intruder Detector",
+
+  "block.paradise.digital_barrier": "Digital Barrier",
+  "item.paradise.digital_barrier": "Digital Barrier",
+
+  "block.paradise.digital_volume": "Digital Volume",
+  "item.paradise.digital_volume": "Digital Volume",
+  "block.paradise.digital_volume_barrier": "Digital Volume Barrier",
+  "item.paradise.digital_volume_barrier": "Digital Volume Barrier",
+
+  "block.paradise.digital_bulb": "Digital Bulb",
+  "item.paradise.digital_bulb": "Digital Bulb",
+
+  "block.paradise.digital_sky": "Digital Sky",
+  "item.paradise.digital_sky": "Digital Sky",
+
+  "block.paradise.digital_sculpture_1": "Digital Sculpture",
+  "item.paradise.digital_sculpture_1": "Digital Sculpture",
+  "block.paradise.digital_sculpture_2": "Digital Sculpture",
+  "item.paradise.digital_sculpture_2": "Digital Sculpture",
+  "block.paradise.digital_sculpture_3": "Digital Sculpture",
+  "item.paradise.digital_sculpture_3": "Digital Sculpture",
+  "block.paradise.digital_sculpture_4": "Digital Sculpture",
+  "item.paradise.digital_sculpture_4": "Digital Sculpture",
+  "block.paradise.digital_sculpture_5": "Digital Sculpture",
+  "item.paradise.digital_sculpture_5": "Digital Sculpture",
+
+  "block.paradise.digital_transit_record": "Digital Transit Record",
+  "item.paradise.digital_transit_record": "Digital Transit Record",
+
+  "block.paradise.warning_light": "Warning Light",
+  "item.paradise.warning_light": "Warning Light",
+
+  "block.paradise.digital_water": "Digital Water",
+  "item.paradise.digital_water": "Digital Water Bucket",
+
+  "block.paradise.digital_tinter": "Digital Tinter",
+  "item.paradise.digital_tinter": "Digital Tinter",
+
+  "block.paradise.digital_fog_machine": "Digital Fog Machine",
+  "item.paradise.digital_fog_machine": "Digital Fog Machine",
+
+  "block.paradise.digital_sky_generator": "Digital Sky Projector",
+  "item.paradise.digital_sky_generator": "Digital Sky Projector",
+
+  "block.paradise.digital_rain_maker": "Digital Rain Maker",
+  "item.paradise.digital_rain_maker": "Digital Rain Maker",
+
+  "block.paradise.data_core": "Data Core",
+  "item.paradise.data_core": "Data Core",
+  "block.paradise.data_server": "Data Server",
+  "item.paradise.data_server": "Data Server",
+  "block.paradise.data_shield": "Data Shield",
+  "item.paradise.data_shield": "Data Shield",
+  "block.paradise.data_reader": "Disc Reader",
+  "item.paradise.data_reader": "Disc Reader",
+
+  "block.paradise.emergency_exit": "Emergency Exit",
+  "item.paradise.emergency_exit": "Emergency Exit",
+
+  "item.paradise.access_disc": "Access Disc",
+  "item.paradise.address_chip": "Address Chip",
+  "item.paradise.server_locator": "Signal Detector",
+  "item.paradise.gardening_staff": "Gardening Staff",
+  "item.paradise.sculpting_staff": "Gardening Staff",
+  "item.paradise.bucket_hat": "Bucket Hat",
+  "item.paradise.egg_hat": "Fried Egg",
+  "item.paradise.scrambler": "Data Scrambler",
+  "item.paradise.digital_arrow": "Digital Arrow",
+  "item.paradise.backup_record": "Backup Record",
+  "item.paradise.digital_pinger": "Pinger",
+
+  "tooltip.item.gardening_staff":     "Cycles a target through its states",
+  "tooltip.item.sculpting_staff":     "Creates a donut of sorts",
+  "tooltip.item.backup_record_help":  "Use on a valid Data Server \nor Reader to backup",
+  "tooltip.item.server_locator_help": "Beeps faster the closer \nyou are to a Data Server",
+  "tooltip.item.scrambler_help_1":    "Hold to hack into restricted servers",
+  "tooltip.item.scrambler_help_2":    "Keep holding to avoid ",
+  "tooltip.item.address_chip": "Stores the address of a DataDownloader",
+
+  "tooltip.item.data_downloader": "Toggleable Matter Printer \nUse an AccessChip to record address",
+  "tooltip.item.digital_uploader": "Connects to a DataDownloader \nvia an inserted AccessChip",
+  "tooltip.item.data_reader": "Opens a digital portal when \ngiven a formatted AccessDisc",
+  "tooltip.item.digital_whitelister": "On activation, attempts to renew \nwhitelist status of nearby player",
+  "tooltip.item.digital_intruder_detector": "Emits a redstone signal \nif intruders are detected",
+  "tooltip.item.digital_transit_record": "Records a history of entry and exit",
+
+  "gui.paradise.uploader.unavailable": "DOWNLOADER DISABLED",
+  "gui.paradise.reader.unavailable": "INVALID ADDRESS",
+  "gui.paradise.teleport.not_whitelisted": "ACCESS DENIED, NOT WHITELISTED",
+  "gui.paradise.scrambler.ejection": "IDENTITY REVEALED, EJECTING",
+
+  "gui.paradise.whitelist.title": "Whitelist Control",
+  "gui.paradise.whitelist.active": "Active",
+  "gui.paradise.whitelist.history": "History",
+  "gui.paradise.whitelist.input": "player name...",
+
+  "gui.paradise.transit_log.title": "Transit Log",
+
+  "gui.paradise.save": "SAVE",
+
+  "gui.paradise.tinter.title": "TINTER",
+  "gui.paradise.tinter.tab.water": "WATER",
+  "gui.paradise.tinter.tab.grass": "GRASS",
+  "gui.paradise.tinter.tab.foliage": "FOLIAGE",
+  "gui.paradise.tinter.reset": "Reset All Tint Settings",
+
+  "gui.paradise.fog_machine.distance": "DISTANCE",
+  "gui.paradise.fog_machine.fog": "FOG",
+  "gui.paradise.fog_machine.warning": "Overrides sky color",
+  "gui.paradise.fog_machine.reset": "Reset Fog Settings",
+
+  "gui.paradise.sky_generator.moon_phase.0": "Full Moon",
+  "gui.paradise.sky_generator.moon_phase.1": "Waning Gibbous",
+  "gui.paradise.sky_generator.moon_phase.2": "Third Quarter",
+  "gui.paradise.sky_generator.moon_phase.3": "Waning Crescent",
+  "gui.paradise.sky_generator.moon_phase.4": "New Moon",
+  "gui.paradise.sky_generator.moon_phase.5": "Waxing Crescent",
+  "gui.paradise.sky_generator.moon_phase.6": "First Quarter",
+  "gui.paradise.sky_generator.moon_phase.7": "Waxing Gibbous",
+  "gui.paradise.sky_generator.sky_type.cloudy": "Cloudy",
+  "gui.paradise.sky_generator.sky_type.starry": "Starry",
+  "gui.paradise.sky_generator.sky_type.error": "Error",
+  "gui.paradise.sky_generator.sky_type.fish": "School",
+  "gui.paradise.sky_generator.sky_type.waves": "Waves",
+  "gui.paradise.sky_generator.sky_type.none": "None",
+  "gui.paradise.sky_generator.distance": "DISTANCE",
+  "gui.paradise.sky_generator.position": "POSITION",
+  "gui.paradise.sky_generator.direction": "DIRECTION",
+  "gui.paradise.sky_generator.ambient_light": "AMBIENT LIGHT",
+  "gui.paradise.sky_generator.fixed_time": "FIXED TIME",
+  "gui.paradise.sky_generator.sky": "SKY",
+  "gui.paradise.sky_generator.sun": "SUN",
+  "gui.paradise.sky_generator.moon": "MOON",
+  "gui.paradise.sky_generator.reset_sky": "Reset Sky Settings",
+  "gui.paradise.sky_generator.reset_sun": "Reset Sun Settings",
+  "gui.paradise.sky_generator.reset_moon": "Reset Moon Settings",
+
+
+  "gui.paradise.rain_maker.type.rain": "Rain",
+  "gui.paradise.rain_maker.type.snow": "Snow",
+  "gui.paradise.rain_maker.type.cherry": "Cherry Blossoms",
+  "gui.paradise.rain_maker.type.ash": "Ash",
+  "gui.paradise.rain_maker.type.fall": "Fall Leaves",
+  "gui.paradise.rain_maker.fall_direction": "DIRECTION",
+  "gui.paradise.rain_maker.uv_drift": "DRIFT",
+  "gui.paradise.rain_maker.fall_speed": "FALL SPEED",
+  "gui.paradise.rain_maker.title": "RAIN",
+  "gui.paradise.rain_maker.reset": "Reset Weather Settings",
+
+  "tag.item.paradise.digital_blocks": "Digital Blocks",
+
+  "subtitles.item.server_locator_ping": "Server Detector Ping",
+  "subtitles.block.data_core_hum": "Data Core Hum",
+  "subtitles.block.data_print": "Data Printing",
+  "subtitles.block.data_write": "Data Writing",
+  "subtitles.entity.watcher_attack": "Digital Watcher Attack",
+  "subtitles.entity.crash_bolt": "Crash Bolt",
+  "subtitles.item.digital_pinger": "Ping",
+
+
+  "effect.paradise.eject": "EJECTION"
+}

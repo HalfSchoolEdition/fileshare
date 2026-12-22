@@ -1,0 +1,17 @@
+# Registry dump
+# Registry: sable:force_groups
+# Minecraft: 1.21.1
+# Entries: 11
+# Generated: 2026-12-22T17:08:22.3743412-05:00
+
+create_submarine:ballast raw_id=9 class=dev.ryanhcode.sable.api.physics.force.ForceGroup
+create_submarine:floater raw_id=10 class=dev.ryanhcode.sable.api.physics.force.ForceGroup
+livingwind:aeronautics_wind raw_id=1 class=dev.ryanhcode.sable.api.physics.force.ForceGroup
+livingwind:balloon_lift raw_id=0 class=dev.ryanhcode.sable.api.physics.force.ForceGroup
+sable:balloon_lift raw_id=5 class=dev.ryanhcode.sable.api.physics.force.ForceGroup
+sable:drag raw_id=3 class=dev.ryanhcode.sable.api.physics.force.ForceGroup
+sable:gravity raw_id=2 class=dev.ryanhcode.sable.api.physics.force.ForceGroup
+sable:levitation raw_id=4 class=dev.ryanhcode.sable.api.physics.force.ForceGroup
+sable:lift raw_id=7 class=dev.ryanhcode.sable.api.physics.force.ForceGroup
+sable:magnetic_force raw_id=8 class=dev.ryanhcode.sable.api.physics.force.ForceGroup
+sable:propulsion raw_id=6 class=dev.ryanhcode.sable.api.physics.force.ForceGroup

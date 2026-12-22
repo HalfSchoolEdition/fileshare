@@ -1,0 +1,19 @@
+# Registry dump
+# Registry: electroenergetics:wire_interaction_behaviour
+# Minecraft: 1.21.1
+# Entries: 13
+# Generated: 2026-12-22T17:08:21.2321531-05:00
+
+computercraft_cee_addon:data_indicator raw_id=12 class=com.newclear.ccceaddon.wire.CEEIndicatorWireBehaviour
+computercraft_cee_addon:paper raw_id=11 class=com.newclear.ccceaddon.wire.CEEPaperWireBehaviour
+electroenergetics:attachment_removal raw_id=9 class=com.george_vi.electroenergetics.content.wire.attachments.AttachmentRemovalWireInteractionBehaviour
+electroenergetics:banner raw_id=1 class=com.george_vi.electroenergetics.content.wire.attachments.BannerWireInteractionBehaviour
+electroenergetics:bunting raw_id=2 class=com.george_vi.electroenergetics.content.wire.attachments.BuntingWireInteractionBehaviour
+electroenergetics:change_length raw_id=10 class=com.george_vi.electroenergetics.content.wire_spool.ChangeLengthWireInteractionBehaviour
+electroenergetics:clamp_meter raw_id=5 class=com.george_vi.electroenergetics.content.clamp_meter.ClampMeterWireInteractionBehaviour
+electroenergetics:damper raw_id=8 class=com.george_vi.electroenergetics.content.wire.attachments.DamperWireInteractionBehaviour
+electroenergetics:dye raw_id=6 class=com.george_vi.electroenergetics.content.wire_spool.DyeWireInteractionBehaviour
+electroenergetics:empty raw_id=0 class=com.george_vi.electroenergetics.content.wire.interaction.WireInteractionBehaviour$Empty
+electroenergetics:empty_spool raw_id=3 class=com.george_vi.electroenergetics.content.wire_spool.EmptySpoolWireInteractionBehaviour
+electroenergetics:linemans_stick raw_id=7 class=com.george_vi.electroenergetics.content.linemans_stick.LinemansStickWireInteractionBehaviour
+electroenergetics:wire_cutters raw_id=4 class=com.george_vi.electroenergetics.content.wire_spool.WireCuttersWireInteractionBehaviour

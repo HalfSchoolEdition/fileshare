@@ -1,0 +1,9 @@
+# Registry dump
+# Registry: create:potato_projectile/block_hit_action
+# Minecraft: 1.21.1
+# Entries: 3
+# Generated: 2026-12-22T17:08:21.1998878-05:00
+
+create:place_block_on_ground raw_id=1 class=com.mojang.serialization.codecs.RecordCodecBuilder$2
+create:plant_crop raw_id=0 class=com.mojang.serialization.codecs.RecordCodecBuilder$2
+pocket:deploy_pocketed_sublevel raw_id=2 class=com.mojang.serialization.MapCodec$2

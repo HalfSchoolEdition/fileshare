@@ -1,0 +1,12 @@
+{
+  "ssrd.options.physics_render_distance.name": "Physics Render Distance",
+  "ssrd.options.physics_render_distance.tooltip": "Sets the maximum distance (in chunks) at which Sub-Levels will be rendered. The maximum value of this slider follows your Distant Horizons or Voxy LOD render distance, capped by the server's ssrdMaxRenderDistance limit.",
+  "ssrd.config.physics_render_distance": "Sub-Level Distance",
+  "ssrd.config.min_physics_render_distance": "Minimum Sub-Level Distance",
+  "ssrd.config.max_physics_render_distance": "Maximum Sub-Level Distance",
+  "ssrd.screen.config.title": "SSRD Render Settings",
+  "ssrd.warning.dh_hooks_off": "SSRD: Distant Horizons %1$s is incompatible with SSRD %2$s (Error: %3$s disabled). You may experience rendering issues, and far sub-levels may fade out or show through LODs. Check for updates to SSRD and Distant Horizons.",
+  "ssrd.warning.hook.projection": "LOD depth fix",
+  "ssrd.warning.hook.fade": "fade fix",
+  "ssrd.warning.both": "%1$s and %2$s"
+}

@@ -1,0 +1,8 @@
+# Registry dump
+# Registry: minecraft:position_source_type
+# Minecraft: 1.21.1
+# Entries: 2
+# Generated: 2026-12-22T17:08:21.7918584-05:00
+
+minecraft:block raw_id=0 class=net.minecraft.world.level.gameevent.BlockPositionSource$Type
+minecraft:entity raw_id=1 class=net.minecraft.world.level.gameevent.EntityPositionSource$Type

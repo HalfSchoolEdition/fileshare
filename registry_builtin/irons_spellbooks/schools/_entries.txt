@@ -1,0 +1,21 @@
+# Registry dump
+# Registry: irons_spellbooks:schools
+# Minecraft: 1.21.1
+# Entries: 15
+# Generated: 2026-12-22T17:08:21.2433461-05:00
+
+aces_spell_utils:hydro raw_id=12 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+aces_spell_utils:ritual raw_id=11 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+aces_spell_utils:technomancy raw_id=13 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+cataclysm_spellbooks:abyssal raw_id=0 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+discerning_the_eldritch:ritual raw_id=1 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+irons_spellbooks:blood raw_id=7 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+irons_spellbooks:eldritch raw_id=10 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+irons_spellbooks:ender raw_id=6 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+irons_spellbooks:evocation raw_id=8 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+irons_spellbooks:fire raw_id=2 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+irons_spellbooks:holy raw_id=5 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+irons_spellbooks:ice raw_id=3 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+irons_spellbooks:lightning raw_id=4 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+irons_spellbooks:nature raw_id=9 class=io.redspace.ironsspellbooks.api.spells.SchoolType
+wind_spellbooks:wind raw_id=14 class=io.redspace.ironsspellbooks.api.spells.SchoolType

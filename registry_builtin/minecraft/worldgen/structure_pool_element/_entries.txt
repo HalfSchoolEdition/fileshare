@@ -1,0 +1,24 @@
+# Registry dump
+# Registry: minecraft:worldgen/structure_pool_element
+# Minecraft: 1.21.1
+# Entries: 18
+# Generated: 2026-12-22T17:08:22.1364266-05:00
+
+integrated_api:integrated_api_single_pool_element raw_id=11 class=com.craisinlord.integrated_api.modinit.IAStructurePieces$$Lambda/0x000001cb8d5fdcc8
+irons_spellbooks:individual_terrain_element raw_id=12 class=io.redspace.ironsspellbooks.registries.StructureElementRegistry$$Lambda/0x000001cb8d5fc800
+lithostitched:delegating raw_id=16 class=dev.worldgen.lithostitched.worldgen.poolelement.DelegatingPoolElement$$Lambda/0x000001cb8bee35e0
+lithostitched:feature raw_id=15 class=dev.worldgen.lithostitched.worldgen.poolelement.LithostitchedFeaturePoolElement$$Lambda/0x000001cb8bf06ed0
+lithostitched:guaranteed raw_id=14 class=dev.worldgen.lithostitched.worldgen.poolelement.legacy.GuaranteedPoolElement$$Lambda/0x000001cb8beeb3f0
+lithostitched:limited raw_id=13 class=dev.worldgen.lithostitched.worldgen.poolelement.legacy.LimitedPoolElement$$Lambda/0x000001cb8bef7958
+minecraft:empty_pool_element raw_id=3 class=net.minecraft.world.level.levelgen.structure.pools.StructurePoolElementType$$Lambda/0x000001cb8a0c4c00
+minecraft:feature_pool_element raw_id=2 class=net.minecraft.world.level.levelgen.structure.pools.StructurePoolElementType$$Lambda/0x000001cb8a0c4c00
+minecraft:legacy_single_pool_element raw_id=4 class=net.minecraft.world.level.levelgen.structure.pools.StructurePoolElementType$$Lambda/0x000001cb8a0c4c00
+minecraft:list_pool_element raw_id=1 class=net.minecraft.world.level.levelgen.structure.pools.StructurePoolElementType$$Lambda/0x000001cb8a0c4c00
+minecraft:single_pool_element raw_id=0 class=net.minecraft.world.level.levelgen.structure.pools.StructurePoolElementType$$Lambda/0x000001cb8a0c4c00
+moonlight:spawn_box raw_id=17 class=net.mehvahdjukaar.moonlight.api.platform.RegHelper$$Lambda/0x000001cb8d5fca20
+yungsapi:max_count_feature_element raw_id=8 class=com.yungnickyoung.minecraft.yungsapi.module.StructurePoolElementTypeModule$$Lambda/0x000001cb8a3a5868
+yungsapi:max_count_legacy_single_element raw_id=9 class=com.yungnickyoung.minecraft.yungsapi.module.StructurePoolElementTypeModule$$Lambda/0x000001cb8a3a7b10
+yungsapi:max_count_list_element raw_id=7 class=com.yungnickyoung.minecraft.yungsapi.module.StructurePoolElementTypeModule$$Lambda/0x000001cb8a3a8680
+yungsapi:max_count_single_element raw_id=10 class=com.yungnickyoung.minecraft.yungsapi.module.StructurePoolElementTypeModule$$Lambda/0x000001cb8a3a6b28
+yungsapi:yung_feature_element raw_id=5 class=com.yungnickyoung.minecraft.yungsapi.module.StructurePoolElementTypeModule$$Lambda/0x000001cb8a3a9120
+yungsapi:yung_single_element raw_id=6 class=com.yungnickyoung.minecraft.yungsapi.module.StructurePoolElementTypeModule$$Lambda/0x000001cb8a3a8ac0

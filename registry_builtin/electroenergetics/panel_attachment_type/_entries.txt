@@ -1,0 +1,19 @@
+# Registry dump
+# Registry: electroenergetics:panel_attachment_type
+# Minecraft: 1.21.1
+# Entries: 13
+# Generated: 2026-12-22T17:08:21.2146484-05:00
+
+electroenergetics:altitude_sensor raw_id=11 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:ammeter raw_id=0 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:analog_lever raw_id=4 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:cut_off_switch raw_id=3 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:emergency_stop_button raw_id=2 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:energy_meter raw_id=8 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:indicator_bulb raw_id=6 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:miniature_circuit_breaker raw_id=10 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:momentary_switch raw_id=7 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:steering_wheel raw_id=5 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:tri_polar_energy_meter raw_id=9 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:velocity_sensor raw_id=12 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType
+electroenergetics:voltmeter raw_id=1 class=com.george_vi.electroenergetics.content.electrical_panel.attachments.PanelAttachmentType

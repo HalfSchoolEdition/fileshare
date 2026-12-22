@@ -1,0 +1,19 @@
+# Registry dump
+# Registry: cold_sweat:temp_effect
+# Minecraft: 1.21.1
+# Entries: 13
+# Generated: 2026-12-22T17:08:21.1572853-05:00
+
+cold_sweat:decrease_drops raw_id=12 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:freeze_healing raw_id=0 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:freeze_hearts raw_id=1 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:freeze_knockback raw_id=2 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:freeze_mining_speed raw_id=3 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:freeze_movement_speed raw_id=4 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:freeze_overlay raw_id=6 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:freeze_shiver raw_id=5 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:heat_blur raw_id=7 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:heat_fog raw_id=8 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:heat_sway raw_id=9 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:heat_vignette raw_id=10 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType
+cold_sweat:prevent_breeding raw_id=11 class=com.momosoftworks.coldsweat.api.temperature.effect.TempEffectType

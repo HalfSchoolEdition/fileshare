@@ -1,0 +1,19 @@
+{
+  "block.cc_battery.battery_charger": "Substation Computer Battery Charger",
+  "block.cc_battery.battery_charger_copper": "Computer Battery Charger",
+  "block.cc_battery.battery_charger_iron": "Small Computer Battery Charger",
+  "block.cc_battery.battery_charger_gold": "Medium Computer Battery Charger",
+  "block.cc_battery.battery_charger_diamond": "High Computer Battery Charger",
+
+  "block.cc_battery.battery_copper": "Computer Battery",
+  "block.cc_battery.battery_iron": "Small Computer Battery",
+  "block.cc_battery.battery_gold": "Medium Computer Battery",
+  "block.cc_battery.battery_diamond": "High Computer Battery",
+  "block.cc_battery.battery_netherite": "Substation Computer Battery",
+  
+  "item.cc_battery.battery_copper": "Computer Battery",
+  "item.cc_battery.battery_iron": "Small Computer Battery",
+  "item.cc_battery.battery_gold": "Medium Computer Battery",
+  "item.cc_battery.battery_diamond": "High Computer Battery",
+  "item.cc_battery.battery_netherite": "Substation Computer Battery"
+}

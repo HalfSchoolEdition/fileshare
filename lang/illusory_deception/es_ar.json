@@ -1,0 +1,10 @@
+{
+  "entity.illusory_deception.fake_wandering_trader": "comerciante Nómada",
+  "item.illusory_deception.fake_wandering_trader_spawn_egg": "Generar comerciante Nómada",
+  "entity.illusory_deception.illusioner_raider": "Ilusionista",
+  "item.illusory_deception.illusioner_raider_spawn_egg": "Generar ilusionista",
+  "entity.illusory_deception.fake_llama": "llama de Comerciante",
+  "item.illusory_deception.fake_llama_spawn_egg": "Generar llama de Comerciante",
+  "subtitles.illusioner_trick": "Truco de ilusionista",
+  "entity.illusory_deception.fake_llama_spawner": "Generar llama falsa"
+}

@@ -1,0 +1,17 @@
+# Registry dump
+# Registry: advancedperipherals:overlay_objects
+# Minecraft: 1.21.1
+# Entries: 11
+# Generated: 2026-12-22T17:08:21.1448769-05:00
+
+advancedperipherals:block raw_id=0 class=de.srendi.advancedperipherals.common.smartglasses.modules.overlay.OverlayObjectType
+advancedperipherals:box raw_id=1 class=de.srendi.advancedperipherals.common.smartglasses.modules.overlay.OverlayObjectType
+advancedperipherals:circle raw_id=6 class=de.srendi.advancedperipherals.common.smartglasses.modules.overlay.OverlayObjectType
+advancedperipherals:item raw_id=7 class=de.srendi.advancedperipherals.common.smartglasses.modules.overlay.OverlayObjectType
+advancedperipherals:line raw_id=8 class=de.srendi.advancedperipherals.common.smartglasses.modules.overlay.OverlayObjectType
+advancedperipherals:rectangle raw_id=9 class=de.srendi.advancedperipherals.common.smartglasses.modules.overlay.OverlayObjectType
+advancedperipherals:sphere raw_id=2 class=de.srendi.advancedperipherals.common.smartglasses.modules.overlay.OverlayObjectType
+advancedperipherals:text raw_id=10 class=de.srendi.advancedperipherals.common.smartglasses.modules.overlay.OverlayObjectType
+advancedperipherals:texture raw_id=4 class=de.srendi.advancedperipherals.common.smartglasses.modules.overlay.OverlayObjectType
+advancedperipherals:torus raw_id=3 class=de.srendi.advancedperipherals.common.smartglasses.modules.overlay.OverlayObjectType
+advancedperipherals:triangle raw_id=5 class=de.srendi.advancedperipherals.common.smartglasses.modules.overlay.OverlayObjectType

@@ -1,0 +1,10 @@
+# Registry dump
+# Registry: simulated:navigation_target
+# Minecraft: 1.21.1
+# Entries: 4
+# Generated: 2026-12-22T17:08:22.3819515-05:00
+
+simulated:compass raw_id=0 class=dev.simulated_team.simulated.content.navigation_targets.CompassNavigationTarget
+simulated:magnet raw_id=3 class=dev.simulated_team.simulated.content.navigation_targets.MagnetNavigationTarget
+simulated:map raw_id=2 class=dev.simulated_team.simulated.content.navigation_targets.MapNavigationTarget
+simulated:recovery_compass raw_id=1 class=dev.simulated_team.simulated.content.navigation_targets.RecoveryCompassNavigationTarget

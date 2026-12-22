@@ -1,0 +1,24 @@
+# Registry dump
+# Registry: minecraft:worldgen/tree_decorator_type
+# Minecraft: 1.21.1
+# Entries: 18
+# Generated: 2026-12-22T17:08:22.1654942-05:00
+
+minecraft:alter_ground raw_id=4 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+minecraft:attached_to_leaves raw_id=5 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+minecraft:attached_to_logs raw_id=8 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+minecraft:beehive raw_id=3 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+minecraft:cocoa raw_id=2 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+minecraft:creaking_heart raw_id=7 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+minecraft:leave_vine raw_id=1 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+minecraft:pale_moss raw_id=6 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+minecraft:place_on_ground raw_id=9 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+minecraft:shelf_mushroom raw_id=10 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+minecraft:trunk_vine raw_id=0 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+quark:ancient_tree_topper_decorator raw_id=17 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+regions_unexplored:attached_to_logs raw_id=11 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+regions_unexplored:group_branch raw_id=12 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+regions_unexplored:hanging_vines raw_id=13 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+regions_unexplored:place_on_ground raw_id=14 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+regions_unexplored:random_branch raw_id=15 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType
+regions_unexplored:willow raw_id=16 class=net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorType

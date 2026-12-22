@@ -1,0 +1,14 @@
+# Registry dump
+# Registry: minecraft:worldgen/carver
+# Minecraft: 1.21.1
+# Entries: 8
+# Generated: 2026-12-22T17:08:21.964641-05:00
+
+darkerdepths:block_carver raw_id=3 class=com.naterbobber.darkerdepths.worldgen.carvers.BlockCarver
+darkerdepths:curtain_carver raw_id=7 class=com.naterbobber.darkerdepths.worldgen.carvers.CurtainCarver
+darkerdepths:exposed_line_carver raw_id=4 class=com.naterbobber.darkerdepths.worldgen.carvers.ExposedLineCarver
+darkerdepths:surface_crawler_carver raw_id=5 class=com.naterbobber.darkerdepths.worldgen.carvers.SurfaceCrawlerCarver
+darkerdepths:surface_line_carver raw_id=6 class=com.naterbobber.darkerdepths.worldgen.carvers.SurfaceLineCarver
+minecraft:canyon raw_id=2 class=net.minecraft.world.level.levelgen.carver.CanyonWorldCarver
+minecraft:cave raw_id=0 class=net.minecraft.world.level.levelgen.carver.CaveWorldCarver
+minecraft:nether_cave raw_id=1 class=net.minecraft.world.level.levelgen.carver.NetherWorldCarver

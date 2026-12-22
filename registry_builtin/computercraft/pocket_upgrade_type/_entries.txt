@@ -1,0 +1,15 @@
+# Registry dump
+# Registry: computercraft:pocket_upgrade_type
+# Minecraft: 1.21.1
+# Entries: 9
+# Generated: 2026-12-22T17:08:21.1602829-05:00
+
+advancedperipherals:chatty_pocket raw_id=2 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:colony_pocket raw_id=8 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:distance_pocket raw_id=3 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:environment_pocket raw_id=4 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:geoscanner_pocket raw_id=5 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:inventory_manager_pocket raw_id=6 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:player_pocket raw_id=7 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+computercraft:speaker raw_id=0 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+computercraft:wireless_modem raw_id=1 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl

@@ -1,0 +1,17 @@
+{
+  "entity.minecraft.villager.chefsdelight.chef": "Chef",
+  "entity.minecraft.villager.chefsdelight.cook": "Cozinheiro",
+  "chefsdelight.configuration.title": "Configuração de Geração de Estruturas de Vila",
+  "chefsdelight.configuration.section.chefsdelight.common.toml": "Geração de Estruturas de Vila",
+  "chefsdelight.configuration.section.chefsdelight.common.toml.title": "Configuração de Geração de Estruturas de Vila",
+  "chefsdelight.configuration.cookHousePlains": "Casa do Cozinheiro - Planícies",
+  "chefsdelight.configuration.chefHousePlains": "Casa do Chef - Planícies",
+  "chefsdelight.configuration.cookHouseDesert": "Casa do Cozinheiro - Deserto",
+  "chefsdelight.configuration.chefHouseDesert": "Casa do Chef - Deserto",
+  "chefsdelight.configuration.cookHouseTaiga": "Casa do Cozinheiro - Taiga",
+  "chefsdelight.configuration.chefHouseTaiga": "Casa do Chef - Taiga",
+  "chefsdelight.configuration.cookHouseSavanna": "Casa do Cozinheiro - Savana",
+  "chefsdelight.configuration.chefHouseSavanna": "Casa do Chef - Savana",
+  "chefsdelight.configuration.cookHouseSnowy": "Casa do Cozinheiro - Neve",
+  "chefsdelight.configuration.chefHouseSnowy": "Casa do Chef - Neve"
+}

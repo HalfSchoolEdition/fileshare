@@ -1,0 +1,25 @@
+# Registry dump
+# Registry: computercraft:turtle_upgrade_type
+# Minecraft: 1.21.1
+# Entries: 19
+# Generated: 2026-12-22T17:08:21.1657951-05:00
+
+advancedperipherals:block_reader_turtle raw_id=5 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:chatty_turtle raw_id=6 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:chunky_turtle raw_id=12 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:compass_turtle raw_id=10 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:end_automata raw_id=17 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:environment_turtle raw_id=7 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:geoscanner_turtle raw_id=8 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:husbandry_automata raw_id=15 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:overpowered_end_automata raw_id=18 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:overpowered_husbandry_automata raw_id=16 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:overpowered_weak_automata raw_id=14 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:player_turtle raw_id=9 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:saddle_turtle raw_id=11 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+advancedperipherals:weak_automata raw_id=13 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+computercraft:speaker raw_id=0 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+computercraft:storage raw_id=3 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+computercraft:tool raw_id=4 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+computercraft:wireless_modem raw_id=2 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl
+computercraft:workbench raw_id=1 class=dan200.computercraft.api.upgrades.UpgradeTypeImpl

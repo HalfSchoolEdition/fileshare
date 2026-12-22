@@ -1,0 +1,14 @@
+# Registry dump
+# Registry: sable:physics_block_properties
+# Minecraft: 1.21.1
+# Entries: 8
+# Generated: 2026-12-22T17:08:22.3759951-05:00
+
+sable:floating_material raw_id=6 class=dev.ryanhcode.sable.physics.config.block_properties.PhysicsBlockPropertyTypes$PhysicsBlockPropertyType
+sable:floating_scale raw_id=7 class=dev.ryanhcode.sable.physics.config.block_properties.PhysicsBlockPropertyTypes$PhysicsBlockPropertyType
+sable:fragile raw_id=5 class=dev.ryanhcode.sable.physics.config.block_properties.PhysicsBlockPropertyTypes$PhysicsBlockPropertyType
+sable:friction raw_id=4 class=dev.ryanhcode.sable.physics.config.block_properties.PhysicsBlockPropertyTypes$PhysicsBlockPropertyType
+sable:inertia raw_id=1 class=dev.ryanhcode.sable.physics.config.block_properties.PhysicsBlockPropertyTypes$PhysicsBlockPropertyType
+sable:mass raw_id=0 class=dev.ryanhcode.sable.physics.config.block_properties.PhysicsBlockPropertyTypes$PhysicsBlockPropertyType
+sable:restitution raw_id=3 class=dev.ryanhcode.sable.physics.config.block_properties.PhysicsBlockPropertyTypes$PhysicsBlockPropertyType
+sable:volume raw_id=2 class=dev.ryanhcode.sable.physics.config.block_properties.PhysicsBlockPropertyTypes$PhysicsBlockPropertyType

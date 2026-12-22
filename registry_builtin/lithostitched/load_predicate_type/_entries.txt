@@ -1,0 +1,14 @@
+# Registry dump
+# Registry: lithostitched:load_predicate_type
+# Minecraft: 1.21.1
+# Entries: 8
+# Generated: 2026-12-22T17:08:21.2653036-05:00
+
+lithostitched:all_of raw_id=0 class=com.mojang.serialization.codecs.RecordCodecBuilder$2
+lithostitched:any_of raw_id=5 class=com.mojang.serialization.codecs.RecordCodecBuilder$2
+lithostitched:loader raw_id=1 class=com.mojang.serialization.codecs.RecordCodecBuilder$2
+lithostitched:mod_loaded raw_id=4 class=com.mojang.serialization.codecs.RecordCodecBuilder$2
+lithostitched:not raw_id=2 class=com.mojang.serialization.codecs.RecordCodecBuilder$2
+lithostitched:pack_format raw_id=3 class=com.mojang.serialization.codecs.RecordCodecBuilder$2
+lithostitched:true raw_id=6 class=com.mojang.serialization.MapCodec$2
+regions_unexplored:config raw_id=7 class=com.mojang.serialization.MapCodec$2

@@ -1,0 +1,546 @@
+{
+    "cs_items_tab": "カタクリズム:スペルブック",
+    "creative_tab.cataclysm_spellbooks.items": "カタクリズム: スペルブック",
+
+    "attribute.cataclysm_spellbooks.abyssal_magic_resist": "深淵魔法耐性",
+    "attribute.cataclysm_spellbooks.abyssal_spell_power": "深淵魔法威力",
+    "attribute.cataclysm_spellbooks.specified_sand_spell_power": "特定の砂漠魔法威力",
+
+    "msg.cataclysm_spellbooks.knowledge.learnt_single": " %s を修得した",
+    "msg.cataclysm_spellbooks.knowledge.learnt": " %s の新たな魔法を修得した",
+    "msg.cataclysm_spellbooks.knowledge.fail": "このアイテムから学べる魔法はもうない",
+
+    "effect.cataclysm_spellbooks.abyssal_predator_effect": "深淵の捕食者",
+    "effect.cataclysm_spellbooks.abyssal_predator_effect.description": "移動速度と攻撃速度が上昇し、雨にあたっていたり水に触れているとさらに上昇する。",
+    "effect.cataclysm_spellbooks.incapacitated_effect": "深淵の呪縛",
+    "effect.cataclysm_spellbooks.incapacitated_effect.description": "プレイヤーの動きが遅くなり、視界を動かせなくなる。",
+    "effect.cataclysm_spellbooks.abyssal_gnawer_timer": "深淵の歯召喚",
+    "effect.cataclysm_spellbooks.abyssal_gnawer_timer.description": "召喚した深淵の歯の残り時間。",
+    "effect.cataclysm_spellbooks.wrathful_effect": "憤怒",
+    "effect.cataclysm_spellbooks.wrathful_effect.description": "プレイヤーは強い怒りで満たされ、ダメージが増加する。",
+    "effect.cataclysm_spellbooks.crab_timer": "アメジストガニ召喚",
+    "effect.cataclysm_spellbooks.crab_timer.description": "召喚したアメジストクラブの残り時間。",
+    "effect.cataclysm_spellbooks.shutdown_effect": "シャットダウン",
+    "effect.cataclysm_spellbooks.shutdown_effect.description": "プレイヤーはアイテムの使用、攻撃ができなくなる。",
+    "effect.cataclysm_spellbooks.rewired_effect": "再配備",
+    "effect.cataclysm_spellbooks.rewired_effect.description": "攻撃力と移動速度が上昇するが、防御力と防具強度は減少する。",
+    "effect.cataclysm_spellbooks.hardware_update_effect": "ハードウェアアップデート",
+    "effect.cataclysm_spellbooks.hardware_update_effect.description": "攻撃力と防御力が上昇する。",
+    "effect.cataclysm_spellbooks.software_update_effect": "ソフトウェアアップデート",
+    "effect.cataclysm_spellbooks.software_update_effect.description": "移動速度と魔法のクールダウン回復速度が上昇する。",
+    "effect.cataclysm_spellbooks.intrusion_defense_system_software": "対不正侵入アップデート",
+    "effect.cataclysm_spellbooks.intrusion_defense_system_software.description": "発射体から受けるダメージを減少させ、召喚したモブはカウンタースペルの影響を受けなくなる",
+    "effect.cataclysm_spellbooks.disabled_effect": "機能停止",
+    "effect.cataclysm_spellbooks.disabled_effect.description": "すべての体力回復手段が阻害され、受けるダメージがレベルにつき1%ずつ上昇する。",
+    "effect.cataclysm_spellbooks.mana_overcharged_effect": "過充電:マナ",
+    "effect.cataclysm_spellbooks.mana_overcharged_effect.description": "マナの最大値とテクノマンシー魔法の威力が上昇する。",
+    "effect.cataclysm_spellbooks.spell_res_overcharged_effect": "過充電:耐性",
+    "effect.cataclysm_spellbooks.spell_res_overcharged_effect.description": "魔法耐性とテクノマンシー魔法の威力が上昇する。",
+    "effect.cataclysm_spellbooks.cooldown_overcharged_effect": "過充電:休息",
+    "effect.cataclysm_spellbooks.cooldown_overcharged_effect.description": "急速にクールダウンが回復するようになり、テクノマンシー魔法の威力も上昇する。",
+    "effect.cataclysm_spellbooks.sniper": "狙撃手の目",
+    "effect.cataclysm_spellbooks.sniper.description": "自分の発射体ダメージが2倍になる。",
+    "effect.cataclysm_spellbooks.hemophilia": "血友症",
+    "effect.cataclysm_spellbooks.hemophilia.description": "受けるダメージが2.5倍になる。",
+    "effect.cataclysm_spellbooks.immunity_effect": "ダメージ耐性",
+    "effect.cataclysm_spellbooks.immunity_effect.description": "ダメージに高い耐性をもつようになる。",
+    "effect.cataclysm_spellbooks.kings_wrath": "王の怒り",
+    "effect.cataclysm_spellbooks.kings_wrath.description": "古代の王の怒りで満たされ、攻撃力が増加する。",
+    "effect.cataclysm_spellbooks.targeted": "捕捉",
+    "effect.cataclysm_spellbooks.targeted.description": "召喚された物から受けるダメージが10%上昇する。",
+
+
+    "school.cataclysm_spellbooks.abyssal": "深淵",
+    "school.cataclysm_spellbooks.technomancy": "テクノマンシー",
+    "school.cataclysm_spellbooks.sand": "砂漠",
+
+
+    "item.cataclysm_spellbooks.abyss_spell_book": "死都ルルイエの書",
+    "item.cataclysm_spellbooks.desert_spell_book": "砂漠の秘術書",
+    "item.cataclysm_spellbooks.ignis_spell_book": "イグニスの魔導書",
+    "item.cataclysm_spellbooks.codex_of_malice_spell_book": "怨恨の章典",
+    "item.cataclysm_spellbooks.disc_driver": "ディスクドライバー",
+    "item.cataclysm_spellbooks.disc_driver_description": "装備すると、ハービンジャーの魔法を修得できる",
+
+    "item.cataclysm_spellbooks.bloom_stone_staff": "開花した石の杖",
+    "item.cataclysm_spellbooks.coral_staff": "サンゴの杖",
+    "item.cataclysm_spellbooks.amber_staff": "琥珀の杖",
+    "item.cataclysm_spellbooks.void_staff": "虚無の杖",
+    "item.cataclysm_spellbooks.spirit_sunderer": "スピリット・サンダラー",
+    "item.cataclysm_spellbooks.spirit_sunderer.desc": "オフハンドに持っていてもこの武器の魔法に関する恩恵が受けられる",
+    "item.cataclysm_spellbooks.gauntlet_of_power": "ジ・オーディアル",
+    "item.cataclysm_spellbooks.gauntlet_of_gattling": "ザ・サブジャゲーター",
+    "item.cataclysm_spellbooks.engineers_power_glove": "エンジニアの工学グローブ",
+    "item.cataclysm_spellbooks.soul_brazier": "ソウルブレイザー",
+    "item.cataclysm_spellbooks.the_nightstalker": "ザ・ナイトストーカー",
+    "item.cataclysm_spellbooks.the_berserker": "ザ・バーサーカー",
+    "item.cataclysm_spellbooks.the_combuster": "ザ・カンバスター",
+
+    "item.cataclysm_spellbooks.monstrous_flamberge": "怪物のフランベルジュ",
+    "item.cataclysm_spellbooks.hellfire_forge": "ヘルファイア・フォージ",
+    "item.cataclysm_spellbooks.hellfire_forge.desc": "利き手に持ったとき、右クリックで注入された呪文をキャスト",
+    "item.cataclysm_spellbooks.hellfire_forge.desc2": "(Eventually, this is a pickaxe)",
+    "item.cataclysm_spellbooks.spellstealer": "スペルスチーラー",
+    "item.cataclysm_spellbooks.murasama_blade": "ムラサマ",
+    "item.cataclysm_spellbooks.murasama_blade.desc": "この武器が作られた理由に抗うな",
+
+    "item.cataclysm_spellbooks.abyssal_rune": "深淵のルーン",
+    "item.cataclysm_spellbooks.technomancy_rune": "テクノマンシーのルーン",
+    "item.cataclysm_spellbooks.mechanical_scrap": "機械のスクラップ",
+    "item.cataclysm_spellbooks.excel_upgrade_mana": "高次アップグレード:マナ",
+    "item.cataclysm_spellbooks.excel_upgrade_resistence": "高次アップグレード:魔法耐性",
+    "item.cataclysm_spellbooks.excel_upgrade_cooldown": "高次アップグレード:クールダウン短縮",
+
+    "item.cataclysm_spellbooks.burning_knowledge_fragment": "燃え盛る知識の断片",
+    "item.cataclysm_spellbooks.burning_knowledge_fragment_description": "使用して燃え盛る魔法をランダムに修得する",
+    "item.cataclysm_spellbooks.burning_manuscript": "燃え盛る知識の写本",
+    "item.cataclysm_spellbooks.burning_manuscript_description": "使用してイグニスが使う魔法を修得する",
+    "item.cataclysm_spellbooks.frozen_knowledge_fragment": "凍り付いた知識の断片",
+    "item.cataclysm_spellbooks.frozen_knowledge_fragment_description": "使用して氷の監獄に隠された魔法をランダムに習得する",
+    "item.cataclysm_spellbooks.frozen_tablet": "凍り付いた知識の写本",
+    "item.cataclysm_spellbooks.frozen_tablet_description": "使用してマレディクタスが使う魔法を修得する",
+    "item.cataclysm_spellbooks.strange_disc": "奇妙な音楽ディスク",
+    "item.cataclysm_spellbooks.strange_disc_description": "スニークしながらこのディスクをジュークボックスに入れて、古代の工場の魔法を修得する",
+    "item.cataclysm_spellbooks.strange_disc_fragment": "奇妙な音楽ディスクの断片",
+    "item.cataclysm_spellbooks.strange_disc_fragment.desc": "奇妙なメディア",
+    "item.cataclysm_spellbooks.hieroglyph_manuscript": "ピラミッドの知識の写本",
+    "item.cataclysm_spellbooks.hieroglyph_manuscript_description": "使用して古代のピラミッドの忘れ去られた魔法を修得する",
+    "item.cataclysm_spellbooks.abyssal_manuscript": "引き裂かれた知識の写本",
+    "item.cataclysm_spellbooks.abyssal_manuscript_description": "使用して沈んだ都市のディープリングたちが守ってきた魔法を修得する",
+    "item.cataclysm_spellbooks.encoded_print": "暗号化された知識の写本",
+    "item.cataclysm_spellbooks.encoded_print_description": "使用してネザライトの怪物に刻み込まれた魔法を修得する。",
+    "item.cataclysm_spellbooks.crystallized_manuscript": "結晶化した知識の写本",
+    "item.cataclysm_spellbooks.crystallized_manuscript_description": "使用してアメジストクラブの巣で見つけた魔法を修得する",
+    "item.cataclysm_spellbooks.blessed_crystallized_manuscript": "祝福された結晶化した知識の写本",
+    "item.cataclysm_spellbooks.blessed_crystallized_manuscript_description": "使用してアメジストの祭壇から祝福を受けた結晶の魔法を修得する",
+    "item.cataclysm_spellbooks.oracle_shulker_shell_script": "先賢のシュルカーの殻の写本",
+    "item.cataclysm_spellbooks.oracle_shulker_shell_script_description": "使用してエンダーガーディアンの殻に書き記されたエンダーの魔法を修得する",
+
+    "item.cataclysm_spellbooks.arcane_cog": "魔術用歯車",
+    "item.cataclysm_spellbooks.ancient_amber": "古代の琥珀",
+    "item.cataclysm_spellbooks.mechanical_weapon_parts": "機械仕掛けの武器の部品",
+
+    "item.cataclysm_spellbooks.ignis_helmet": "イグニスの魔導帽子",
+    "item.cataclysm_spellbooks.ignis_chestplate": "イグニスの魔導ローブ",
+    "item.cataclysm_spellbooks.ignis_chestplate_elytra": "イグニスの飛行魔導ローブ",
+    "item.cataclysm_spellbooks.ignis_leggings": "イグニスの魔導レギンス",
+    "item.cataclysm_spellbooks.ignis_boots": "イグニスの魔導ブーツ",
+
+    "item.cataclysm_spellbooks.abyssal_warlock_helmet": "深淵魔術師のフード",
+    "item.cataclysm_spellbooks.abyssal_warlock_mask": "深淵魔術師の覆面",
+    "item.cataclysm_spellbooks.abyssal_warlock_chestplate": "深淵魔術師のローブ",
+    "item.cataclysm_spellbooks.abyssal_warlock_leggings": "深淵魔術師のレギンス",
+    "item.cataclysm_spellbooks.abyssal_warlock_boots": "深淵魔術師のブーツ",
+
+    "item.cataclysm_spellbooks.cursium_mage_circlet": "カーシウムメイジの呪冠",
+    "item.cataclysm_spellbooks.cursium_mage_chestplate": "カーシウムメイジの鎧",
+    "item.cataclysm_spellbooks.cursium_mage_elytra": "カーシウムメイジの有翼鎧",
+    "item.cataclysm_spellbooks.cursium_mage_skirt": "カーシウムメイジの下衣",
+    "item.cataclysm_spellbooks.cursium_mage_boots": "カーシウムメイジのブーツ",
+    "item.cataclysm_spellbooks.cursium_chestplate.desc4": "エリトラとクラフト可能",
+
+    "item.cataclysm_spellbooks.pharaoh_helmet": "ファラオの聖仮面",
+    "item.cataclysm_spellbooks.pharaoh_chestplate": "ファラオの貴帷子",
+    "item.cataclysm_spellbooks.pharaoh_leggings": "ファラオの下衣",
+    "item.cataclysm_spellbooks.pharaoh_greaves": "ファラオの足当て",
+
+    "item.cataclysm_spellbooks.bloom_stone_hat": "開花した石の仮面",
+    "item.cataclysm_spellbooks.bloom_stone_chestplate": "開花した石のチェストプレート",
+    "item.cataclysm_spellbooks.bloom_stone_skirt": "開花した石のレギンス",
+    "item.cataclysm_spellbooks.bloom_stone_greaves": "開花した石のブーツ",
+
+    "item.cataclysm_spellbooks.monstrous_wizard_hat": "怪物魔法使いの帽子",
+
+    "item.cataclysm_spellbooks.excelsius_speed_visors": "高次加速バイザー",
+    "item.cataclysm_spellbooks.excelsius_speed_chestplate": "高次加速ボディアーマー",
+    "item.cataclysm_spellbooks.excelsius_power_visors": "高次危険排除バイザー",
+    "item.cataclysm_spellbooks.excelsius_power_chestplate": "高次危険排除ボディアーマー",
+    "item.cataclysm_spellbooks.excelsius_resist_visors": "高次圧制バイザー",
+    "item.cataclysm_spellbooks.excelsius_resist_chestplate": "高次圧制ボディアーマー",
+    "item.cataclysm_spellbooks.excelsius_leggings": "高次推進バイザー",
+    "item.cataclysm_spellbooks.excelsius_greaves": "高次推進ボディアーマー",
+
+    "item.cataclysm_spellbooks.excelsius_helmet.desc": "ターゲット補足",
+    "item.cataclysm_spellbooks.excelsius_helmet.desc2": " %s を押して近くの生物に誘導エフェクトを付与し、さらに発射体からのダメージを2倍にさせる",
+    "item.cataclysm_spellbooks.excelsius_chestplate.desc": "永続飛行",
+    "item.cataclysm_spellbooks.excelsius_chestplate.desc2": "なんの燃料やブーストの制限なしにエリトラ飛行ができる",
+    "item.cataclysm_spellbooks.excelsius_leggings.desc": "落下ダメージ無効",
+    "item.cataclysm_spellbooks.excelsius_leggings.desc2": "すべての落下ダメージが無効化される",
+    "item.cataclysm_spellbooks.excelsius_boots.desc": "二足ブースター",
+    "item.cataclysm_spellbooks.excelsius_boots.desc_shift": "シフトキーで詳細を表示",
+    "item.cataclysm_spellbooks.excelsius_boots.desc2": " %s を押してジャンプブーストを発動し、周囲の生物に着火する",
+    "item.cataclysm_spellbooks.excelsius_boots.desc3": " %s をスニーク中に押してホバーモードへ切り替える",
+    "item.cataclysm_spellbooks.excelsius_boots.desc4": " %s を飛行中に押して周囲の大気を燃焼させ、周囲の生物を燃やす",
+
+    "item.cataclysm_spellbooks.engineer_hood": "エンジニアのフード",
+    "item.cataclysm_spellbooks.engineer_suit": "エンジニアのスーツ",
+    "item.cataclysm_spellbooks.engineer_leggings": "エンジニアのパンツ",
+    "item.cataclysm_spellbooks.engineer_boots": "エンジニアのブーツ",
+
+    "item.cataclysm_spellbooks.leviathans_blessing": "リヴァイアサンの祝福",
+    "item.cataclysm_spellbooks.leviathans_blessing.desc": "深淵のデバフに対して耐性を得る",
+    "item.cataclysm_spellbooks.adapter": "アダプター",
+    "item.cataclysm_spellbooks.adapter.desc": "アダプターの恩恵は雷とテクノマンシーの魔法威力に共通する",
+    "item.cataclysm_spellbooks.necklace_of_thoth": "トト神のネックレス",
+    "item.cataclysm_spellbooks.necklace_of_thoth.desc": "砂漠の呪いに対して耐性を得る",
+    "item.cataclysm_spellbooks.burst_sheath": "爆発の鞘",
+    "item.cataclysm_spellbooks.burst_sheath.desc": "2倍のダメージを与える。15秒のクールタイム",
+    "item.cataclysm_spellbooks.mechanical_brace": "機械仕掛けの補強装具",
+    "item.cataclysm_spellbooks.mechanical_brace.desc": "クールダウンの回復速度が上昇し、注入された魔法の能力が上がる",
+
+    "item.cataclysm_spellbooks.necklace_of_the_past": "過ぎし日のネックレス",
+
+    "item.cataclysm_spellbooks.abyssal_upgrade_orb": "深淵のアップグレードオーブ",
+    "item.cataclysm_spellbooks.technomancy_upgrade_orb": "テクノマンシーのアップグレードオーブ",
+
+    "item.cataclysm_spellbooks.ancient_ancient_remnant_spawn_egg": "超古代の魔獣の骸",
+
+    "display.cataclysm_spellbooks.hover_disabled": "ホバーモード:停止",
+    "display.cataclysm_spellbooks.hover_enabled": "ホバーモード:起動",
+
+    "jukebox_song.cataclysm_spellbooks.strange_disc": "??? - 奇妙な媒体",
+
+    "spell.cataclysm_spellbooks.void_beam": "噴淵",
+    "spell.cataclysm_spellbooks.void_beam.guide": "深淵の熱線を発する次元の狭間を作り出す",
+　
+    "spell.cataclysm_spellbooks.void_rune": "召喚:虚無のルーン",
+    "spell.cataclysm_spellbooks.void_rune.guide": "選択した対象に虚無のルーンを発動する",
+
+    "spell.cataclysm_spellbooks.dimensional_rift": "次元自在",
+    "spell.cataclysm_spellbooks.dimensional_rift.guide": "次元の裂け目を発動する",
+
+    "spell.cataclysm_spellbooks.abyssal_slash": "潮流の裂傷",
+    "spell.cataclysm_spellbooks.abyssal_slash.guide": "前方を切り裂き、ダメージを与える",
+
+    "spell.cataclysm_spellbooks.abyssal_blast": "深淵のビーム",
+    "spell.cataclysm_spellbooks.abyssal_blast.guide": "ブロックをも破壊し深淵の炎焼を付与する破滅的な熱線を放つ",
+
+    "spell.cataclysm_spellbooks.abyssal_predator": "深淵の捕食者",
+    "spell.cataclysm_spellbooks.abyssal_predator.guide": "移動速度と攻撃速度が上昇し、雨にあたっていたり水に触れているとさらに上昇する",
+
+    "spell.cataclysm_spellbooks.depth_charge": "深淵機雷",
+    "spell.cataclysm_spellbooks.depth_charge.guide": "周囲に海雷を召喚する",
+
+    "spell.cataclysm_spellbooks.conjure_abyssal_gnawer": "召喚:深淵の牙",
+    "spell.cataclysm_spellbooks.conjure_abyssal_gnawer.guide": "戦闘の支援をしてくれる深淵のグナウアーを召喚する",
+
+    "spell.cataclysm_spellbooks.tidal_grab": "深淵触傷",
+    "spell.cataclysm_spellbooks.tidal_grab.guide": "深海の触手を召喚する",
+
+    "spell.cataclysm_spellbooks.infernal_strike": "炎剣射出",
+    "spell.cataclysm_spellbooks.infernal_strike.guide": "小型のインシネレイターを射出し、相手は焔の烙印を押される",
+
+    "spell.cataclysm_spellbooks.incineration": "業炎",
+    "spell.cataclysm_spellbooks.incineration.guide": "直線状に炎を噴出させる。敵は焔の烙印を押される",
+
+    "spell.cataclysm_spellbooks.conjure_ignited_reinforcement": "強火鍛冶",
+    "spell.cataclysm_spellbooks.conjure_ignited_reinforcement.guide": "戦闘を支援してくれる燃え盛る戦魂と燃え盛る霊魂を召喚する",
+
+    "spell.cataclysm_spellbooks.ashen_breath": "灰の息吹",
+    "spell.cataclysm_spellbooks.ashen_breath.guide": "敵に灰の息吹を吹きかける",
+
+    "spell.cataclysm_spellbooks.bone_storm": "骨端火塵",
+    "spell.cataclysm_spellbooks.bone_storm.guide": "燃える骨を周囲に射出する",
+
+    "spell.cataclysm_spellbooks.piercing_bone": "灼骨",
+    "spell.cataclysm_spellbooks.piercing_bone.guide": "燃える骨を射出する。特定の回数使用すると全方位に放出する",
+
+    "spell.cataclysm_spellbooks.hellish_blade": "失烙炎",
+    "spell.cataclysm_spellbooks.hellish_blade.guide": "インシネレイターのレプリカを敵に落下させ、大ダメージと同時に敵は炎の烙印を押される",
+
+    "spell.cataclysm_spellbooks.abyss_fireball": "炎の魔弾",
+    "spell.cataclysm_spellbooks.abyss_fireball.guide": "体力によって威力が変動するイグニスの火弾を相手に射出する。敵は炎の烙印を押される",
+
+    "spell.cataclysm_spellbooks.amethyst_puncture": "紫水鍾",
+    "spell.cataclysm_spellbooks.amethyst_puncture.guide": "アメジストの塊を発射する",
+
+    "spell.cataclysm_spellbooks.gravity_storm": "虚空旋風",
+    "spell.cataclysm_spellbooks.gravity_storm.guide": "見ている向きに破滅的な虚空の渦を呼び出す",
+
+    "spell.cataclysm_spellbooks.void_bulwark": "虚無の隆起",
+    "spell.cataclysm_spellbooks.void_bulwark.guide": "虚空のルーンをプレイヤーの周囲に召喚する",
+
+    "spell.cataclysm_spellbooks.gravitation_pull": "挽誘因力",
+    "spell.cataclysm_spellbooks.gravitation_pull.guide": "あなたの周囲の重力を操作し、強い重力で周囲の生物を引き寄せる",
+
+    "spell.cataclysm_spellbooks.sandstorm": "砂嵐",
+    "spell.cataclysm_spellbooks.sandstorm.guide": "プレイヤーの周囲で回転する砂嵐を呼び出す。砂嵐は敵に操作を反転させる効果を与える",
+
+    "spell.cataclysm_spellbooks.desert_winds": "熱砂",
+    "spell.cataclysm_spellbooks.desert_winds.guide": "小型の砂嵐を呼び出し、前方の敵にダメージを与える",
+
+    "spell.cataclysm_spellbooks.monolith_crash": "石碑召喚",
+    "spell.cataclysm_spellbooks.monolith_crash.guide": "頭上に砂漠の石碑を召喚し円形にダメージを与える",
+
+    "spell.cataclysm_spellbooks.malevolent_battlefield": "血塗れた戦場",
+    "spell.cataclysm_spellbooks.malevolent_battlefield.guide": "周囲に幻影のハルバードを召喚し、敵に大ダメージを与える",
+
+    "spell.cataclysm_spellbooks.forgone_rage": "雪怨",
+    "spell.cataclysm_spellbooks.forgone_rage.guide": "恨みを晴らすため憤怒で体を満たし、攻撃するにつれ攻撃力が上がる。怒りが鎮まったあと、一時的に弱体化する",
+
+    "spell.cataclysm_spellbooks.conjure_koboldiator": "召喚:古の重戦士の骸",
+    "spell.cataclysm_spellbooks.conjure_koboldiator.guide": "戦闘を支援してくれる古の重戦士の骸を召喚する",
+
+    "spell.cataclysm_spellbooks.pilfer": "略奪",
+    "spell.cataclysm_spellbooks.pilfer.guide": "ターゲットのアイテムをくすねる",
+
+    "spell.cataclysm_spellbooks.summon_koboleton": "召喚:古の爬虫類の骸",
+    "spell.cataclysm_spellbooks.summon_koboleton.guide": "古の爬虫類の骸の一団を召喚する",
+
+    "spell.cataclysm_spellbooks.cursed_rush": "怨恨の突進",
+    "spell.cataclysm_spellbooks.cursed_rush.guide": "見ている方へ突進する。開始地点に幻影のハルバードを召喚する。通り道の生物はダメージを受ける",
+
+    "spell.cataclysm_spellbooks.conjure_thralls": "召喚:腐敗奴隷",
+    "spell.cataclysm_spellbooks.conjure_thralls.guide": "ドラウグルとロイヤルドラウグルの一団を召喚する",
+
+    "spell.cataclysm_spellbooks.tectonic_tremble": "地殻変動",
+    "spell.cataclysm_spellbooks.tectonic_tremble.guide": "地面を揺らし、周辺の敵にダメージを与えて吹き飛ばす",
+
+    "spell.cataclysm_spellbooks.conjure_amethyst_crab": "召喚:アメジストガニ",
+    "spell.cataclysm_spellbooks.conjure_amethyst_crab.guide": "稀少なアメジストガニを戦闘用に召喚する",
+
+    "spell.cataclysm_spellbooks.laserbolt": "レーザーボルト",
+    "spell.cataclysm_spellbooks.laserbolt.guide": "レーザーボルトを放つ",
+
+    "spell.cataclysm_spellbooks.atomic_laser": "原子砲",
+    "spell.cataclysm_spellbooks.atomic_laser.guide": "見ている方向へ破滅的なデスレーザーを照射する。発動中は動くことができない",
+
+    "spell.cataclysm_spellbooks.emp_blast": "EMP",
+    "spell.cataclysm_spellbooks.emp_blast.guide": "EMPパルスを放出する。周囲の生物をスタンさせる",
+
+    "spell.cataclysm_spellbooks.lock_on": "ロックオン",
+    "spell.cataclysm_spellbooks.lock_on.guide": "ターゲットを捕捉し、短時間行動不能にする",
+
+    "spell.cataclysm_spellbooks.construct_watchers": "設計:ウォッチャー",
+    "spell.cataclysm_spellbooks.construct_watchers.guide": "戦闘を支援してくれるウォッチャーを召喚する",
+
+    "spell.cataclysm_spellbooks.construct_prowler": "設計:プラウラー",
+    "spell.cataclysm_spellbooks.construct_prowler.guide": "戦闘を支援してくれるプラウラーを召喚する",
+
+    "spell.cataclysm_spellbooks.ddos": "分散型サービス拒否",
+    "spell.cataclysm_spellbooks.ddos.guide": "周囲の生物の魔法によるエフェクトを解除し、召喚された物を消去する",
+
+    "spell.cataclysm_spellbooks.dos_swarm": "DoS攻撃",
+    "spell.cataclysm_spellbooks.dos_swarm.guide": "魔法によるエフェクトを解除させ、近くに敵がいれば自爆して敵にのみダメージを与えるウォッチャーの一団を召喚する",
+
+    "spell.cataclysm_spellbooks.shutdown": "シャットダウン",
+    "spell.cataclysm_spellbooks.shutdown.guide": "ターゲットの機能を停止させる。このエフェクトがある間、敵はダメージも受けない",
+
+    "spell.cataclysm_spellbooks.rewire": "再配備",
+    "spell.cataclysm_spellbooks.rewire.guide": "召喚したものにのみ効果がある。攻撃力と移動速度が上昇するが、防御力と防具強度は減少する",
+
+    "spell.cataclysm_spellbooks.hardware_update": "ハードウェアアップデート",
+    "spell.cataclysm_spellbooks.hardware_update.guide": "あなた自身をアップデートし、攻撃力と防御力を上昇させる。 帯電、ヘイスト、ソフトウェアアップデートと同時に使用することはできない",
+
+    "spell.cataclysm_spellbooks.software_update": "ソフトウェアアップデート",
+    "spell.cataclysm_spellbooks.software_update.guide": "あなた自身をアップデートし、移動速度とクールダウン回復速度を上昇させる。帯電、ヘイスト、ハードウェアアップデートと同時に使用することはできない",
+
+    "spell.cataclysm_spellbooks.missile_launch": "ミサイル集中砲火",
+    "spell.cataclysm_spellbooks.missile_launch.guide": "敵をホーミングするウィザー追尾ミサイルを発射する",
+
+    "spell.cataclysm_spellbooks.aerial_assault": "空爆支援",
+    "spell.cataclysm_spellbooks.aerial_assault.guide": "ウィザーミサイルを上空から発射させる",
+
+    "spell.cataclysm_spellbooks.intrusion_prevention_system": "侵入防止システム",
+    "spell.cataclysm_spellbooks.intrusion_prevention_system.guide": "自分と周囲の召喚したものを不正侵入から防止して, 発射体からのダメージを減らし、さらに召喚したものがカウンタースペルによる削除されないようにする",
+
+    "spell.cataclysm_spellbooks.overcharged": "過充電",
+    "spell.cataclysm_spellbooks.overcharged.guide": "通常の限界を超えてエネルギーを循環させる。特定のアイテムとシナジーがあり、それぞれ効果が違う",
+
+    "spell.cataclysm_spellbooks.parting_shot": "決別の一斉射撃",
+    "spell.cataclysm_spellbooks.parting_shot.guide": "強力なエネルギーが込められた2本のレーザーを放ち、衰弱効果を与える",
+
+    "spell.cataclysm_spellbooks.surveillance_drone": "設計:メンテナンス用ドローン",
+    "spell.cataclysm_spellbooks.surveillance_drone.guide": "メンテナンスドローンをあなたが召喚したものの頭上に召喚し、あなたと周囲のあなたの召喚したものを回復する",
+
+    "spell.cataclysm_spellbooks.flash_bang": "フラッシュバン",
+    "spell.cataclysm_spellbooks.flash_bang.guide": "攻撃性能のないフラッシュバンを投げ、敵に暗闇、盲目、弱体化を付与する",
+
+    "spell.cataclysm_spellbooks.disabling_swipe": "機能停止スワイプ",
+    "spell.cataclysm_spellbooks.disabling_swipe.guide": "前方を切り払い、敵に機能停止エフェクトを与える。この効果がある間、敵はどんな手段でも体力を回復できない",
+
+    "spell.cataclysm_spellbooks.gear_shift": "ギアチェンジ",
+    "spell.cataclysm_spellbooks.gear_shift.guide": "プレイヤーの見ている方へダッシュする。もしスニークをしていれば、視点にかかわらず上にジャンプする",
+
+    "spell.cataclysm_spellbooks.reboot": "再起動",
+    "spell.cataclysm_spellbooks.reboot.guide": "システムを再起動し、あなたと周囲のあなたが召喚したものを回復する",
+
+    "spell.cataclysm_spellbooks.phantasmal_blade": "幻影の刃",
+    "spell.cataclysm_spellbooks.phantasmal_blade.guide": "武器を地面にたたきつけ、斧の刃を周囲に放出する",
+
+    "spell.cataclysm_spellbooks.comet_shower": "火炎爆弾",
+    "spell.cataclysm_spellbooks.comet_shower.guide": "炎の爆弾を射出し、フレアジェットを発生させる",
+
+    "spell.cataclysm_spellbooks.meteor_spew": "溶岩砲",
+    "spell.cataclysm_spellbooks.meteor_spew.guide": "溶岩爆弾を放つ。着弾地点に一時的に溶岩を生成する",
+
+    "spell.cataclysm_spellbooks.conjure_coral_golem": "召喚:サンゴゴーレム",
+    "spell.cataclysm_spellbooks.conjure_coral_golem.guide": "戦闘を支援してくれるサンゴゴーレムの一団を召喚する",
+
+    "spell.cataclysm_spellbooks.conjure_coralssus": "召喚:サンゴの怪物",
+    "spell.cataclysm_spellbooks.conjure_coralssus.guide": "乗って戦うことができるサンゴの怪物を召喚する",
+
+    "spell.cataclysm_spellbooks.thoths_witness": "トト神の証人",
+    "spell.cataclysm_spellbooks.thoths_witness.guide": "トト神の祝福において、短い間乗って戦うことができる古の魔獣の魂を呼び戻す",
+
+    "spell.cataclysm_spellbooks.pharaohs_wrath": "ファラオの怒り",
+    "spell.cataclysm_spellbooks.pharaohs_wrath.guide": "ファラオの怒りで体を満たし、攻撃を受けるたび攻撃力と魔法ダメージを増加させる。怒りが鎮まったあと、一時的に弱体化する",
+
+    "spell.cataclysm_spellbooks.hemorrhaging_impact": "血濃水薄",
+    "spell.cataclysm_spellbooks.hemorrhaging_impact.guide": "武器を地で満たし、血晶化された槍と針を生み出す。与えたダメージの75%を回復する",
+
+    "spell.cataclysm_spellbooks.scorched_earth": "不毛の大地",
+    "spell.cataclysm_spellbooks.scorched_earth.guide": "武器を熱で満たし、溶けだした銃弾を放つ。銃弾は範囲ダメージを残し、この範囲の生物は火炎ダメージを受ける",
+
+    "spell.cataclysm_spellbooks.cryopiercer": "-273℃",
+    "spell.cataclysm_spellbooks.cryopiercer.guide": "武器を凍り付かせ、極低温銃弾を放つ。この銃弾は生物を氷漬けにして行動不能にする",
+
+    "spell.cataclysm_spellbooks.quick_strike": "バーストストライク",
+    "spell.cataclysm_spellbooks.quick_strike.guide": "ターゲットを何度も切り刻む。相手に機能停止効果を与える。与えたダメージの35%を回復する",
+
+    "spell.cataclysm_spellbooks.final_rend": "一刀両断",
+    "spell.cataclysm_spellbooks.final_rend.guide": "武器に大きな力を込めて、敵を両断する。機能停止効果を与える。与えたダメージ分をそのまま自分が回復する",
+
+    "spell.cataclysm_spellbooks.conjure_clawdian": "召喚:クローディアン",
+    "spell.cataclysm_spellbooks.conjure_clawdian.guide": "戦闘を支援してくれるクローディアンを召喚する",
+
+    "spell.cataclysm_spellbooks.hijack": "乗っ取り",
+    "spell.cataclysm_spellbooks.hijack.guide": "相手の召喚したものを乗っ取る",
+
+
+    "ui.cataclysm_spellbooks.void_beam": "ディープリングの戦士が使っていたような深淵のビームを放つ",
+    "ui.cataclysm_spellbooks.void_rune": "ターゲットの位置に虚無のルーンを召喚する",
+    "ui.cataclysm_spellbooks.dimensional_rift_spell.lifespan": "%d秒間持続する次元の裂け目を作り出す",
+    "ui.cataclysm_spellbooks.gnawer_count": "%d体召喚",
+    "ui.cataclysm_spellbooks.range": "%d召喚上限に達している",
+    "ui.cataclysm_spellbooks.incinerator_damage": "インシネレイターをメインハンドに持っているとき、%dダメージを与えるようになる",
+    "ui.cataclysm_spellbooks.incineration_duration": "%d秒持続する",
+    "ui.cataclysm_spellbooks.ignited_count": "%d体召喚",
+    "ui.cataclysm_spellbooks.bone_speed_1": "速度 %d",
+    "ui.cataclysm_spellbooks.bone_speed_2": "速度 %d",
+    "ui.cataclysm_spellbooks.bone_speed_3": "速度 %d",
+    "ui.cataclysm_spellbooks.blazing_bone_speed": "速度 %d",
+    "ui.cataclysm_spellbooks.fireball_details": "体力に応じて変化する。体力が30%以下になると、強力になる",
+    "ui.cataclysm_spellbooks.recast_count": "クールダウンになる前に%d回使用できる",
+    "ui.cataclysm_spellbooks.amethyst_speed": "アメジストの塊を速度%dで発射する",
+    "ui.cataclysm_spellbooks.gravity_storm.lifespan": "%d秒持続する虚空の渦を召喚する",
+    "ui.cataclysm_spellbooks.difference": "速度%dで生物に影響する",
+    "ui.cataclysm_spellbooks.gravitation": "生物を引き寄せる。スニークしている間は、生物を弾き飛ばす",
+    "ui.cataclysm_spellbooks.sandstorm.lifespan": "%d秒持続する砂嵐を生み出す",
+    "ui.cataclysm_spellbooks.sandstorm_amount": "%dつのプレイヤーの周囲で回転する砂嵐を召喚する",
+    "ui.cataclysm_spellbooks.windmill_rings": "%dつのリング",
+    "ui.cataclysm_spellbooks.windmill_amount": "1つのリングにつき%dのモノリス",
+    "ui.cataclysm_spellbooks.halberd_rings": "%dつのリング",
+    "ui.cataclysm_spellbooks.halberd_amount": "1つのリングにつき%dのハルバード",
+    "ui.cataclysm_spellbooks.soul_render_damage": "ソウルレンダーがメインハンドに持っているとき、%dダメージを与えるようになる",
+    "ui.cataclysm_spellbooks.forgone_rage_strikes": "1度の攻撃につき20%攻撃力を挙げる。4回が上限",
+    "ui.cataclysm_spellbooks.pilfer_priority": "オフハンドのアイテムを優先してくすねる",
+    "ui.cataclysm_spellbooks.koboleton_count": "%d体召喚",
+    "ui.cataclysm_spellbooks.koboldiator_count": "%d体召喚",
+    "ui.cataclysm_spellbooks.thrall_count": "%d体召喚",
+    "ui.cataclysm_spellbooks.halberd_rush": "開始地点にハルバードを生成しダメージを与える",
+    "ui.cataclysm_spellbooks.maledictus_armory_bonus": "ソウルレンダーかアナイヒレーターをメインハンドに持っているとき、%dダメージを与えるようになる",
+    "ui.cataclysm_spellbooks.crab_count": "%d体召喚",
+    "ui.cataclysm_spellbooks.underwater_damage_bonus": "水に触れていたり雨が降っていればさらに向上する",
+    "ui.cataclysm_spellbooks.watcher_count": "%d体召喚",
+    "ui.cataclysm_spellbooks.prowler_count": "%d体召喚",
+    "ui.cataclysm_spellbooks.forward_acceleration": "前方向への加速 %d",
+    "ui.cataclysm_spellbooks.upward_acceleration": "上方向への加速 %d",
+    "ui.cataclysm_spellbooks.summon_healing": "味方の回復 %d",
+    "ui.cataclysm_spellbooks.recast_bonus_damage": "与えたダメージ(再詠唱ごとに1ダメージ増加) %d",
+    "ui.cataclysm_spellbooks.effect_percentage": "過充電効果倍率 %d%",
+    "ui.cataclysm_spellbooks.howitzer_crouching": "しゃがんでいるときは、枯榴砲を撃つことができる",
+    "ui.cataclysm_spellbooks.phantom_blades": "幻影の刃 %d",
+    "ui.cataclysm_spellbooks.coral_golem_count": "%d体召喚",
+    "ui.cataclysm_spellbooks.coralssus_count": "%d体召喚",
+    "ui.cataclysm_spellbooks.remnant_count": "%d体の古の魔獣の魂",
+    "ui.cataclysm_spellbooks.kings_wrath_strikes": "1度ダメージを受けるごとに攻撃力を20%、魔法威力を5%上昇させる。4回が上限",
+    "ui.cataclysm_spellbooks.thoths_witness_scroll_failure": "トト神はこの魔法をスクロールから詠唱することをお許しになられない",
+    "ui.cataclysm_spellbooks.thoths_witness_armor_failure": "なたにはこの魔法を使う資格がない ファラオの聖なる装備を身にまとう必要がある",
+    "ui.cataclysm_spellbooks.quake_damage": "地震ダメージ%d",
+    "ui.cataclysm_spellbooks.needle_damage": "血の針ダメージ%d",
+    "ui.cataclysm_spellbooks.clawdian_count": "%d体召喚",
+
+
+    "entity.cataclysm_spellbooks.abyssal_gnawers": "深淵のグナウアー",
+    "entity.cataclysm_spellbooks.infernal_blade": "小型インシネレイター",
+    "entity.cataclysm_spellbooks.hellish_blade": "業炎の剣",
+    "entity.cataclysm_spellbooks.blazing_aoe": "広範炎",
+    "entity.cataclysm_spellbooks.summoned_ignited_revenant": "燃え盛る霊魂",
+    "entity.cataclysm_spellbooks.summoned_ignited_berserker": "燃え盛る戦魂",
+    "entity.cataclysm_spellbooks.summoned_koboldiator": "古の重戦士の骸",
+    "entity.cataclysm_spellbooks.summoned_koboleton": "古の爬虫類の骸",
+    "entity.cataclysm_spellbooks.summoned_draugr": "ドラウグル",
+    "entity.cataclysm_spellbooks.summoned_royal_draugr": "ロイヤルドラウグル",
+    "entity.cataclysm_spellbooks.summoned_elite_draugr": "エリートドラウグル",
+    "entity.cataclysm_spellbooks.summoned_aptrgangr": "アプトルガングル",
+    "entity.cataclysm_spellbooks.summoned_amethyst_crab": "アメジストガニ",
+    "entity.cataclysm_spellbooks.extended_laser_beam": "レーザービーム",
+    "entity.cataclysm_spellbooks.summoned_watcher": "ウォッチャー",
+    "entity.cataclysm_spellbooks.summoned_prowler": "プラウラー",
+    "entity.cataclysm_spellbooks.summoned_counterspell_watcher": "DoS ウォッチャー",
+    "entity.cataclysm_spellbooks.parting_shot": "決別の一斉射撃",
+    "entity.cataclysm_spellbooks.flash_bang": "フラッシュバン",
+    "entity.cataclysm_spellbooks.surveillance_drone": "メンテナンスドローン",
+    "entity.cataclysm_spellbooks.disabling_swipe": "機能停止スワイプ",
+    "entity.cataclysm_spellbooks.no_man_zone_aoe": "不可侵領域",
+    "entity.cataclysm_spellbooks.summoned_coral_golem": "サンゴゴーレム",
+    "entity.cataclysm_spellbooks.summoned_coralssus": "サンゴの怪物",
+    "entity.cataclysm_spellbooks.phantom_ancient_remnant": "古の魔獣の魂",
+    "entity.cataclysm_spellbooks.blood_crystal": "血晶化した槍",
+    "entity.cataclysm_spellbooks.molten_bullet": "溶けだした銃弾",
+    "entity.cataclysm_spellbooks.scorched_earth_aoe": "不毛の大地",
+    "entity.cataclysm_spellbooks.frozen_bullet": "極低温銃弾",
+    "entity.cataclysm_spellbooks.glacial_block": "氷河ブロック",
+    "entity.cataclysm_spellbooks.summoned_clawdian": "クローディアン",
+
+    "entity.cataclysm_spellbooks.ancient_ancient_remnant": "超古代の魔獣の骸",
+    "entity.cataclysm_spellbooks.nameless_sorcerer": "名もなき魔法使い (WIP)",
+
+    "death.attack.cataclysm_spellbooks.conjure_abyssal_gnawer": "%1$sは%2$sのグナウアーにバラバラにされた",
+    "death.attack.cataclysm_spellbooks.blazing_aoe": "%1$sは%2$sのブレイジングフィールドで火葬された",
+    "death.attack.cataclysm_spellbooks.hellish_blade": "%1$s は%2$sの業炎の剣で裁断された",
+    "death.attack.cataclysm_spellbooks.infernal_strike": "%1$s は %2$sの炎の剣で貫かれた",
+    "death.attack.cataclysm_spellbooks.summoned_ignited_revenant": "%1$sは%2$sの燃え盛る霊魂と魂の衝突をした",
+    "death.attack.cataclysm_spellbooks.summoned_ignited_berserker": "%1$sは%2$sの燃え盛る戦魂に百枚卸にされた",
+    "death.attack.cataclysm_spellbooks.summoned_koboldiator": "%1$sは%2$sの古の重戦士に叩きのめされた",
+    "death.attack.cataclysm_spellbooks.summoned_koboleton": "%1$sは%2$sの古の爬虫類の骸に砂漠の呪いを刻まれた",
+    "death.attack.cataclysm_spellbooks.summoned_draugr": "%1$sは%2$sのドラウグルに死肉を漁られた",
+    "death.attack.cataclysm_spellbooks.summoned_royal_draugr": "%1$sは%2$sのロイヤルドラウグルに死肉を漁られた",
+    "death.attack.cataclysm_spellbooks.summoned_elite_draugr": "%1$sは%2$sのエリートドラウグルに死肉を漁られた",
+    "death.attack.cataclysm_spellbooks.summoned_aptrgangr": "%1$sは%2$sのアプトルガングルに両断された",
+    "death.attack.cataclysm_spellbooks.summoned_amethyst_crab": "%1$sは%2$sのアメジストガニの爪で真っ二つにされた",
+    "death.attack.cataclysm_spellbooks.parting_shot": "%1$sは%2$sの決別の一斉射撃で原子にまで分解された",
+    "death.attack.cataclysm_spellbooks.surveillance_drone": "%1$sはどうにか%2$sのメンテナンスドローンにキルされることができた",
+    "death.attack.cataclysm_spellbooks.disabling_swipe": "%1$sのハードウェアは%2$sのスワイプで機能を停止した",
+    "death.attack.cataclysm_spellbooks.no_man_zone_aoe": "%1$sは%2$sの不可侵領域によって消却された",
+    "death.attack.cataclysm_spellbooks.blood_crystal": "%1$sは%2$sの血晶化された槍で串刺しにされた",
+    "death.attack.cataclysm_spellbooks.molten_bullet": "%1$sは%2$sの溶けだした銃弾で大やけどを負った",
+    "death.attack.cataclysm_spellbooks.scorched_earth_aoe": "%1$sは%2$sの不毛の大地で照り焼きにされた",
+    "death.attack.cataclysm_spellbooks.frozen_bullet": "%1$sの時間が%2$sの低温銃弾で止められた",
+    "death.attack.cataclysm_spellbooks.glacial_block": "%1$sは%2$sの氷河ブロックで氷漬けにされた",
+    "death.attack.cataclysm_spellbooks.summoned_clawdian": "%1$sは%2$sのクローディアンのクローで叩き潰された",
+
+    "death.attack.blazing_aoe.item": "%1$sは%2$sのブレイジングフィールドで%3$sを使いながら加熱処理された",
+    "death.attack.no_man_zone_aoe.item": "%1$sは%2$sの不可侵領域で%3$sを使いながら消却された",
+    "death.attack.cataclysm_spellbooks.scorched_earth_aoe.item": "%1$sは%2$sの不毛の大地で%3$sを使いながら照り焼きにされた",
+
+    "death.attack.cataclysm_spellbooks.conjure_abyssal_gnawer.item": "%1$sは%2$sのグナウアーに%3$sを使いながらバラバラにされた",
+    "death.attack.cataclysm_spellbooks.hellish_blade.item": "%1$sは%2$sの業炎の剣で%3$sを使いながら裁断された",
+    "death.attack.cataclysm_spellbooks.infernal_strike.item": "%1$sは%2$sの小型インシネレイターで%3$sを使いながら貫かれた",
+    "death.attack.cataclysm_spellbooks.summoned_ignited_revenant.item": "%1$sは%2$sの燃え盛る霊魂と%3$sを使いながら魂の衝突をした",
+    "death.attack.cataclysm_spellbooks.summoned_ignited_berserker.item": "%1$sは%2$sの燃え盛る戦魂に%3$sを使いながら百枚卸にされた",
+    "death.attack.cataclysm_spellbooks.parting_shot.item": "%1$sは%2$sの決別の一斉射撃で%3$sを使いながら原子にまで分解された",
+    "death.attack.cataclysm_spellbooks.surveillance_drone.item": "%1$sはどうにか%2$sのメンテナンスドローンに%3$sを使いながら殺されることができた",
+    "death.attack.cataclysm_spellbooks.disabling_swipe.item": "%1$sのハードウェアは%2$sのドゥームスクローリングで%3$sを使いながら機能停止させられた",
+    "death.attack.cataclysm_spellbooks.blood_crystal.item": "%1$sは%2$sの血晶化された槍で%3$sを使いながら串刺しにされた",
+    "death.attack.cataclysm_spellbooks.molten_bullet.item": "%1$sは%2$sの溶けだした銃弾で%3$sを使いながら大やけどを負った",
+    "death.attack.cataclysm_spellbooks.frozen_bullet.item": "%1$sの時間は%2$sの極低温銃弾で%3$sを使いながら止められた",
+    "death.attack.cataclysm_spellbooks.glacial_block.item": "%1$sは%2$sの氷河ブロックで%3$sを使いながら氷漬けにされた",
+    "death.attack.cataclysm_spellbooks.summoned_clawdian.item": "%1$sは%2$sのクローディアンのクローで%3$sを使いながら叩き潰された",
+
+    "the_nightwarden_adaptation.damage_type.cataclysm_spellbooks.abyssal_magic": "深淵魔法のダメージ",
+    "the_nightwarden_adaptation.damage_type.cataclysm_spellbooks.technomancy_magic": "テクノマンシー魔法のダメージ",
+
+    "ui.cataclysm_spellbooks.sand_spell": "砂漠"
+}

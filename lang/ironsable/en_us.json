@@ -1,0 +1,22 @@
+{
+  "itemGroup.ironsable.spells": "Ironsable Spells",
+  "spell.ironsable.maelstrom": "Maelstrom",
+  "spell.ironsable.maelstrom.guide": "The mirror of Gust: where Gust blows everything ahead of you away, Maelstrom drags it all in — creatures and assembled structures alike. Range grows with spell level.",
+  "spell.ironsable.tempests_grasp": "Tempest's Grasp",
+  "spell.ironsable.tempests_grasp.guide": "Raises a tornado on a distant structure or creature and hauls it toward you while you channel. Aim slightly off-centre to spin a hull. Reach and pull grow with spell level.",
+  "spell.ironsable.gyroscopic_spin": "Gyroscopic Spin",
+  "spell.ironsable.gyroscopic_spin.guide": "Channel to spin an assembled structure on its vertical axis without moving it an inch — the longer you hold, the faster it whirls. Aim to either side of the hull's centre to choose the direction. Reach and torque grow with spell level.",
+  "spell.ironsable.downburst": "Downburst",
+  "spell.ironsable.downburst.guide": "Charges for a moment, marking the ground where it will land, then slams every assembled structure in that zone straight down — including one hovering out of reach. Anything of yours caught in it is not spared. Range, radius and force grow with spell level.",
+  "spell.ironsable.stasis_lock": "Stasis Lock",
+  "spell.ironsable.stasis_lock.guide": "Channel to seize the structure you are looking at: it sheds all speed and spin in a fraction of a second and hangs frozen in place, gravity included. A haze of ender motes marks what you hold, thickening with the motion you strip away. Release and it drifts free again. Reach grows with spell level.",
+  "spell.ironsable.kinetic_barrier": "Kinetic Barrier",
+  "spell.ironsable.kinetic_barrier.guide": "Channel to raise a translucent blue force sphere over the ship you are standing on, shoving away any other structure that drifts too close. Does nothing if you are not aboard. The field always encloses the hull; its reach grows with spell level.",
+  "spell.ironsable.puppet_chains": "Puppet Chains",
+  "spell.ironsable.puppet_chains.guide": "Hurls a chain from your hand. It coils loosely around the first creature, player or small structure it meets, then snaps tight and locks it down: no moving, no attacking, no casting. While you channel, your catch is dragged toward wherever you look — walk it around, set it down gently, or whip your aim and slam it into a wall for damage that grows with the speed of the impact. Scroll to reel it in or push it away. Let go and it keeps whatever momentum it had. Sturdier creatures thrash free sooner, and a captured player can hammer their movement keys to break out. Hold duration and the size of structure you can lift both grow with spell level.",
+  "spell.ironsable.puppet_chains.too_heavy": "Too heavy for this chain — %s blocks against a limit of %s.",
+  "death.attack.ironsable.slammed": "%1$s was smashed against the scenery",
+  "death.attack.ironsable.slammed.player": "%1$s was smashed against the scenery by %2$s",
+  "spell.ironsable.elastic_tether": "Elastic Tether",
+  "spell.ironsable.elastic_tether.guide": "Arcane glue, in three casts. First cast marks the spot you are aiming at — a hull, a contraption, or plain terrain. Second cast marks a second spot, and the glue hauls the two marked spots together until they meet: two ships close block to block, while terrain never moves, so a ship glued to the ground locks there. Third cast snaps it. Lets go on its own after eight seconds. Reach grows with spell level."
+}

@@ -1,0 +1,15 @@
+# Registry dump
+# Registry: veil:property
+# Minecraft: 1.21.1
+# Entries: 9
+# Generated: 2026-12-22T17:08:22.4154385-05:00
+
+veil:bool raw_id=2 class=foundry.veil.api.client.registry.PropertyRegistry$PropertyType
+veil:float raw_id=0 class=foundry.veil.api.client.registry.PropertyRegistry$PropertyType
+veil:int raw_id=1 class=foundry.veil.api.client.registry.PropertyRegistry$PropertyType
+veil:mat3 raw_id=6 class=foundry.veil.api.client.registry.PropertyRegistry$PropertyType
+veil:mat4 raw_id=7 class=foundry.veil.api.client.registry.PropertyRegistry$PropertyType
+veil:sampler2d raw_id=8 class=foundry.veil.api.client.registry.PropertyRegistry$PropertyType
+veil:vec2 raw_id=3 class=foundry.veil.api.client.registry.PropertyRegistry$PropertyType
+veil:vec3 raw_id=4 class=foundry.veil.api.client.registry.PropertyRegistry$PropertyType
+veil:vec4 raw_id=5 class=foundry.veil.api.client.registry.PropertyRegistry$PropertyType

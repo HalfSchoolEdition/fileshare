@@ -1,0 +1,12 @@
+# Registry dump
+# Registry: veil:light_type
+# Minecraft: 1.21.1
+# Entries: 6
+# Generated: 2026-12-22T17:08:22.4066774-05:00
+
+contraptionlights:sublevel_point raw_id=4 class=foundry.veil.api.client.registry.LightTypeRegistry$LightType
+contraptionlights:world_light raw_id=5 class=foundry.veil.api.client.registry.LightTypeRegistry$LightType
+veil:area raw_id=2 class=foundry.veil.api.client.registry.LightTypeRegistry$LightType
+veil:directional raw_id=0 class=foundry.veil.api.client.registry.LightTypeRegistry$LightType
+veil:point raw_id=1 class=foundry.veil.api.client.registry.LightTypeRegistry$LightType
+veil:spot raw_id=3 class=foundry.veil.api.client.registry.LightTypeRegistry$LightType

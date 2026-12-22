@@ -1,0 +1,21 @@
+{
+    "enchantment.notenoughtrials.daredevil":"Śmiałek",
+    "enchantment.notenoughtrials.razor_tip":"Niczym Żyletka",
+    "enchantment.notenoughtrials.equity":"Sprawiedliwość",
+    "enchantment.notenoughtrials.storm_front":"Szturm z Powietrza",
+    "enchantment.notenoughtrials.sturdy_legs": "Nogi z Ołowiu",
+
+    "enchantment.notenoughtrials.daredevil.desc": "Uderzenie powoduje eksplozję, która może zadać obrażenia użytkownikowi w zależności od dystansu.",
+    "enchantment.notenoughtrials.razor_tip.desc": "Włócznie zadają podwójne obrażenia w momencie, gdy trafiają w przeciwnika samym czubkiem.",
+    "enchantment.notenoughtrials.equity.desc": "Siekiera zyskuje efekty Zaklętego Ognia II oraz Odrzutu II przeciwko wrogom trzymającym miecz.",
+    "enchantment.notenoughtrials.storm_front.desc": "Powoduje ekplozję wietrznej kuli gdziekolwiek jest rzucona. Działa jak odnawialna wietrzna kula, jednakże nie chroni przed obrażeniami spowodowanymi upadkiem z wysokości.",
+    "enchantment.notenoughtrials.sturdy_legs.desc": "Chroni przed wieloma małymi obrażeniami zadawanym nogom i stopom. Tyczy się również obrażeń zadawanych przez rybiki cukrowe, kaktusy i małe kostki magmy.",
+
+    "filled_map.notenoughtrials.vertical_trial_chambers": "Mapa do kombat próby na głębokości",
+    "filled_map.notenoughtrials.trial_safehouse": "Mapa do Starej Kryjówki Czempiona Komnat",
+
+    "item.notenoughtrials.secret_key_single": "Sekretny Klucz A",
+    "item.notenoughtrials.ominous_secret_key_single": "Złowieszczy Sekretny Klucz A",
+    "item.notenoughtrials.secret_key_multiple": "Sekretny Klucz B",
+    "item.notenoughtrials.ominous_secret_key_multiple": "Złowieszczy Sekretny Klucz B"
+}

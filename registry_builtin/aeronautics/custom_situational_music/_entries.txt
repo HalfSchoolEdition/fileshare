@@ -1,0 +1,8 @@
+# Registry dump
+# Registry: aeronautics:custom_situational_music
+# Minecraft: 1.21.1
+# Entries: 2
+# Generated: 2026-12-22T17:08:21.1508706-05:00
+
+aeronautics:clear raw_id=0 class=dev.eriksonn.aeronautics.api.CustomSituationalMusic
+aeronautics:rain raw_id=1 class=dev.eriksonn.aeronautics.api.CustomSituationalMusic

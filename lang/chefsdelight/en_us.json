@@ -1,0 +1,17 @@
+{
+  "entity.minecraft.villager.chefsdelight.chef": "Chef",
+  "entity.minecraft.villager.chefsdelight.cook": "Cook",
+  "chefsdelight.configuration.title": "Village Structure Generation Config",
+  "chefsdelight.configuration.section.chefsdelight.common.toml": "Village Structure Generation",
+  "chefsdelight.configuration.section.chefsdelight.common.toml.title": "Village Structure Generation Config",
+  "chefsdelight.configuration.cookHousePlains": "Cook House Plains",
+  "chefsdelight.configuration.chefHousePlains": "Chef House Plains",
+  "chefsdelight.configuration.cookHouseDesert": "Cook House Desert",
+  "chefsdelight.configuration.chefHouseDesert": "Chef House Desert",
+  "chefsdelight.configuration.cookHouseTaiga": "Cook House Taiga",
+  "chefsdelight.configuration.chefHouseTaiga": "Chef House Taiga",
+  "chefsdelight.configuration.cookHouseSavanna": "Cook House Savanna",
+  "chefsdelight.configuration.chefHouseSavanna": "Chef House Savanna",
+  "chefsdelight.configuration.cookHouseSnowy": "Cook House Snowy",
+  "chefsdelight.configuration.chefHouseSnowy": "Chef House Snowy"
+}

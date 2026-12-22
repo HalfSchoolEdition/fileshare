@@ -1,0 +1,8 @@
+# Registry dump
+# Registry: integrated_api:json_conditions
+# Minecraft: 1.21.1
+# Entries: 2
+# Generated: 2026-12-22T17:08:21.2413286-05:00
+
+integrated_api:always_false raw_id=1 class=com.craisinlord.integrated_api.modinit.IAConditionsRegistry$$Lambda/0x000001cb8d6939c0
+integrated_api:always_true raw_id=0 class=com.craisinlord.integrated_api.modinit.IAConditionsRegistry$$Lambda/0x000001cb8d6937a0

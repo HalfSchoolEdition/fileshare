@@ -1,0 +1,15 @@
+# Registry dump
+# Registry: minecraft:worldgen/structure_placement
+# Minecraft: 1.21.1
+# Entries: 9
+# Generated: 2026-12-22T17:08:22.1305536-05:00
+
+betterjungletemples:jungle_temple raw_id=3 class=com.yungnickyoung.minecraft.betterjungletemples.module.StructurePlacementTypeModule$$Lambda/0x000001cb8a3e4c20
+cataclysm:cataclysm_random_spread raw_id=7 class=com.github.L_Ender.cataclysm.init.ModStructurePlacementType$$Lambda/0x000001cb8d5e3390
+integrated_api:advanced_random_spread raw_id=4 class=com.craisinlord.integrated_api.modinit.IAStructurePlacementType$$Lambda/0x000001cb8d5e2d30
+integrated_api:stronghold raw_id=5 class=com.craisinlord.integrated_api.modinit.IAStructurePlacementType$$Lambda/0x000001cb8d5e2f50
+minecraft:concentric_rings raw_id=1 class=net.minecraft.world.level.levelgen.structure.placement.StructurePlacementType$$Lambda/0x000001cb8a00cf90
+minecraft:random_spread raw_id=0 class=net.minecraft.world.level.levelgen.structure.placement.StructurePlacementType$$Lambda/0x000001cb8a00cf90
+paradise:bunkers raw_id=6 class=com.yelf42.paradise.registry.ModStructurePlacementTypes$$Lambda/0x000001cb8d5e3170
+supplementaries:random_spread_with_exclusion raw_id=8 class=net.mehvahdjukaar.supplementaries.reg.ModWorldgen$$Lambda/0x000001cb8d5e35b0
+yungsapi:enhanced_random_spread raw_id=2 class=com.yungnickyoung.minecraft.yungsapi.module.StructurePlacementTypeModule$$Lambda/0x000001cb8a3abcd8

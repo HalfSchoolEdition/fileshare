@@ -1,0 +1,13 @@
+# Registry dump
+# Registry: relics:scaling_models
+# Minecraft: 1.21.1
+# Entries: 7
+# Generated: 2026-12-22T17:08:22.3669031-05:00
+
+relics:additive raw_id=0 class=it.hurts.sskirillss.relics.scaling_models.AdditiveScalingModel
+relics:exponential raw_id=3 class=it.hurts.sskirillss.relics.scaling_models.ExponentialScalingModel
+relics:exponential_decay raw_id=1 class=it.hurts.sskirillss.relics.scaling_models.ExponentialDecayScalingModel
+relics:exponential_saturation raw_id=2 class=it.hurts.sskirillss.relics.scaling_models.ExponentialSaturationScalingModel
+relics:logarithmic raw_id=4 class=it.hurts.sskirillss.relics.scaling_models.LogarithmicScalingModel
+relics:multiplicative_base raw_id=5 class=it.hurts.sskirillss.relics.scaling_models.MultiplicativeBaseScalingModel
+relics:radical raw_id=6 class=it.hurts.sskirillss.relics.scaling_models.RadicalScalingModel

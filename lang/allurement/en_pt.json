@@ -1,0 +1,54 @@
+{
+  "#all": "",
+
+
+  "enchantment.allurement.reforming": "Gettin' Better Slowly",
+  "enchantment.allurement.reforming.desc": "Yer gadget be gettin' better slowly",
+  
+  
+
+
+  "#swords": "",
+
+
+  "enchantment.allurement.launch": "Pull o' Heavens",
+  "enchantment.allurement.launch.desc": "Launch ye foe sky high",
+  
+  
+  "enchantment.allurement.ascension_curse": "Evil witchery o' Ascension'",
+  "enchantment.allurement.ascension_curse.desc": "Yer cursed stuff ascend to tha heavens when dropped",
+  
+  
+  "enchantment.allurement.fleeting_curse": "Evil witchery o' cowardice",
+  "enchantment.allurement.fleeting_curse.desc": "Yer cursed stuff run away from all tha creatures n' beasts when dropped",
+
+
+  "#crossbow": "",
+
+
+  "enchantment.allurement.reeling": "Hookin'",
+  "enchantment.allurement.reeling.desc": "Hook yer target towards ye when th' bolt hits",
+  
+  
+  "enchantment.allurement.spread_of_ailments": "Spread o' dutchman's curse",
+  "enchantment.allurement.spread_of_ailments.desc": "Curse sailors you shoot with all ye active ailments",
+
+
+  "#armor_general": "",
+
+  "enchantment.allurement.alleviating": "Davy Jone's Healin'",
+  "enchantment.allurement.alleviating.desc": "Tharr coins o' experience now treat yer bad humors",
+
+  "enchantment.allurement.vengeance": "Arrrrrevenge",
+  "enchantment.allurement.vengeance.desc": "When ye ship takes a cannon, yer next cannon become stronger",
+
+
+  "#boots": "",
+
+  "enchantment.allurement.shockwave": "Cannonballlll",
+  "enchantment.allurement.shockwave.desc": "Hit all th' sailors near ye w' a big shockwave when ye fall",
+  "death.attack.allurement.shockwave": "%1$s got stomp'd",
+  "death.attack.allurement.shockwave.player": "%1$s was stomp'd by %2$s",
+  "death.attack.allurement.shockwave.player.item": "%1$s was stomp'd by %2$s usin' %3$s"
+
+}

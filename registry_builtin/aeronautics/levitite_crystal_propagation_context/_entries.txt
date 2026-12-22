@@ -1,0 +1,8 @@
+# Registry dump
+# Registry: aeronautics:levitite_crystal_propagation_context
+# Minecraft: 1.21.1
+# Entries: 2
+# Generated: 2026-12-22T17:08:21.1528765-05:00
+
+aeronautics:soul raw_id=1 class=dev.eriksonn.aeronautics.content.blocks.levitite.LevititeSoulCrystalPropagationContext
+aeronautics:standard raw_id=0 class=dev.eriksonn.aeronautics.content.blocks.levitite.LevititeCrystalPropagationContext

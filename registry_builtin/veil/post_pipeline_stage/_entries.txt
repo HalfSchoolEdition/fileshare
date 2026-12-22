@@ -1,0 +1,10 @@
+# Registry dump
+# Registry: veil:post_pipeline_stage
+# Minecraft: 1.21.1
+# Entries: 4
+# Generated: 2026-12-22T17:08:22.4096931-05:00
+
+veil:blit raw_id=0 class=foundry.veil.api.client.registry.PostPipelineStageRegistry$PipelineType
+veil:copy raw_id=1 class=foundry.veil.api.client.registry.PostPipelineStageRegistry$PipelineType
+veil:depth_function raw_id=3 class=foundry.veil.api.client.registry.PostPipelineStageRegistry$PipelineType
+veil:mask raw_id=2 class=foundry.veil.api.client.registry.PostPipelineStageRegistry$PipelineType
