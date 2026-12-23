@@ -1,14 +1,14 @@
 {
   "values": [
-    "gemsrealm:c/cataclysm/witherite_sheet",
+    "gemsrealm:c/cataclysm/enderite_sheet",
     "gemsrealm:c/cataclysm/ignitium_sheet",
     "gemsrealm:c/cataclysm/black_steel_sheet",
-    "gemsrealm:c/cataclysm/ancient_metal_sheet",
-    "gemsrealm:c/cataclysm/cursium_sheet",
     "gemsrealm:c/subterrous/wolfram_sheet",
+    "gemsrealm:c/cataclysm/cursium_sheet",
+    "gemsrealm:c/cataclysm/ancient_metal_sheet",
+    "gemsrealm:c/cataclysm/witherite_sheet",
     "gemsrealm:c/darkerdepths/forsaken_bronze_sheet",
-    "gemsrealm:c/legendary_monsters/enderitium_sheet",
-    "gemsrealm:c/cataclysm/enderite_sheet"
+    "gemsrealm:c/legendary_monsters/enderitium_sheet"
   ],
   "remove": []
 }

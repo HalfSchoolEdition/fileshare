@@ -1,12 +1,12 @@
 {
   "values": [
-    "everycomp:ru/minecraft/pale_oak_shrub",
-    "everycomp:ru/quark/blue_blossom_shrub",
-    "everycomp:ru/quark/lavender_blossom_shrub",
     "everycomp:ru/quark/ancient_shrub",
-    "everycomp:ru/quark/orange_blossom_shrub",
+    "everycomp:ru/quark/red_blossom_shrub",
+    "everycomp:ru/quark/lavender_blossom_shrub",
+    "everycomp:ru/quark/blue_blossom_shrub",
+    "everycomp:ru/minecraft/pale_oak_shrub",
     "everycomp:ru/quark/yellow_blossom_shrub",
-    "everycomp:ru/quark/red_blossom_shrub"
+    "everycomp:ru/quark/orange_blossom_shrub"
   ],
   "remove": []
 }

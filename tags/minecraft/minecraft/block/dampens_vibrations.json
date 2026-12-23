@@ -1,21 +1,21 @@
 {
   "values": [
-    "v_slab_compat:green_wool_vertical_slab",
     "v_slab_compat:black_wool_vertical_slab",
-    "v_slab_compat:lime_wool_vertical_slab",
-    "v_slab_compat:orange_wool_vertical_slab",
-    "v_slab_compat:light_gray_wool_vertical_slab",
-    "v_slab_compat:blue_wool_vertical_slab",
-    "v_slab_compat:purple_wool_vertical_slab",
-    "v_slab_compat:brown_wool_vertical_slab",
-    "v_slab_compat:pink_wool_vertical_slab",
-    "v_slab_compat:red_wool_vertical_slab",
-    "v_slab_compat:white_wool_vertical_slab",
-    "v_slab_compat:light_blue_wool_vertical_slab",
     "v_slab_compat:yellow_wool_vertical_slab",
-    "v_slab_compat:cyan_wool_vertical_slab",
     "v_slab_compat:magenta_wool_vertical_slab",
-    "v_slab_compat:gray_wool_vertical_slab"
+    "v_slab_compat:green_wool_vertical_slab",
+    "v_slab_compat:brown_wool_vertical_slab",
+    "v_slab_compat:light_blue_wool_vertical_slab",
+    "v_slab_compat:orange_wool_vertical_slab",
+    "v_slab_compat:purple_wool_vertical_slab",
+    "v_slab_compat:pink_wool_vertical_slab",
+    "v_slab_compat:blue_wool_vertical_slab",
+    "v_slab_compat:lime_wool_vertical_slab",
+    "v_slab_compat:gray_wool_vertical_slab",
+    "v_slab_compat:white_wool_vertical_slab",
+    "v_slab_compat:light_gray_wool_vertical_slab",
+    "v_slab_compat:red_wool_vertical_slab",
+    "v_slab_compat:cyan_wool_vertical_slab"
   ],
   "remove": []
 }

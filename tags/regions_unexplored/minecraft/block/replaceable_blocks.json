@@ -1,23 +1,23 @@
 {
   "values": [
-    "everycomp:ru/createdieselgenerators/chip_wood_branch",
-    "everycomp:ru/subterrous/rootwood_branch",
-    "everycomp:ru/darkerdepths/petrified_branch",
-    "everycomp:ru/mynethersdelight/powdery_branch",
-    "everycomp:ru/cataclysm/chorus_branch",
-    "everycomp:ru/minecraft/poplar_branch",
-    "everycomp:ru/subterrous/virid_branch",
     "everycomp:ru/minecraft/pale_oak_branch",
     "everycomp:ru/quark/azalea_branch",
+    "everycomp:ru/createdieselgenerators/chip_wood_branch",
+    "everycomp:ru/subterrous/virid_branch",
+    "everycomp:ru/subterrous/rootwood_branch",
     "everycomp:ru/quark/ancient_branch",
     "everycomp:ru/quark/blossom_branch",
-    "everycomp:ru/minecraft/pale_oak_shrub",
-    "everycomp:ru/quark/blue_blossom_shrub",
-    "everycomp:ru/quark/lavender_blossom_shrub",
+    "everycomp:ru/mynethersdelight/powdery_branch",
+    "everycomp:ru/cataclysm/chorus_branch",
+    "everycomp:ru/darkerdepths/petrified_branch",
+    "everycomp:ru/minecraft/poplar_branch",
     "everycomp:ru/quark/ancient_shrub",
-    "everycomp:ru/quark/orange_blossom_shrub",
+    "everycomp:ru/quark/red_blossom_shrub",
+    "everycomp:ru/quark/lavender_blossom_shrub",
+    "everycomp:ru/quark/blue_blossom_shrub",
+    "everycomp:ru/minecraft/pale_oak_shrub",
     "everycomp:ru/quark/yellow_blossom_shrub",
-    "everycomp:ru/quark/red_blossom_shrub"
+    "everycomp:ru/quark/orange_blossom_shrub"
   ],
   "remove": []
 }

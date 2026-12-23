@@ -1,15 +1,15 @@
 {
   "values": [
-    "gemsrealm:c/cataclysm/witherite_valve_handle",
+    "gemsrealm:c/cataclysm/enderite_valve_handle",
     "gemsrealm:c/cataclysm/ignitium_valve_handle",
     "gemsrealm:c/cataclysm/black_steel_valve_handle",
-    "gemsrealm:c/createpropulsion/platinum_valve_handle",
-    "gemsrealm:c/cataclysm/ancient_metal_valve_handle",
-    "gemsrealm:c/cataclysm/cursium_valve_handle",
     "gemsrealm:c/subterrous/wolfram_valve_handle",
+    "gemsrealm:c/createpropulsion/platinum_valve_handle",
+    "gemsrealm:c/cataclysm/cursium_valve_handle",
+    "gemsrealm:c/cataclysm/ancient_metal_valve_handle",
+    "gemsrealm:c/cataclysm/witherite_valve_handle",
     "gemsrealm:c/darkerdepths/forsaken_bronze_valve_handle",
-    "gemsrealm:c/legendary_monsters/enderitium_valve_handle",
-    "gemsrealm:c/cataclysm/enderite_valve_handle"
+    "gemsrealm:c/legendary_monsters/enderitium_valve_handle"
   ],
   "remove": []
 }
