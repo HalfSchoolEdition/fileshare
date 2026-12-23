@@ -1,0 +1,12 @@
+{
+  "values": [
+    "gemsrealm:mc/cataclysm/witherite_nugget",
+    "gemsrealm:mc/cataclysm/ignitium_nugget",
+    "gemsrealm:mc/cataclysm/cursium_nugget",
+    "gemsrealm:mc/minecraft/netherite_nugget",
+    "gemsrealm:mc/darkerdepths/forsaken_bronze_nugget",
+    "gemsrealm:mc/legendary_monsters/enderitium_nugget",
+    "gemsrealm:mc/cataclysm/enderite_nugget"
+  ],
+  "remove": []
+}

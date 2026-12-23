@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:cut_scorchia_bricks",
+    "create:cut_scorchia_brick_slab",
+    "v_slab_compat:create/cut_scorchia_brick_vertical_slab"
+  ],
+  "remove": []
+}

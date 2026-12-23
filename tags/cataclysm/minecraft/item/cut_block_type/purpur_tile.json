@@ -1,0 +1,8 @@
+{
+  "values": [
+    "cataclysm:purpur_tiles",
+    "cataclysm:purpur_tile_slab",
+    "v_slab_compat:cataclysm/purpur_tile_vertical_slab"
+  ],
+  "remove": []
+}

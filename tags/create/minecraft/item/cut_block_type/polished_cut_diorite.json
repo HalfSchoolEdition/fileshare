@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:polished_cut_diorite",
+    "create:polished_cut_diorite_slab",
+    "v_slab_compat:create/polished_cut_diorite_vertical_slab"
+  ],
+  "remove": []
+}

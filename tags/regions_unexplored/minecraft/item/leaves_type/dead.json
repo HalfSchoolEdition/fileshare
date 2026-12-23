@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:dead_leaves",
+    "regions_unexplored:dead_log",
+    "regions_unexplored:dead_sapling",
+    "everycomp:q/regions_unexplored/dead_hedge",
+    "everycomp:q/regions_unexplored/dead_leaf_carpet",
+    "regions_unexplored:dead_shrub"
+  ],
+  "remove": []
+}

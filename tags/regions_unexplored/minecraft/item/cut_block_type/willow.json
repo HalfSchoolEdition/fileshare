@@ -1,0 +1,8 @@
+{
+  "values": [
+    "regions_unexplored:willow_planks",
+    "regions_unexplored:willow_slab",
+    "v_slab_compat:regions_unexplored/willow_vertical_slab"
+  ],
+  "remove": []
+}

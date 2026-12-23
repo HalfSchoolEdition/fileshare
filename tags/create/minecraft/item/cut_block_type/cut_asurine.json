@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:cut_asurine",
+    "create:cut_asurine_slab",
+    "v_slab_compat:create/cut_asurine_vertical_slab"
+  ],
+  "remove": []
+}

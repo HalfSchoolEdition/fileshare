@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:cactus",
+    "minecraft:sweet_berry_bush",
+    "minecraft:campfire",
+    "minecraft:thorns",
+    {
+      "id": "ars_nouveau:sourceberry_bush",
+      "required": false
+    },
+    {
+      "id": "twilightforest:oreberry",
+      "required": false
+    },
+    {
+      "id": "twilightforest:thorns",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:spiked_rail",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stove_burn",
+      "required": false
+    }
+  ]
+}

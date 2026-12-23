@@ -1,0 +1,520 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_mythicmetals_adamantite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mythicmetals_carmot_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mythicmetals_morkite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mythicmetals_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mythicmetals_runite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mythicmetals_quadrillum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mythicmetals_starrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mythicmetals_adamantite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mythicmetals_carmot_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mythicmetals_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mythicmetals_runite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mythicmetals_quadrillum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mythicmetals_starrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_mythicmetals_kyber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_mythicmetals_orichalcum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_mythicmetals_adamantite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_mythicmetals_morkite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_mythicmetals_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_mythicmetals_prometheum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_mythicmetals_unobtainium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_mythicmetals_kyber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:cinnabar_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_mythicmetals_nether_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_mythicmetals_midas_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_mythicmetals_palladium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_mythicmetals_stormyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_nether_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_midas_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_palladium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_morkite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_orichalcum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_mythicmetals_prometheum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_mythicmetals_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_mythicmetals_runite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_mythicmetals_adamantite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_mythicmetals_morkite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_mythicmetals_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_bluestone_mythicmetals_runite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_mythicmetals_kyber_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_mythicmetals_adamantite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_mythicmetals_carmot_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_mythicmetals_morkite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_mythicmetals_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_mythicmetals_runite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_mythicmetals_nether_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_mythicmetals_midas_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_mythicmetals_palladium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_mythicmetals_stormyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mythicmetals_prometheum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_mythicmetals_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_mythicmetals_starrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_mythicmetals_prometheum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_chalk_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_mythicmetals_prometheum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_mythicmetals_morkite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_mythicmetals_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_mythicmetals_runite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_mythicmetals_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_mythicmetals_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_mythicmetals_quadrillum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_blunite_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_mythicmetals_adamantite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_mythicmetals_morkite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_mythicmetals_mythril_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_mythicmetals_runite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_mythicmetals_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_mythicmetals_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_mythicmetals_quadrillum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:wilderwild_gabbro_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_dacite_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pink_salt_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pink_salt_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_mythicmetals_manganese_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_chert_mythicmetals_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_mythicmetals_aquarium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_mythicmetals_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_flavolite_mythicmetals_end_stone_starrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_violecite_mythicmetals_end_stone_starrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_azure_jadestone_mythicmetals_end_stone_starrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_sandy_jadestone_mythicmetals_end_stone_starrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_virid_jadestone_mythicmetals_end_stone_starrite_ore",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "values": [
+    "quark:shingles",
+    "quark:shingles_slab",
+    "quark:shingles_vertical_slab"
+  ],
+  "remove": []
+}

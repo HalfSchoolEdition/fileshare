@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:cut_tuff",
+    "create:cut_tuff_slab",
+    "v_slab_compat:create/cut_tuff_vertical_slab"
+  ],
+  "remove": []
+}

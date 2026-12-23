@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:blackstone_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_basalt_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_marble_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_iceandfire_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_darkslate_iceandfire_sapphire_ore",
+      "required": false
+    }
+  ]
+}

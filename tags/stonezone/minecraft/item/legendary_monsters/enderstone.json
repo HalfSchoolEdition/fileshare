@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/legendary_monsters/cut_enderstone",
+    "stonezone:c/legendary_monsters/cut_enderstone_stairs",
+    "stonezone:c/legendary_monsters/cut_enderstone_wall",
+    "stonezone:c/legendary_monsters/cut_enderstone_bricks",
+    "stonezone:c/legendary_monsters/cut_enderstone_brick_stairs",
+    "stonezone:c/legendary_monsters/cut_enderstone_brick_wall",
+    "stonezone:c/legendary_monsters/polished_cut_enderstone",
+    "stonezone:c/legendary_monsters/polished_cut_enderstone_stairs",
+    "stonezone:c/legendary_monsters/polished_cut_enderstone_wall",
+    "stonezone:c/legendary_monsters/small_enderstone_bricks",
+    "stonezone:c/legendary_monsters/small_enderstone_brick_stairs",
+    "stonezone:c/legendary_monsters/small_enderstone_brick_wall",
+    "stonezone:c/legendary_monsters/layered_enderstone",
+    "stonezone:c/legendary_monsters/enderstone_pillar",
+    "legendary_monsters:enderstone"
+  ],
+  "remove": []
+}

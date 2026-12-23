@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft:dark_oak_leaves",
+    "minecraft:dark_oak_log",
+    "minecraft:dark_oak_sapling",
+    "quark:dark_oak_hedge",
+    "quark:dark_oak_leaf_carpet",
+    "regions_unexplored:dark_oak_shrub"
+  ],
+  "remove": []
+}

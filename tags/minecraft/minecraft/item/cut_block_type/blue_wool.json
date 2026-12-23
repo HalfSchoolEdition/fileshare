@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:blue_wool",
+    "minecraft:blue_wool_slab",
+    "v_slab_compat:blue_wool_vertical_slab"
+  ],
+  "remove": []
+}

@@ -1,0 +1,56 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:andesite_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_mythicmetals_nether_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_nether_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_limestone_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_mythicmetals_nether_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pink_salt_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_rose_pink_salt_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:galosphere_pastel_pink_salt_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_mythicmetals_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_mythicmetals_banglum_ore",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:polished_cut_ochrum",
+    "create:polished_cut_ochrum_slab",
+    "v_slab_compat:create/polished_cut_ochrum_vertical_slab"
+  ],
+  "remove": []
+}

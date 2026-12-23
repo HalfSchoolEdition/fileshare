@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#the_beyond:is_tainted"
+  ],
+  "remove": [
+    "the_beyond:the_paths",
+    "#the_beyond:is_farlands"
+  ]
+}

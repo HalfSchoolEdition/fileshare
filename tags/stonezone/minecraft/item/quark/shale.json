@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/quark/cut_shale",
+    "stonezone:c/quark/cut_shale_stairs",
+    "stonezone:c/quark/cut_shale_wall",
+    "stonezone:c/quark/cut_shale_bricks",
+    "stonezone:c/quark/cut_shale_brick_stairs",
+    "stonezone:c/quark/cut_shale_brick_wall",
+    "stonezone:c/quark/polished_cut_shale",
+    "stonezone:c/quark/polished_cut_shale_stairs",
+    "stonezone:c/quark/polished_cut_shale_wall",
+    "stonezone:c/quark/small_shale_bricks",
+    "stonezone:c/quark/small_shale_brick_stairs",
+    "stonezone:c/quark/small_shale_brick_wall",
+    "stonezone:c/quark/layered_shale",
+    "stonezone:c/quark/shale_pillar",
+    "quark:shale"
+  ],
+  "remove": []
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/the_beyond/cut_pearl",
+    "stonezone:c/the_beyond/cut_pearl_stairs",
+    "stonezone:c/the_beyond/cut_pearl_wall",
+    "stonezone:c/the_beyond/cut_pearl_bricks",
+    "stonezone:c/the_beyond/cut_pearl_brick_stairs",
+    "stonezone:c/the_beyond/cut_pearl_brick_wall",
+    "stonezone:c/the_beyond/polished_cut_pearl",
+    "stonezone:c/the_beyond/polished_cut_pearl_stairs",
+    "stonezone:c/the_beyond/polished_cut_pearl_wall",
+    "stonezone:c/the_beyond/small_pearl_bricks",
+    "stonezone:c/the_beyond/small_pearl_brick_stairs",
+    "stonezone:c/the_beyond/small_pearl_brick_wall",
+    "stonezone:c/the_beyond/layered_pearl",
+    "stonezone:c/the_beyond/pearl_pillar",
+    "the_beyond:pearl"
+  ],
+  "remove": []
+}

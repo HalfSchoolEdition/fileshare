@@ -1,0 +1,9 @@
+{
+  "values": [
+    "regions_unexplored:apple_oak_leaves",
+    "regions_unexplored:apple_oak_sapling",
+    "everycomp:q/regions_unexplored/apple_oak_hedge",
+    "everycomp:q/regions_unexplored/apple_oak_leaf_carpet"
+  ],
+  "remove": []
+}

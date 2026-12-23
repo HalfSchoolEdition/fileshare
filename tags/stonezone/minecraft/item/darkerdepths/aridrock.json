@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/darkerdepths/cut_aridrock",
+    "stonezone:c/darkerdepths/cut_aridrock_stairs",
+    "stonezone:c/darkerdepths/cut_aridrock_wall",
+    "stonezone:c/darkerdepths/cut_aridrock_bricks",
+    "stonezone:c/darkerdepths/cut_aridrock_brick_stairs",
+    "stonezone:c/darkerdepths/cut_aridrock_brick_wall",
+    "stonezone:c/darkerdepths/polished_cut_aridrock",
+    "stonezone:c/darkerdepths/polished_cut_aridrock_stairs",
+    "stonezone:c/darkerdepths/polished_cut_aridrock_wall",
+    "stonezone:c/darkerdepths/small_aridrock_bricks",
+    "stonezone:c/darkerdepths/small_aridrock_brick_stairs",
+    "stonezone:c/darkerdepths/small_aridrock_brick_wall",
+    "stonezone:c/darkerdepths/layered_aridrock",
+    "stonezone:c/darkerdepths/aridrock_pillar",
+    "darkerdepths:aridrock"
+  ],
+  "remove": []
+}

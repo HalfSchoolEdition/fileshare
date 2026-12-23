@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:cut_veridium",
+    "create:cut_veridium_slab",
+    "v_slab_compat:create/cut_veridium_vertical_slab"
+  ],
+  "remove": []
+}

@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:cobblestone",
+    "minecraft:cobblestone_slab",
+    "quark:cobblestone_vertical_slab"
+  ],
+  "remove": []
+}

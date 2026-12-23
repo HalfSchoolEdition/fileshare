@@ -1,0 +1,8 @@
+{
+  "values": [
+    "regions_unexplored:eucalyptus_planks",
+    "regions_unexplored:eucalyptus_slab",
+    "v_slab_compat:regions_unexplored/eucalyptus_vertical_slab"
+  ],
+  "remove": []
+}

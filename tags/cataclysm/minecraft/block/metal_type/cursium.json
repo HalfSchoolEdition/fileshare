@@ -1,0 +1,25 @@
+{
+  "values": [
+    "cataclysm:cursium_block",
+    "gemsrealm:c/cataclysm/cursium_casing",
+    "gemsrealm:c/cataclysm/cursium_encased_shaft",
+    "gemsrealm:c/cataclysm/cursium_encased_cogwheel",
+    "gemsrealm:c/cataclysm/cursium_encased_large_cogwheel",
+    "gemsrealm:c/cataclysm/cursium_funnel",
+    "gemsrealm:c/cataclysm/cursium_belt_funnel",
+    "gemsrealm:c/cataclysm/cursium_door",
+    "gemsrealm:c/cataclysm/cursium_ladder",
+    "gemsrealm:c/cataclysm/cursium_scaffolding",
+    "gemsrealm:c/cataclysm/cursium_shingles",
+    "gemsrealm:c/cataclysm/cursium_shingle_slab",
+    "gemsrealm:c/cataclysm/cursium_shingle_stairs",
+    "gemsrealm:c/cataclysm/cursium_tiles",
+    "gemsrealm:c/cataclysm/cursium_tile_slab",
+    "gemsrealm:c/cataclysm/cursium_tile_stairs",
+    "gemsrealm:c/cataclysm/cursium_table_cloth",
+    "gemsrealm:c/cataclysm/ornate_cursium_window",
+    "gemsrealm:c/cataclysm/ornate_cursium_window_pane",
+    "gemsrealm:c/cataclysm/cursium_valve_handle"
+  ],
+  "remove": []
+}

@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:small_diorite_bricks",
+    "create:small_diorite_brick_slab",
+    "v_slab_compat:create/small_diorite_brick_vertical_slab"
+  ],
+  "remove": []
+}

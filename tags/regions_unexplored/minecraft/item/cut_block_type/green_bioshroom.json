@@ -1,0 +1,8 @@
+{
+  "values": [
+    "regions_unexplored:green_bioshroom",
+    "regions_unexplored:green_bioshroom_slab",
+    "v_slab_compat:regions_unexplored/green_bioshroom_vertical_slab"
+  ],
+  "remove": []
+}

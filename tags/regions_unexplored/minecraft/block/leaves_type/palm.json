@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:palm_leaves",
+    "regions_unexplored:palm_log",
+    "regions_unexplored:palm_sapling",
+    "everycomp:q/regions_unexplored/palm_hedge",
+    "everycomp:q/regions_unexplored/palm_leaf_carpet",
+    "regions_unexplored:palm_shrub"
+  ],
+  "remove": []
+}

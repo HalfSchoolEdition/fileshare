@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:gray_concrete",
+    "minecraft:gray_concrete_slab",
+    "v_slab_compat:gray_concrete_vertical_slab"
+  ],
+  "remove": []
+}

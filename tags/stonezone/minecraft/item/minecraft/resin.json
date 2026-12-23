@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/minecraft/cut_resin",
+    "stonezone:c/minecraft/cut_resin_stairs",
+    "stonezone:c/minecraft/cut_resin_wall",
+    "stonezone:c/minecraft/cut_resin_bricks",
+    "stonezone:c/minecraft/cut_resin_brick_stairs",
+    "stonezone:c/minecraft/cut_resin_brick_wall",
+    "stonezone:c/minecraft/polished_cut_resin",
+    "stonezone:c/minecraft/polished_cut_resin_stairs",
+    "stonezone:c/minecraft/polished_cut_resin_wall",
+    "stonezone:c/minecraft/small_resin_bricks",
+    "stonezone:c/minecraft/small_resin_brick_stairs",
+    "stonezone:c/minecraft/small_resin_brick_wall",
+    "stonezone:c/minecraft/layered_resin",
+    "stonezone:c/minecraft/resin_pillar",
+    "minecraft:resin_block"
+  ],
+  "remove": []
+}

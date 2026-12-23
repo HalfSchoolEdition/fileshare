@@ -1,0 +1,8 @@
+{
+  "values": [
+    "regions_unexplored:wisteria_planks",
+    "regions_unexplored:wisteria_slab",
+    "v_slab_compat:regions_unexplored/wisteria_vertical_slab"
+  ],
+  "remove": []
+}

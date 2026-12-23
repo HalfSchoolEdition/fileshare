@@ -1,0 +1,177 @@
+{
+  "values": [
+    {
+      "id": "farmersdelight:oak_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:spruce_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:birch_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:jungle_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:acacia_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cherry_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:dark_oak_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mangrove_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bamboo_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:crimson_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:warped_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/darkerdepths/petrified_cabinet",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:powdery_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/quark/azalea_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/cataclysm/chorus_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rootwood_cabinet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:virid_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/minecraft/pale_oak_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/minecraft/poplar_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/baobab_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/blackwood_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/brimwood_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/cobalt_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/cypress_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/dead_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/eucalyptus_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/joshua_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/kapok_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/larch_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/magnolia_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/maple_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/palm_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/pine_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/redwood_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/socotra_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/willow_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/wisteria_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/pink_bioshroom_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/yellow_bioshroom_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/blue_bioshroom_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/regions_unexplored/green_bioshroom_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/quark/ancient_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/quark/blossom_cabinet",
+      "required": false
+    }
+  ],
+  "remove": []
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:mangrove_log",
+    "minecraft:mangrove_roots",
+    "minecraft:moss_block",
+    "minecraft:muddy_mangrove_roots"
+  ]
+}

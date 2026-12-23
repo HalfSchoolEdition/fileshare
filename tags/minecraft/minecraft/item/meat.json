@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "naturalist:bushmeat",
+    "naturalist:cooked_bushmeat",
+    "naturalist:duck",
+    "naturalist:cooked_duck",
+    "naturalist:venison",
+    "naturalist:cooked_venison",
+    "naturalist:drumstick",
+    "naturalist:cooked_drumstick",
+    "naturalist:mammoth_meat",
+    "naturalist:cooked_mammoth_meat",
+    "naturalist:clam_meat",
+    "naturalist:cooked_clam_meat"
+  ]
+}

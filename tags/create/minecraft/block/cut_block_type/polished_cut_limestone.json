@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:polished_cut_limestone",
+    "create:polished_cut_limestone_slab",
+    "v_slab_compat:create/polished_cut_limestone_vertical_slab"
+  ],
+  "remove": []
+}

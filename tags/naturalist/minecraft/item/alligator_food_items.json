@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "farmersdelight:chicken_cuts",
+    "farmersdelight:minced_beef",
+    "farmersdelight:bacon",
+    "farmersdelight:mutton_chops",
+    "naturalist:duck",
+    "naturalist:drumstick",
+    "naturalist:bushmeat",
+    "naturalist:venison",
+    "naturalist:mammoth_meat"
+  ]
+}

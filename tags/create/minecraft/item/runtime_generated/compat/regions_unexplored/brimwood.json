@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "regions_unexplored:brimwood_log_magma",
+      "required": false
+    }
+  ],
+  "remove": []
+}

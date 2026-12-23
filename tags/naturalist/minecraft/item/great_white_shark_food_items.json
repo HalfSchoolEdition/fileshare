@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "farmersdelight:cod_slice",
+    "farmersdelight:cooked_cod_slice",
+    "farmersdelight:salmon_slice",
+    "farmersdelight:cooked_salmon_slice"
+  ]
+}

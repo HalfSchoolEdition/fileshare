@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "createpropulsion:redstone_converter",
+    "createpropulsion:redstone_transmission"
+  ]
+}

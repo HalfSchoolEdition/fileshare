@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "aeronautics:levitite",
+    "aeronautics:pearlescent_levitite",
+    "aeronautics_dyeable_components:white_levitite",
+    "aeronautics_dyeable_components:orange_levitite",
+    "aeronautics_dyeable_components:magenta_levitite",
+    "aeronautics_dyeable_components:light_blue_levitite",
+    "aeronautics_dyeable_components:yellow_levitite",
+    "aeronautics_dyeable_components:lime_levitite",
+    "aeronautics_dyeable_components:pink_levitite",
+    "aeronautics_dyeable_components:gray_levitite",
+    "aeronautics_dyeable_components:light_gray_levitite",
+    "aeronautics_dyeable_components:cyan_levitite",
+    "aeronautics_dyeable_components:purple_levitite",
+    "aeronautics_dyeable_components:blue_levitite",
+    "aeronautics_dyeable_components:brown_levitite",
+    "aeronautics_dyeable_components:green_levitite",
+    "aeronautics_dyeable_components:red_levitite",
+    "aeronautics_dyeable_components:black_levitite"
+  ]
+}

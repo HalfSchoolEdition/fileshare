@@ -1,0 +1,64 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_mossy_stone_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:biomeswevegone_white_dacite_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_ivory_travertine_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_peach_travertine_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_persimmon_travertine_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:atmospheric_saffron_travertine_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_travertine_modern_industrialization_tin_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:natures_spirit_white_chalk_modern_industrialization_tin_ore",
+      "required": false
+    }
+  ]
+}

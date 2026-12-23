@@ -1,0 +1,8 @@
+{
+  "values": [
+    "supplementaries:blackstone_tile",
+    "supplementaries:blackstone_tile_slab",
+    "v_slab_compat:supplementaries/blackstone_tile_vertical_slab"
+  ],
+  "remove": []
+}

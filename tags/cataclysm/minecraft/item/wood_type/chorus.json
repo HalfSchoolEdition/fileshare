@@ -1,0 +1,28 @@
+{
+  "values": [
+    "cataclysm:chorus_planks",
+    "cataclysm:chorus_stem",
+    "cataclysm:chorus_slab",
+    "cataclysm:chorus_stairs",
+    "cataclysm:chorus_fence",
+    "cataclysm:chorus_trapdoor",
+    "everycomp:af/cataclysm/chorus_flower_box",
+    "everycomp:af/cataclysm/chorus_shutter",
+    "everycomp:af/cataclysm/chorus_table",
+    "everycomp:af/cataclysm/chorus_chair",
+    "everycomp:af/cataclysm/chorus_shelf",
+    "everycomp:af/cataclysm/chorus_drawer",
+    "everycomp:af/cataclysm/chorus_bench",
+    "everycomp:fd/cataclysm/chorus_cabinet",
+    "everycomp:c/cataclysm/chorus_window",
+    "everycomp:c/cataclysm/chorus_window_pane",
+    "everycomp:q/cataclysm/chorus_bookshelf",
+    "everycomp:q/cataclysm/vertical_chorus_planks",
+    "everycomp:q/cataclysm/chorus_ladder",
+    "everycomp:q/cataclysm/chorus_chest",
+    "everycomp:q/cataclysm/trapped_chorus_chest",
+    "everycomp:ru/cataclysm/chorus_branch",
+    "supplementaries:cataclysm/way_sign_chorus"
+  ],
+  "remove": []
+}

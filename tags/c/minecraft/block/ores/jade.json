@@ -1,0 +1,76 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:twigs_schist_samurai_dynasty_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_flavolite_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_violecite_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_azure_jadestone_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_sandy_jadestone_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:betterend_virid_jadestone_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_epicpaladins_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:legendary_monsters_enderstone_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_epicpaladins_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopstone_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_epicpaladins_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gloopslate_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_warped_stone_epicpaladins_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_warped_stone_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_epicpaladins_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_gneiss_mythicupgrades_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_raw_purpur_block_epicpaladins_jade_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:unusualend_raw_purpur_block_mythicupgrades_jade_ore",
+      "required": false
+    }
+  ]
+}

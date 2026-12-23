@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "spawn:bluefish",
+    "spawn:tuna_slice",
+    "spawn:tuna_chunk",
+    "naturalist:bass",
+    "spawn:herring"
+  ]
+}

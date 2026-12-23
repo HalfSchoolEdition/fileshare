@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:willow_leaves",
+    "regions_unexplored:willow_log",
+    "regions_unexplored:willow_sapling",
+    "everycomp:q/regions_unexplored/willow_hedge",
+    "everycomp:q/regions_unexplored/willow_leaf_carpet",
+    "regions_unexplored:willow_shrub"
+  ],
+  "remove": []
+}

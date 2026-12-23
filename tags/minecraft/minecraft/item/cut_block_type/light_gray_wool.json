@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:light_gray_wool",
+    "minecraft:light_gray_wool_slab",
+    "v_slab_compat:light_gray_wool_vertical_slab"
+  ],
+  "remove": []
+}

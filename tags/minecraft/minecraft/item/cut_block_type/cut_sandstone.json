@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:cut_sandstone",
+    "minecraft:cut_sandstone_slab",
+    "quark:cut_sandstone_vertical_slab"
+  ],
+  "remove": []
+}

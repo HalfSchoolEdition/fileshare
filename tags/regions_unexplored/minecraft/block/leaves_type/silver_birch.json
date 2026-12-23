@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:silver_birch_leaves",
+    "regions_unexplored:silver_birch_log",
+    "regions_unexplored:silver_birch_sapling",
+    "everycomp:q/regions_unexplored/silver_birch_hedge",
+    "everycomp:q/regions_unexplored/silver_birch_leaf_carpet",
+    "regions_unexplored:silver_birch_shrub"
+  ],
+  "remove": []
+}

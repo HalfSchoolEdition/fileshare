@@ -1,0 +1,412 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:granite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_immersiveengineering_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_mekanism_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:calcite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tfmg_lignite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_rhyolite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_slate_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:embellishcraft_gneiss_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:meadow_limestone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:promenade_asphalt_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:yungscavebiomes_ancient_sandstone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_createnuclear_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_densemekanism_dense_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_modern_industrialization_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_bigreactors_yellorite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_electrodynamics_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_aridrock_createnuclear_uranium_ore",
+      "required": false
+    }
+  ]
+}

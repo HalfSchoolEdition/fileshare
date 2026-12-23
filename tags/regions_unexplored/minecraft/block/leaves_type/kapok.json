@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:kapok_leaves",
+    "regions_unexplored:kapok_log",
+    "regions_unexplored:kapok_sapling",
+    "everycomp:q/regions_unexplored/kapok_hedge",
+    "everycomp:q/regions_unexplored/kapok_leaf_carpet",
+    "regions_unexplored:kapok_shrub"
+  ],
+  "remove": []
+}

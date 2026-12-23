@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:larch_leaves",
+    "regions_unexplored:larch_log",
+    "regions_unexplored:larch_sapling",
+    "everycomp:q/regions_unexplored/larch_hedge",
+    "everycomp:q/regions_unexplored/larch_leaf_carpet",
+    "regions_unexplored:larch_shrub"
+  ],
+  "remove": []
+}

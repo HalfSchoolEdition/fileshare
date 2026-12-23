@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/creaturefeature/cut_solar",
+    "stonezone:c/creaturefeature/cut_solar_stairs",
+    "stonezone:c/creaturefeature/cut_solar_wall",
+    "stonezone:c/creaturefeature/cut_solar_bricks",
+    "stonezone:c/creaturefeature/cut_solar_brick_stairs",
+    "stonezone:c/creaturefeature/cut_solar_brick_wall",
+    "stonezone:c/creaturefeature/polished_cut_solar",
+    "stonezone:c/creaturefeature/polished_cut_solar_stairs",
+    "stonezone:c/creaturefeature/polished_cut_solar_wall",
+    "stonezone:c/creaturefeature/small_solar_bricks",
+    "stonezone:c/creaturefeature/small_solar_brick_stairs",
+    "stonezone:c/creaturefeature/small_solar_brick_wall",
+    "stonezone:c/creaturefeature/layered_solar",
+    "stonezone:c/creaturefeature/solar_pillar",
+    "creaturefeature:solar_block"
+  ],
+  "remove": []
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/minecraft/cut_cinnabar",
+    "stonezone:c/minecraft/cut_cinnabar_stairs",
+    "stonezone:c/minecraft/cut_cinnabar_wall",
+    "stonezone:c/minecraft/cut_cinnabar_bricks",
+    "stonezone:c/minecraft/cut_cinnabar_brick_stairs",
+    "stonezone:c/minecraft/cut_cinnabar_brick_wall",
+    "stonezone:c/minecraft/polished_cut_cinnabar",
+    "stonezone:c/minecraft/polished_cut_cinnabar_stairs",
+    "stonezone:c/minecraft/polished_cut_cinnabar_wall",
+    "stonezone:c/minecraft/small_cinnabar_bricks",
+    "stonezone:c/minecraft/small_cinnabar_brick_stairs",
+    "stonezone:c/minecraft/small_cinnabar_brick_wall",
+    "stonezone:c/minecraft/layered_cinnabar",
+    "stonezone:c/minecraft/cinnabar_pillar",
+    "minecraft:cinnabar"
+  ],
+  "remove": []
+}

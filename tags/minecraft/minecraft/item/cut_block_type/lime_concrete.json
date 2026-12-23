@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:lime_concrete",
+    "minecraft:lime_concrete_slab",
+    "v_slab_compat:lime_concrete_vertical_slab"
+  ],
+  "remove": []
+}

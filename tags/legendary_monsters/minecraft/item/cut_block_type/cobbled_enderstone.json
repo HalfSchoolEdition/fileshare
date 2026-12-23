@@ -1,0 +1,8 @@
+{
+  "values": [
+    "legendary_monsters:cobbled_enderstone",
+    "legendary_monsters:cobbled_enderstone_slab",
+    "v_slab_compat:legendary_monsters/cobbled_enderstone_vertical_slab"
+  ],
+  "remove": []
+}

@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft:cherry_leaves",
+    "minecraft:cherry_log",
+    "minecraft:cherry_sapling",
+    "quark:cherry_hedge",
+    "quark:cherry_leaf_carpet",
+    "regions_unexplored:cherry_shrub"
+  ],
+  "remove": []
+}

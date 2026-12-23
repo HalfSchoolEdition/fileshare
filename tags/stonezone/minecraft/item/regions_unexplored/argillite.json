@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/regions_unexplored/cut_argillite",
+    "stonezone:c/regions_unexplored/cut_argillite_stairs",
+    "stonezone:c/regions_unexplored/cut_argillite_wall",
+    "stonezone:c/regions_unexplored/cut_argillite_bricks",
+    "stonezone:c/regions_unexplored/cut_argillite_brick_stairs",
+    "stonezone:c/regions_unexplored/cut_argillite_brick_wall",
+    "stonezone:c/regions_unexplored/polished_cut_argillite",
+    "stonezone:c/regions_unexplored/polished_cut_argillite_stairs",
+    "stonezone:c/regions_unexplored/polished_cut_argillite_wall",
+    "stonezone:c/regions_unexplored/small_argillite_bricks",
+    "stonezone:c/regions_unexplored/small_argillite_brick_stairs",
+    "stonezone:c/regions_unexplored/small_argillite_brick_wall",
+    "stonezone:c/regions_unexplored/layered_argillite",
+    "stonezone:c/regions_unexplored/argillite_pillar",
+    "regions_unexplored:argillite"
+  ],
+  "remove": []
+}

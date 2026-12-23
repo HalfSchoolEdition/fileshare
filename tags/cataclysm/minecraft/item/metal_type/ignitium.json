@@ -1,0 +1,27 @@
+{
+  "values": [
+    "cataclysm:ignitium_block",
+    "cataclysm:ignitium_ingot",
+    "gemsrealm:c/cataclysm/ignitium_casing",
+    "gemsrealm:c/cataclysm/ignitium_encased_shaft",
+    "gemsrealm:c/cataclysm/ignitium_encased_cogwheel",
+    "gemsrealm:c/cataclysm/ignitium_encased_large_cogwheel",
+    "gemsrealm:c/cataclysm/ignitium_funnel",
+    "gemsrealm:c/cataclysm/ignitium_door",
+    "gemsrealm:c/cataclysm/ignitium_ladder",
+    "gemsrealm:c/cataclysm/ignitium_scaffolding",
+    "gemsrealm:c/cataclysm/ignitium_shingles",
+    "gemsrealm:c/cataclysm/ignitium_shingle_slab",
+    "gemsrealm:c/cataclysm/ignitium_shingle_stairs",
+    "gemsrealm:c/cataclysm/ignitium_tiles",
+    "gemsrealm:c/cataclysm/ignitium_tile_slab",
+    "gemsrealm:c/cataclysm/ignitium_tile_stairs",
+    "gemsrealm:c/cataclysm/ignitium_table_cloth",
+    "gemsrealm:c/cataclysm/ornate_ignitium_window",
+    "gemsrealm:c/cataclysm/ornate_ignitium_window_pane",
+    "gemsrealm:c/cataclysm/ignitium_valve_handle",
+    "gemsrealm:mc/cataclysm/ignitium_nugget",
+    "gemsrealm:c/cataclysm/ignitium_sheet"
+  ],
+  "remove": []
+}

@@ -1,0 +1,15 @@
+{
+  "values": [
+    "minecraft:iron_block",
+    "minecraft:raw_iron_block",
+    "minecraft:iron_trapdoor",
+    "minecraft:iron_bars",
+    "minecraft:iron_ingot",
+    "minecraft:iron_nugget",
+    "minecraft:iron_door",
+    "create:ornate_iron_window",
+    "create:ornate_iron_window_pane",
+    "create:iron_sheet"
+  ],
+  "remove": []
+}

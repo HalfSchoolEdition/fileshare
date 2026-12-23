@@ -1,0 +1,27 @@
+{
+  "values": [
+    "cataclysm:black_steel_block",
+    "cataclysm:black_steel_wall",
+    "cataclysm:black_steel_fence",
+    "gemsrealm:c/cataclysm/black_steel_casing",
+    "gemsrealm:c/cataclysm/black_steel_encased_shaft",
+    "gemsrealm:c/cataclysm/black_steel_encased_cogwheel",
+    "gemsrealm:c/cataclysm/black_steel_encased_large_cogwheel",
+    "gemsrealm:c/cataclysm/black_steel_funnel",
+    "gemsrealm:c/cataclysm/black_steel_belt_funnel",
+    "gemsrealm:c/cataclysm/black_steel_door",
+    "gemsrealm:c/cataclysm/black_steel_ladder",
+    "gemsrealm:c/cataclysm/black_steel_scaffolding",
+    "gemsrealm:c/cataclysm/black_steel_shingles",
+    "gemsrealm:c/cataclysm/black_steel_shingle_slab",
+    "gemsrealm:c/cataclysm/black_steel_shingle_stairs",
+    "gemsrealm:c/cataclysm/black_steel_tiles",
+    "gemsrealm:c/cataclysm/black_steel_tile_slab",
+    "gemsrealm:c/cataclysm/black_steel_tile_stairs",
+    "gemsrealm:c/cataclysm/black_steel_table_cloth",
+    "gemsrealm:c/cataclysm/ornate_black_steel_window",
+    "gemsrealm:c/cataclysm/ornate_black_steel_window_pane",
+    "gemsrealm:c/cataclysm/black_steel_valve_handle"
+  ],
+  "remove": []
+}

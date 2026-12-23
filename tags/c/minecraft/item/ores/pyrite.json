@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:cinnabar_techreborn_pyrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_techreborn_pyrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_techreborn_pyrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_techreborn_pyrite_ore",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:mangrove_leaves",
+    "minecraft:mangrove_log",
+    "quark:mangrove_hedge",
+    "quark:mangrove_leaf_carpet",
+    "regions_unexplored:mangrove_shrub"
+  ],
+  "remove": []
+}

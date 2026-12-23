@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:blackwood_leaves",
+    "regions_unexplored:blackwood_log",
+    "regions_unexplored:blackwood_sapling",
+    "everycomp:q/regions_unexplored/blackwood_hedge",
+    "everycomp:q/regions_unexplored/blackwood_leaf_carpet",
+    "regions_unexplored:blackwood_shrub"
+  ],
+  "remove": []
+}

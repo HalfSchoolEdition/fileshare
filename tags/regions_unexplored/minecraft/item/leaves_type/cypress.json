@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:cypress_leaves",
+    "regions_unexplored:cypress_log",
+    "regions_unexplored:cypress_sapling",
+    "everycomp:q/regions_unexplored/cypress_hedge",
+    "everycomp:q/regions_unexplored/cypress_leaf_carpet",
+    "regions_unexplored:cypress_shrub"
+  ],
+  "remove": []
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/creaturefeature/cut_carapace",
+    "stonezone:c/creaturefeature/cut_carapace_stairs",
+    "stonezone:c/creaturefeature/cut_carapace_wall",
+    "stonezone:c/creaturefeature/cut_carapace_bricks",
+    "stonezone:c/creaturefeature/cut_carapace_brick_stairs",
+    "stonezone:c/creaturefeature/cut_carapace_brick_wall",
+    "stonezone:c/creaturefeature/polished_cut_carapace",
+    "stonezone:c/creaturefeature/polished_cut_carapace_stairs",
+    "stonezone:c/creaturefeature/polished_cut_carapace_wall",
+    "stonezone:c/creaturefeature/small_carapace_bricks",
+    "stonezone:c/creaturefeature/small_carapace_brick_stairs",
+    "stonezone:c/creaturefeature/small_carapace_brick_wall",
+    "stonezone:c/creaturefeature/layered_carapace",
+    "stonezone:c/creaturefeature/carapace_pillar",
+    "creaturefeature:carapace_block"
+  ],
+  "remove": []
+}

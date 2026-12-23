@@ -1,0 +1,30 @@
+{
+  "values": [
+    "stonezone:c/minecraft/resin_bars",
+    "stonezone:c/quark/permafrost_bars",
+    "stonezone:c/subterrous/marlstone_bars",
+    "stonezone:c/subterrous/shale_bars",
+    "stonezone:c/darkerdepths/darkslate_bars",
+    "stonezone:c/darkerdepths/duskrock_bars",
+    "stonezone:c/creaturefeature/solar_bars",
+    "stonezone:c/the_beyond/pearl_bars",
+    "stonezone:c/quark/limestone_bars",
+    "stonezone:c/subterrous/gabbro_bars",
+    "stonezone:c/quark/soul_sandstone_bars",
+    "stonezone:c/minecraft/sulfur_bars",
+    "stonezone:c/regions_unexplored/chalk_bars",
+    "stonezone:c/quark/myalite_bars",
+    "stonezone:c/naturalist/shellstone_bars",
+    "stonezone:c/creaturefeature/carapace_bars",
+    "stonezone:c/quark/jasper_bars",
+    "stonezone:c/minecraft/cinnabar_bars",
+    "stonezone:c/quark/shale_bars",
+    "stonezone:c/regions_unexplored/argillite_bars",
+    "stonezone:c/darkerdepths/grimestone_bars",
+    "stonezone:c/subterrous/dacite_bars",
+    "stonezone:c/legendary_monsters/cloud_bars",
+    "stonezone:c/darkerdepths/aridrock_bars",
+    "stonezone:c/legendary_monsters/enderstone_bars"
+  ],
+  "remove": []
+}

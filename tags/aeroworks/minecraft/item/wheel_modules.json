@@ -1,0 +1,22 @@
+{
+	"values": [
+		"aeroworks:wheel_module",
+		"aeroworks:copper_wheel_module",
+		"aeroworks:white_wheel_module",
+		"aeroworks:orange_wheel_module",
+		"aeroworks:magenta_wheel_module",
+		"aeroworks:light_blue_wheel_module",
+		"aeroworks:yellow_wheel_module",
+		"aeroworks:lime_wheel_module",
+		"aeroworks:pink_wheel_module",
+		"aeroworks:gray_wheel_module",
+		"aeroworks:light_gray_wheel_module",
+		"aeroworks:cyan_wheel_module",
+		"aeroworks:purple_wheel_module",
+		"aeroworks:blue_wheel_module",
+		"aeroworks:brown_wheel_module",
+		"aeroworks:green_wheel_module",
+		"aeroworks:red_wheel_module",
+		"aeroworks:black_wheel_module"
+	]
+}

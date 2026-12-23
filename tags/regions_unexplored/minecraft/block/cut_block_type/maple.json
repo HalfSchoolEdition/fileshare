@@ -1,0 +1,8 @@
+{
+  "values": [
+    "regions_unexplored:maple_planks",
+    "regions_unexplored:maple_slab",
+    "v_slab_compat:regions_unexplored/maple_vertical_slab"
+  ],
+  "remove": []
+}

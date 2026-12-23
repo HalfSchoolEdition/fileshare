@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+                "minecraft:sharpness",
+                "minecraft:protection",
+                "minecraft:efficiency",
+                "minecraft:power",
+                "minecraft:quick_charge",
+                "minecraft:unbreaking",
+                "minecraft:piercing",
+    {
+      "id": "netherexp:volley",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:conceal",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:extending",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "values": [
+    "createdieselgenerators:chip_wood_block",
+    "createdieselgenerators:chip_wood_beam",
+    "createdieselgenerators:chip_wood_slab",
+    "createdieselgenerators:chip_wood_stairs",
+    "everycomp:af/createdieselgenerators/chip_wood_flower_box",
+    "everycomp:af/createdieselgenerators/chip_wood_shutter",
+    "everycomp:af/createdieselgenerators/chip_wood_table",
+    "everycomp:af/createdieselgenerators/chip_wood_chair",
+    "everycomp:af/createdieselgenerators/chip_wood_shelf",
+    "everycomp:af/createdieselgenerators/chip_wood_drawer",
+    "everycomp:af/createdieselgenerators/chip_wood_bench",
+    "everycomp:c/createdieselgenerators/chip_wood_window",
+    "everycomp:c/createdieselgenerators/chip_wood_window_pane",
+    "everycomp:q/createdieselgenerators/chip_wood_bookshelf",
+    "everycomp:q/createdieselgenerators/vertical_chip_wood_planks",
+    "everycomp:q/createdieselgenerators/chip_wood_ladder",
+    "everycomp:q/createdieselgenerators/chip_wood_chest",
+    "everycomp:q/createdieselgenerators/trapped_chip_wood_chest",
+    "everycomp:ru/createdieselgenerators/chip_wood_branch",
+    "supplementaries:createdieselgenerators/way_sign_chip_wood"
+  ],
+  "remove": []
+}

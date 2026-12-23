@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:small_crimsite_bricks",
+    "create:small_crimsite_brick_slab",
+    "v_slab_compat:create/small_crimsite_brick_vertical_slab"
+  ],
+  "remove": []
+}

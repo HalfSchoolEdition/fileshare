@@ -1,0 +1,668 @@
+{
+  "values": [
+    "seamlessores:basalt_nether_gold_ore",
+    "seamlessores:basalt_nether_quartz_ore",
+    {
+      "id": "seamlessores:basalt_mythicupgrades_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_mythicupgrades_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_mythicmetals_nether_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_mythicmetals_midas_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_mythicmetals_palladium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_mythicmetals_stormyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_silentgems_nether_carnelian_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_silentgems_nether_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_malum_blazing_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_techreborn_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_techreborn_pyrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_techreborn_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_cobblemon_nether_fire_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_hazennstuff_solar_core_netherrack_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_epicpaladins_moonlight_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_betternether_cincinnasite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_betternether_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_denseores_dense_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_denseores_dense_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_denseores_ancient_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_sulfurpotassiummod_sulfur_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_cgs_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:basalt_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    "seamlessores:blackstone_nether_gold_ore",
+    "seamlessores:blackstone_nether_quartz_ore",
+    {
+      "id": "seamlessores:blackstone_mythicupgrades_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicupgrades_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_nether_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_midas_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_mythicmetals_palladium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_silentgems_nether_carnelian_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_silentgems_nether_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_malum_blazing_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_techreborn_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_techreborn_pyrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_techreborn_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_cobblemon_nether_fire_stone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_epicpaladins_moonlight_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_betternether_cincinnasite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_betternether_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_denseores_dense_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_denseores_dense_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_denseores_ancient_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_bno_nether_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_bno_nether_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_bno_nether_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_bno_nether_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_bno_nether_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_bno_nether_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_sulfurpotassiummod_sulfur_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_cgs_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_mythicupgrades_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_mythicupgrades_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_nether_alexandrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_nether_black_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_nether_carnelian_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_nether_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_nether_iolite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_nether_moldavite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_nether_pearl_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_silentgems_nether_tanzanite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_malum_blazing_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_hazennstuff_solar_core_netherrack_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_epicpaladins_moonlight_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_denseores_dense_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_denseores_dense_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_denseores_ancient_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_cgs_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scorchia_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_mythicupgrades_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_mythicupgrades_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_nether_alexandrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_nether_black_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_nether_carnelian_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_nether_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_nether_iolite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_nether_moldavite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_nether_pearl_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_silentgems_nether_tanzanite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_malum_blazing_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_hazennstuff_solar_core_netherrack_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_epicpaladins_moonlight_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_denseores_dense_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_denseores_dense_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_denseores_ancient_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_cgs_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_scoria_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_mythicupgrades_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_mythicupgrades_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_nether_alexandrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_nether_black_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_nether_carnelian_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_nether_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_nether_iolite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_nether_moldavite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_nether_pearl_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_silentgems_nether_tanzanite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_malum_blazing_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_hazennstuff_solar_core_netherrack_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_epicpaladins_moonlight_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_denseores_dense_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_denseores_dense_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_denseores_ancient_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_cgs_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:smooth_basalt_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_mythicupgrades_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_mythicupgrades_sapphire_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_mythicmetals_nether_banglum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_mythicmetals_midas_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_mythicmetals_palladium_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_mythicmetals_stormyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_nether_alexandrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_nether_black_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_nether_carnelian_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_nether_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_nether_iolite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_nether_moldavite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_nether_pearl_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_silentgems_nether_tanzanite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_malum_blazing_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_techreborn_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_techreborn_pyrite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_techreborn_sphalerite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_hazennstuff_solar_core_netherrack_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_epicpaladins_moonlight_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_rftoolsbase_dimensionalshard_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_betternether_cincinnasite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_betternether_nether_ruby_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_denseores_dense_nether_gold_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_denseores_dense_nether_quartz_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_denseores_ancient_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_bno_nether_copper_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_bno_nether_iron_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_bno_nether_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_bno_nether_aluminum_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_bno_nether_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_bno_nether_silver_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_bno_nether_zinc_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_sulfurpotassiummod_sulfur_nether_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_cgs_sulfur_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_simpleores_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_divinerpg_torridite_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_divinerpg_bloodgem_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:mythicupgrades_sapphire_schist_mythicupgrades_ruby_ore",
+      "required": false
+    }
+  ]
+}

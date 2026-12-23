@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft:spruce_leaves",
+    "minecraft:spruce_log",
+    "minecraft:spruce_sapling",
+    "quark:spruce_hedge",
+    "quark:spruce_leaf_carpet",
+    "regions_unexplored:spruce_shrub"
+  ],
+  "remove": []
+}

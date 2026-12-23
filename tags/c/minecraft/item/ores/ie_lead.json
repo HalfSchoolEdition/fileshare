@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:granite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:diorite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:andesite_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_immersiveengineering_lead_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:cinnabar_immersiveengineering_lead_ore",
+      "required": false
+    }
+  ]
+}

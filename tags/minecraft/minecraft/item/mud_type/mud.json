@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:mud",
+    "minecraft:mud_bricks",
+    "minecraft:mud_brick_stairs",
+    "minecraft:mud_brick_slab",
+    "minecraft:mud_brick_wall",
+    "minecraft:packed_mud",
+    "quark:mud_brick_lattice",
+    "quark:carved_mud_bricks",
+    "quark:mud_pillar"
+  ],
+  "remove": []
+}

@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft:birch_leaves",
+    "minecraft:birch_log",
+    "minecraft:birch_sapling",
+    "quark:birch_hedge",
+    "quark:birch_leaf_carpet",
+    "regions_unexplored:birch_shrub"
+  ],
+  "remove": []
+}

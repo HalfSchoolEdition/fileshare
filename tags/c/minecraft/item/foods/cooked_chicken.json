@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "naturalist:cooked_duck",
+    "naturalist:cooked_drumstick",
+    "naturalist:cooked_lizard_tail"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:magnolia_leaves",
+    "regions_unexplored:magnolia_log",
+    "regions_unexplored:magnolia_sapling",
+    "everycomp:q/regions_unexplored/magnolia_hedge",
+    "everycomp:q/regions_unexplored/magnolia_leaf_carpet",
+    "regions_unexplored:magnolia_shrub"
+  ],
+  "remove": []
+}

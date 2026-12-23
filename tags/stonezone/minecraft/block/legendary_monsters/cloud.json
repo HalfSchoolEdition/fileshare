@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/legendary_monsters/cut_cloud",
+    "stonezone:c/legendary_monsters/cut_cloud_stairs",
+    "stonezone:c/legendary_monsters/cut_cloud_wall",
+    "stonezone:c/legendary_monsters/cut_cloud_bricks",
+    "stonezone:c/legendary_monsters/cut_cloud_brick_stairs",
+    "stonezone:c/legendary_monsters/cut_cloud_brick_wall",
+    "stonezone:c/legendary_monsters/polished_cut_cloud",
+    "stonezone:c/legendary_monsters/polished_cut_cloud_stairs",
+    "stonezone:c/legendary_monsters/polished_cut_cloud_wall",
+    "stonezone:c/legendary_monsters/small_cloud_bricks",
+    "stonezone:c/legendary_monsters/small_cloud_brick_stairs",
+    "stonezone:c/legendary_monsters/small_cloud_brick_wall",
+    "stonezone:c/legendary_monsters/layered_cloud",
+    "stonezone:c/legendary_monsters/cloud_pillar",
+    "legendary_monsters:cloud_block"
+  ],
+  "remove": []
+}

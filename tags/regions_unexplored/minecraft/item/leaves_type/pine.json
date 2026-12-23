@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:pine_leaves",
+    "regions_unexplored:pine_log",
+    "regions_unexplored:pine_sapling",
+    "everycomp:q/regions_unexplored/pine_hedge",
+    "everycomp:q/regions_unexplored/pine_leaf_carpet",
+    "regions_unexplored:pine_shrub"
+  ],
+  "remove": []
+}

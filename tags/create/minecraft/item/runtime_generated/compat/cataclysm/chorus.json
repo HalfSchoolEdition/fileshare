@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "cataclysm:chorus_stem",
+      "required": false
+    }
+  ],
+  "remove": []
+}

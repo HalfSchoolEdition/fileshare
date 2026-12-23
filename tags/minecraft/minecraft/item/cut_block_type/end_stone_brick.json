@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:end_stone_bricks",
+    "minecraft:end_stone_brick_slab",
+    "quark:end_stone_brick_vertical_slab"
+  ],
+  "remove": []
+}

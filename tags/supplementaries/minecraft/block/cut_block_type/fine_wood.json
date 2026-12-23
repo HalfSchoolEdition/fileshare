@@ -1,0 +1,8 @@
+{
+  "values": [
+    "supplementaries:fine_wood",
+    "supplementaries:fine_wood_slab",
+    "v_slab_compat:supplementaries/fine_wood_vertical_slab"
+  ],
+  "remove": []
+}

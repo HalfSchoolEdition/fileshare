@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/subterrous/cut_marlstone",
+    "stonezone:c/subterrous/cut_marlstone_stairs",
+    "stonezone:c/subterrous/cut_marlstone_wall",
+    "stonezone:c/subterrous/cut_marlstone_bricks",
+    "stonezone:c/subterrous/cut_marlstone_brick_stairs",
+    "stonezone:c/subterrous/cut_marlstone_brick_wall",
+    "stonezone:c/subterrous/polished_cut_marlstone",
+    "stonezone:c/subterrous/polished_cut_marlstone_stairs",
+    "stonezone:c/subterrous/polished_cut_marlstone_wall",
+    "stonezone:c/subterrous/small_marlstone_bricks",
+    "stonezone:c/subterrous/small_marlstone_brick_stairs",
+    "stonezone:c/subterrous/small_marlstone_brick_wall",
+    "stonezone:c/subterrous/layered_marlstone",
+    "stonezone:c/subterrous/marlstone_pillar",
+    "subterrous:marlstone"
+  ],
+  "remove": []
+}

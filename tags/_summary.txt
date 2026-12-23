@@ -1,0 +1,8 @@
+# Raw tag JSON dump summary
+# Mod ID: registry_dumper_3000
+# Minecraft: 1.21.1
+# Generated: 2026-12-22T23:36:50.0873047-05:00
+
+# Resources discovered: 5900
+# Files written: 5900
+# Unknown tag type folder count: 52

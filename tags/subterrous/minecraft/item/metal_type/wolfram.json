@@ -1,0 +1,28 @@
+{
+  "values": [
+    "subterrous:wolfram_block",
+    "subterrous:raw_wolfram_block",
+    "subterrous:wolfram_ingot",
+    "subterrous:wolfram_nugget",
+    "gemsrealm:c/subterrous/wolfram_casing",
+    "gemsrealm:c/subterrous/wolfram_encased_shaft",
+    "gemsrealm:c/subterrous/wolfram_encased_cogwheel",
+    "gemsrealm:c/subterrous/wolfram_encased_large_cogwheel",
+    "gemsrealm:c/subterrous/wolfram_funnel",
+    "gemsrealm:c/subterrous/wolfram_door",
+    "gemsrealm:c/subterrous/wolfram_ladder",
+    "gemsrealm:c/subterrous/wolfram_scaffolding",
+    "gemsrealm:c/subterrous/wolfram_shingles",
+    "gemsrealm:c/subterrous/wolfram_shingle_slab",
+    "gemsrealm:c/subterrous/wolfram_shingle_stairs",
+    "gemsrealm:c/subterrous/wolfram_tiles",
+    "gemsrealm:c/subterrous/wolfram_tile_slab",
+    "gemsrealm:c/subterrous/wolfram_tile_stairs",
+    "gemsrealm:c/subterrous/wolfram_table_cloth",
+    "gemsrealm:c/subterrous/ornate_wolfram_window",
+    "gemsrealm:c/subterrous/ornate_wolfram_window_pane",
+    "gemsrealm:c/subterrous/wolfram_valve_handle",
+    "gemsrealm:c/subterrous/wolfram_sheet"
+  ],
+  "remove": []
+}

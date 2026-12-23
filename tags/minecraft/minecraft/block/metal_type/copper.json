@@ -1,0 +1,23 @@
+{
+  "values": [
+    "minecraft:copper_block",
+    "minecraft:raw_copper_block",
+    "minecraft:chiseled_copper",
+    "minecraft:copper_trapdoor",
+    "minecraft:copper_chain",
+    "minecraft:copper_bars",
+    "create:copper_casing",
+    "create:copper_door",
+    "create:copper_ladder",
+    "create:copper_scaffolding",
+    "create:copper_shingles",
+    "create:copper_shingle_slab",
+    "create:copper_shingle_stairs",
+    "create:copper_tiles",
+    "create:copper_tile_slab",
+    "create:copper_tile_stairs",
+    "create:copper_table_cloth",
+    "create:copper_valve_handle"
+  ],
+  "remove": []
+}

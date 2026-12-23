@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:redwood_leaves",
+    "regions_unexplored:redwood_log",
+    "regions_unexplored:redwood_sapling",
+    "everycomp:q/regions_unexplored/redwood_hedge",
+    "everycomp:q/regions_unexplored/redwood_leaf_carpet",
+    "regions_unexplored:redwood_shrub"
+  ],
+  "remove": []
+}

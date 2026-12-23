@@ -1,0 +1,8 @@
+{
+  "values": [
+    "supplementaries:stone_tile",
+    "supplementaries:stone_tile_slab",
+    "v_slab_compat:supplementaries/stone_tile_vertical_slab"
+  ],
+  "remove": []
+}

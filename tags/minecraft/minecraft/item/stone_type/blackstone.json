@@ -1,0 +1,12 @@
+{
+  "values": [
+    "minecraft:blackstone",
+    "minecraft:blackstone_stairs",
+    "minecraft:blackstone_slab",
+    "minecraft:blackstone_wall",
+    "minecraft:polished_blackstone_bricks",
+    "quark:blackstone_vertical_slab",
+    "quark:polished_blackstone_vertical_slab"
+  ],
+  "remove": []
+}

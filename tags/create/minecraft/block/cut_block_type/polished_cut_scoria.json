@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:polished_cut_scoria",
+    "create:polished_cut_scoria_slab",
+    "v_slab_compat:create/polished_cut_scoria_vertical_slab"
+  ],
+  "remove": []
+}

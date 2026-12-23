@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/quark/cut_permafrost",
+    "stonezone:c/quark/cut_permafrost_stairs",
+    "stonezone:c/quark/cut_permafrost_wall",
+    "stonezone:c/quark/cut_permafrost_bricks",
+    "stonezone:c/quark/cut_permafrost_brick_stairs",
+    "stonezone:c/quark/cut_permafrost_brick_wall",
+    "stonezone:c/quark/polished_cut_permafrost",
+    "stonezone:c/quark/polished_cut_permafrost_stairs",
+    "stonezone:c/quark/polished_cut_permafrost_wall",
+    "stonezone:c/quark/small_permafrost_bricks",
+    "stonezone:c/quark/small_permafrost_brick_stairs",
+    "stonezone:c/quark/small_permafrost_brick_wall",
+    "stonezone:c/quark/layered_permafrost",
+    "stonezone:c/quark/permafrost_pillar",
+    "quark:permafrost"
+  ],
+  "remove": []
+}

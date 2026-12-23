@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "naturalist:piranha",
+    "naturalist:catfish",
+    "naturalist:bass",
+    "naturalist:anglerfish",
+    "spawn:herring",
+    "spawn:bluefish",
+    "spawn:tuna_chunk",
+    "spawn:tuna_slice",
+    "spawn:bluefish_slice",
+    "spawn:herring_slice"
+  ]
+}

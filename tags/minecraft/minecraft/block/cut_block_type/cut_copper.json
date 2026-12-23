@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:cut_copper",
+    "minecraft:cut_copper_slab",
+    "quark:cut_copper_vertical_slab"
+  ],
+  "remove": []
+}

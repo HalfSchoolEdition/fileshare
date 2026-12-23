@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "farmersdelight:tomato_seeds",
+    "farmersdelight:cabbage_seeds",
+    {
+      "id": "rusticdelight:cotton_seeds",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:bell_pepper_seeds",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:pale_bell_pepper_seeds",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:dark_bell_pepper_seeds",
+      "required": false
+    }
+  ]
+}

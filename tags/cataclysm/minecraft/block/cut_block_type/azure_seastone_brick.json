@@ -1,0 +1,8 @@
+{
+  "values": [
+    "cataclysm:azure_seastone_bricks",
+    "cataclysm:azure_seastone_brick_slab",
+    "v_slab_compat:cataclysm/azure_seastone_brick_vertical_slab"
+  ],
+  "remove": []
+}

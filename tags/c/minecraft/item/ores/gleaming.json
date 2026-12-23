@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:diorite_things_gleaming_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:tuff_things_gleaming_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blockus_marble_things_gleaming_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_schist_things_gleaming_ore",
+      "required": false
+    }
+  ]
+}

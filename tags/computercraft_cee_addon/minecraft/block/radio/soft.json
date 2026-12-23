@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:dirt",
+    "minecraft:sand",
+    "minecraft:red_sand",
+    {
+      "id": "#minecraft:sand",
+      "required": false
+    },
+    "minecraft:netherrack"
+  ]
+}

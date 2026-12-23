@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:smooth_stone",
+    "minecraft:smooth_stone_slab",
+    "quark:smooth_stone_vertical_slab"
+  ],
+  "remove": []
+}

@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:quartz_block",
+    "minecraft:quartz_stairs",
+    "minecraft:quartz_slab",
+    "minecraft:smooth_quartz",
+    "minecraft:smooth_quartz_stairs",
+    "minecraft:smooth_quartz_slab",
+    "minecraft:quartz_bricks",
+    "minecraft:quartz_pillar",
+    "quark:quartz_vertical_slab"
+  ],
+  "remove": []
+}

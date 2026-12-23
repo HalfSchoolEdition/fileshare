@@ -1,0 +1,24 @@
+{
+  "values": [
+    "createpropulsion:platinum_block",
+    "createpropulsion:raw_platinum_block",
+    "createpropulsion:platinum_ingot",
+    "createpropulsion:platinum_nugget",
+    "createpropulsion:platinum_casing",
+    "gemsrealm:c/createpropulsion/platinum_funnel",
+    "gemsrealm:c/createpropulsion/platinum_ladder",
+    "gemsrealm:c/createpropulsion/platinum_scaffolding",
+    "gemsrealm:c/createpropulsion/platinum_shingles",
+    "gemsrealm:c/createpropulsion/platinum_shingle_slab",
+    "gemsrealm:c/createpropulsion/platinum_shingle_stairs",
+    "gemsrealm:c/createpropulsion/platinum_tiles",
+    "gemsrealm:c/createpropulsion/platinum_tile_slab",
+    "gemsrealm:c/createpropulsion/platinum_tile_stairs",
+    "gemsrealm:c/createpropulsion/platinum_table_cloth",
+    "gemsrealm:c/createpropulsion/ornate_platinum_window",
+    "gemsrealm:c/createpropulsion/ornate_platinum_window_pane",
+    "gemsrealm:c/createpropulsion/platinum_valve_handle",
+    "createpropulsion:platinum_sheet"
+  ],
+  "remove": []
+}

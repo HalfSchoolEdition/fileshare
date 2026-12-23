@@ -1,0 +1,8 @@
+{
+  "values": [
+    "subterrous:gabbro_tiles",
+    "subterrous:gabbro_tile_slab",
+    "v_slab_compat:subterrous/gabbro_tile_vertical_slab"
+  ],
+  "remove": []
+}

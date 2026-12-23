@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:maple_leaves",
+    "regions_unexplored:maple_log",
+    "regions_unexplored:maple_sapling",
+    "everycomp:q/regions_unexplored/maple_hedge",
+    "everycomp:q/regions_unexplored/maple_leaf_carpet",
+    "regions_unexplored:maple_shrub"
+  ],
+  "remove": []
+}

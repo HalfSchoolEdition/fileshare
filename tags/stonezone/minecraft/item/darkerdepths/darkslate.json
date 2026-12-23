@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/darkerdepths/cut_darkslate",
+    "stonezone:c/darkerdepths/cut_darkslate_stairs",
+    "stonezone:c/darkerdepths/cut_darkslate_wall",
+    "stonezone:c/darkerdepths/cut_darkslate_bricks",
+    "stonezone:c/darkerdepths/cut_darkslate_brick_stairs",
+    "stonezone:c/darkerdepths/cut_darkslate_brick_wall",
+    "stonezone:c/darkerdepths/polished_cut_darkslate",
+    "stonezone:c/darkerdepths/polished_cut_darkslate_stairs",
+    "stonezone:c/darkerdepths/polished_cut_darkslate_wall",
+    "stonezone:c/darkerdepths/small_darkslate_bricks",
+    "stonezone:c/darkerdepths/small_darkslate_brick_stairs",
+    "stonezone:c/darkerdepths/small_darkslate_brick_wall",
+    "stonezone:c/darkerdepths/layered_darkslate",
+    "stonezone:c/darkerdepths/darkslate_pillar",
+    "darkerdepths:darkslate"
+  ],
+  "remove": []
+}

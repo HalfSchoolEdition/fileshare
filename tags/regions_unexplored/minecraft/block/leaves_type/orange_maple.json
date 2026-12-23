@@ -1,0 +1,10 @@
+{
+  "values": [
+    "regions_unexplored:orange_maple_leaves",
+    "regions_unexplored:orange_maple_sapling",
+    "everycomp:q/regions_unexplored/orange_maple_hedge",
+    "everycomp:q/regions_unexplored/orange_maple_leaf_carpet",
+    "regions_unexplored:orange_maple_shrub"
+  ],
+  "remove": []
+}

@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:copper_shingles",
+    "create:copper_shingle_slab",
+    "v_slab_compat:create/copper_shingle_vertical_slab"
+  ],
+  "remove": []
+}

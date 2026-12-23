@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:sulfur",
+    "minecraft:sulfur_slab",
+    "v_slab_compat:sulfur_vertical_slab"
+  ],
+  "remove": []
+}

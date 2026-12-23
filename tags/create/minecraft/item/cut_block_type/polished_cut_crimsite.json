@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:polished_cut_crimsite",
+    "create:polished_cut_crimsite_slab",
+    "v_slab_compat:create/polished_cut_crimsite_vertical_slab"
+  ],
+  "remove": []
+}

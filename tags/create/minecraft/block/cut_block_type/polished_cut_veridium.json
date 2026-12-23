@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:polished_cut_veridium",
+    "create:polished_cut_veridium_slab",
+    "v_slab_compat:create/polished_cut_veridium_vertical_slab"
+  ],
+  "remove": []
+}

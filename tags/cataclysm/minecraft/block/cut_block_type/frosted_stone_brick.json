@@ -1,0 +1,8 @@
+{
+  "values": [
+    "cataclysm:frosted_stone_bricks",
+    "cataclysm:frosted_stone_brick_slab",
+    "v_slab_compat:cataclysm/frosted_stone_brick_vertical_slab"
+  ],
+  "remove": []
+}

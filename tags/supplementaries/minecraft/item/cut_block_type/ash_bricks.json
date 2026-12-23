@@ -1,0 +1,8 @@
+{
+  "values": [
+    "supplementaries:ash_bricks",
+    "supplementaries:ash_bricks_slab",
+    "v_slab_compat:supplementaries/ash_bricks_vertical_slab"
+  ],
+  "remove": []
+}

@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:brimwood_leaves",
+    "regions_unexplored:brimwood_log",
+    "regions_unexplored:brimwood_sapling",
+    "everycomp:q/regions_unexplored/brimwood_hedge",
+    "everycomp:q/regions_unexplored/brimwood_leaf_carpet",
+    "regions_unexplored:brimwood_shrub"
+  ],
+  "remove": []
+}

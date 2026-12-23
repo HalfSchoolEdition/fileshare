@@ -1,0 +1,27 @@
+{
+  "values": [
+    "darkerdepths:forsaken_bronze_block",
+    "darkerdepths:forsaken_bronze_ingot",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_casing",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_encased_shaft",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_encased_cogwheel",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_encased_large_cogwheel",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_funnel",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_door",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_ladder",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_scaffolding",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_shingles",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_shingle_slab",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_shingle_stairs",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_tiles",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_tile_slab",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_tile_stairs",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_table_cloth",
+    "gemsrealm:c/darkerdepths/ornate_forsaken_bronze_window",
+    "gemsrealm:c/darkerdepths/ornate_forsaken_bronze_window_pane",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_valve_handle",
+    "gemsrealm:mc/darkerdepths/forsaken_bronze_nugget",
+    "gemsrealm:c/darkerdepths/forsaken_bronze_sheet"
+  ],
+  "remove": []
+}

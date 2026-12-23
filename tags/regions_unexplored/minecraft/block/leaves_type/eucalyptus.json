@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:eucalyptus_leaves",
+    "regions_unexplored:eucalyptus_log",
+    "regions_unexplored:eucalyptus_sapling",
+    "everycomp:q/regions_unexplored/eucalyptus_hedge",
+    "everycomp:q/regions_unexplored/eucalyptus_leaf_carpet",
+    "regions_unexplored:eucalyptus_shrub"
+  ],
+  "remove": []
+}

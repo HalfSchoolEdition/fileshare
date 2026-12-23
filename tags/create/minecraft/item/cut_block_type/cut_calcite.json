@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:cut_calcite",
+    "create:cut_calcite_slab",
+    "v_slab_compat:create/cut_calcite_vertical_slab"
+  ],
+  "remove": []
+}

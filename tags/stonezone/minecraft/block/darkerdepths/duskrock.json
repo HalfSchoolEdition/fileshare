@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/darkerdepths/cut_duskrock",
+    "stonezone:c/darkerdepths/cut_duskrock_stairs",
+    "stonezone:c/darkerdepths/cut_duskrock_wall",
+    "stonezone:c/darkerdepths/cut_duskrock_bricks",
+    "stonezone:c/darkerdepths/cut_duskrock_brick_stairs",
+    "stonezone:c/darkerdepths/cut_duskrock_brick_wall",
+    "stonezone:c/darkerdepths/polished_cut_duskrock",
+    "stonezone:c/darkerdepths/polished_cut_duskrock_stairs",
+    "stonezone:c/darkerdepths/polished_cut_duskrock_wall",
+    "stonezone:c/darkerdepths/small_duskrock_bricks",
+    "stonezone:c/darkerdepths/small_duskrock_brick_stairs",
+    "stonezone:c/darkerdepths/small_duskrock_brick_wall",
+    "stonezone:c/darkerdepths/layered_duskrock",
+    "stonezone:c/darkerdepths/duskrock_pillar",
+    "darkerdepths:duskrock"
+  ],
+  "remove": []
+}

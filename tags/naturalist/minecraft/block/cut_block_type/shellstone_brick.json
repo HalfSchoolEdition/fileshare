@@ -1,0 +1,8 @@
+{
+  "values": [
+    "naturalist:shellstone_bricks",
+    "naturalist:shellstone_brick_slab",
+    "v_slab_compat:naturalist/shellstone_brick_vertical_slab"
+  ],
+  "remove": []
+}

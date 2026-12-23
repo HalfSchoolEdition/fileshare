@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:exposed_copper_tiles",
+    "create:exposed_copper_tile_slab",
+    "v_slab_compat:create/exposed_copper_tile_vertical_slab"
+  ],
+  "remove": []
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/quark/cut_jasper",
+    "stonezone:c/quark/cut_jasper_stairs",
+    "stonezone:c/quark/cut_jasper_wall",
+    "stonezone:c/quark/cut_jasper_bricks",
+    "stonezone:c/quark/cut_jasper_brick_stairs",
+    "stonezone:c/quark/cut_jasper_brick_wall",
+    "stonezone:c/quark/polished_cut_jasper",
+    "stonezone:c/quark/polished_cut_jasper_stairs",
+    "stonezone:c/quark/polished_cut_jasper_wall",
+    "stonezone:c/quark/small_jasper_bricks",
+    "stonezone:c/quark/small_jasper_brick_stairs",
+    "stonezone:c/quark/small_jasper_brick_wall",
+    "stonezone:c/quark/layered_jasper",
+    "stonezone:c/quark/jasper_pillar",
+    "quark:jasper"
+  ],
+  "remove": []
+}

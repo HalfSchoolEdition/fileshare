@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft:pale_oak_leaves",
+    "minecraft:pale_oak_log",
+    "minecraft:pale_oak_sapling",
+    "everycomp:q/minecraft/pale_oak_hedge",
+    "everycomp:q/minecraft/pale_oak_leaf_carpet",
+    "everycomp:ru/minecraft/pale_oak_shrub"
+  ],
+  "remove": []
+}

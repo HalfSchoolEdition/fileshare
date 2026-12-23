@@ -1,0 +1,11 @@
+{
+  "values": [
+    "regions_unexplored:baobab_leaves",
+    "regions_unexplored:baobab_log",
+    "regions_unexplored:baobab_sapling",
+    "everycomp:q/regions_unexplored/baobab_hedge",
+    "everycomp:q/regions_unexplored/baobab_leaf_carpet",
+    "regions_unexplored:baobab_shrub"
+  ],
+  "remove": []
+}

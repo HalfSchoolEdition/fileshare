@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:cut_granite_bricks",
+    "create:cut_granite_brick_slab",
+    "v_slab_compat:create/cut_granite_brick_vertical_slab"
+  ],
+  "remove": []
+}

@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:resin_bricks",
+    "minecraft:resin_brick_slab",
+    "v_slab_compat:resin_brick_vertical_slab"
+  ],
+  "remove": []
+}

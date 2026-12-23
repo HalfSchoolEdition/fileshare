@@ -1,0 +1,10 @@
+{
+  "values": [
+    "regions_unexplored:alpha_leaves",
+    "regions_unexplored:alpha_log",
+    "regions_unexplored:alpha_sapling",
+    "everycomp:q/regions_unexplored/alpha_hedge",
+    "everycomp:q/regions_unexplored/alpha_leaf_carpet"
+  ],
+  "remove": []
+}

@@ -1,0 +1,10 @@
+{
+  "values": [
+    "regions_unexplored:bamboo_leaves",
+    "regions_unexplored:bamboo_log",
+    "regions_unexplored:bamboo_sapling",
+    "everycomp:q/regions_unexplored/bamboo_hedge",
+    "everycomp:q/regions_unexplored/bamboo_leaf_carpet"
+  ],
+  "remove": []
+}

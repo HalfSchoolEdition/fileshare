@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/quark/cut_soul_sandstone",
+    "stonezone:c/quark/cut_soul_sandstone_stairs",
+    "stonezone:c/quark/cut_soul_sandstone_wall",
+    "stonezone:c/quark/cut_soul_sandstone_bricks",
+    "stonezone:c/quark/cut_soul_sandstone_brick_stairs",
+    "stonezone:c/quark/cut_soul_sandstone_brick_wall",
+    "stonezone:c/quark/polished_cut_soul_sandstone",
+    "stonezone:c/quark/polished_cut_soul_sandstone_stairs",
+    "stonezone:c/quark/polished_cut_soul_sandstone_wall",
+    "stonezone:c/quark/small_soul_sandstone_bricks",
+    "stonezone:c/quark/small_soul_sandstone_brick_stairs",
+    "stonezone:c/quark/small_soul_sandstone_brick_wall",
+    "stonezone:c/quark/layered_soul_sandstone",
+    "stonezone:c/quark/soul_sandstone_pillar",
+    "quark:soul_sandstone"
+  ],
+  "remove": []
+}

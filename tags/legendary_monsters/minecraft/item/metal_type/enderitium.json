@@ -1,0 +1,27 @@
+{
+  "values": [
+    "legendary_monsters:enderitium_block",
+    "legendary_monsters:enderitium_ingot",
+    "gemsrealm:c/legendary_monsters/enderitium_casing",
+    "gemsrealm:c/legendary_monsters/enderitium_encased_shaft",
+    "gemsrealm:c/legendary_monsters/enderitium_encased_cogwheel",
+    "gemsrealm:c/legendary_monsters/enderitium_encased_large_cogwheel",
+    "gemsrealm:c/legendary_monsters/enderitium_funnel",
+    "gemsrealm:c/legendary_monsters/enderitium_door",
+    "gemsrealm:c/legendary_monsters/enderitium_ladder",
+    "gemsrealm:c/legendary_monsters/enderitium_scaffolding",
+    "gemsrealm:c/legendary_monsters/enderitium_shingles",
+    "gemsrealm:c/legendary_monsters/enderitium_shingle_slab",
+    "gemsrealm:c/legendary_monsters/enderitium_shingle_stairs",
+    "gemsrealm:c/legendary_monsters/enderitium_tiles",
+    "gemsrealm:c/legendary_monsters/enderitium_tile_slab",
+    "gemsrealm:c/legendary_monsters/enderitium_tile_stairs",
+    "gemsrealm:c/legendary_monsters/enderitium_table_cloth",
+    "gemsrealm:c/legendary_monsters/ornate_enderitium_window",
+    "gemsrealm:c/legendary_monsters/ornate_enderitium_window_pane",
+    "gemsrealm:c/legendary_monsters/enderitium_valve_handle",
+    "gemsrealm:mc/legendary_monsters/enderitium_nugget",
+    "gemsrealm:c/legendary_monsters/enderitium_sheet"
+  ],
+  "remove": []
+}

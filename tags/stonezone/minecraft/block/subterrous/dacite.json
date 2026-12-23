@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/subterrous/cut_dacite",
+    "stonezone:c/subterrous/cut_dacite_stairs",
+    "stonezone:c/subterrous/cut_dacite_wall",
+    "stonezone:c/subterrous/cut_dacite_bricks",
+    "stonezone:c/subterrous/cut_dacite_brick_stairs",
+    "stonezone:c/subterrous/cut_dacite_brick_wall",
+    "stonezone:c/subterrous/polished_cut_dacite",
+    "stonezone:c/subterrous/polished_cut_dacite_stairs",
+    "stonezone:c/subterrous/polished_cut_dacite_wall",
+    "stonezone:c/subterrous/small_dacite_bricks",
+    "stonezone:c/subterrous/small_dacite_brick_stairs",
+    "stonezone:c/subterrous/small_dacite_brick_wall",
+    "stonezone:c/subterrous/layered_dacite",
+    "stonezone:c/subterrous/dacite_pillar",
+    "subterrous:dacite"
+  ],
+  "remove": []
+}

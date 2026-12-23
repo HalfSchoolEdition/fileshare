@@ -1,0 +1,8 @@
+{
+  "values": [
+    "regions_unexplored:orange_painted_planks",
+    "regions_unexplored:orange_painted_slab",
+    "v_slab_compat:regions_unexplored/orange_painted_vertical_slab"
+  ],
+  "remove": []
+}

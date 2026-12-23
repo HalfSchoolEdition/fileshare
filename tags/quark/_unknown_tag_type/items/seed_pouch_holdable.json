@@ -1,0 +1,65 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "nyliumnasturtium:nylium_nasturtium_seeds",
+      "required": false
+    },
+    {
+      "id": "habitat:fairy_ring_mushroom",
+      "required": false
+    },
+    {
+      "id": "farmersrespite:tea_seeds",
+      "required": false
+    },
+    {
+      "id": "galosphere:bowl_lichen",
+      "required": false
+    },
+    {
+      "id": "gardens_of_the_dead:soulblight_fungus",
+      "required": false
+    },
+    {
+      "id": "undergarden:blood_mushroom",
+      "required": false
+    },
+    {
+      "id": "undergarden:ink_mushroom",
+      "required": false
+    },
+    {
+      "id": "undergarden:indigo_mushroom",
+      "required": false
+    },
+    {
+      "id": "undergarden:veil_mushroom",
+      "required": false
+    },
+    {
+      "id": "netherexp:cerebrage_seeds",
+      "required": false
+    },
+    {
+      "id": "deep_aether:squash_seeds",
+      "required": false
+    },
+    {
+      "id": "deep_aether:golden_grass_seeds",
+      "required": false
+    },
+    {
+      "id": "more_critters:blossombush_seed",
+      "required": false
+    },
+    {
+      "id": "species:alphacene_mushroom",
+      "required": false
+    },
+    {
+      "id": "infernalexp:luminous_fungus",
+      "required": false
+    }
+  ]
+}

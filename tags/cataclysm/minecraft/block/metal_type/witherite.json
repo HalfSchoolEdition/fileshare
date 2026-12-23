@@ -1,0 +1,25 @@
+{
+  "values": [
+    "cataclysm:witherite_block",
+    "gemsrealm:c/cataclysm/witherite_casing",
+    "gemsrealm:c/cataclysm/witherite_encased_shaft",
+    "gemsrealm:c/cataclysm/witherite_encased_cogwheel",
+    "gemsrealm:c/cataclysm/witherite_encased_large_cogwheel",
+    "gemsrealm:c/cataclysm/witherite_funnel",
+    "gemsrealm:c/cataclysm/witherite_belt_funnel",
+    "gemsrealm:c/cataclysm/witherite_door",
+    "gemsrealm:c/cataclysm/witherite_ladder",
+    "gemsrealm:c/cataclysm/witherite_scaffolding",
+    "gemsrealm:c/cataclysm/witherite_shingles",
+    "gemsrealm:c/cataclysm/witherite_shingle_slab",
+    "gemsrealm:c/cataclysm/witherite_shingle_stairs",
+    "gemsrealm:c/cataclysm/witherite_tiles",
+    "gemsrealm:c/cataclysm/witherite_tile_slab",
+    "gemsrealm:c/cataclysm/witherite_tile_stairs",
+    "gemsrealm:c/cataclysm/witherite_table_cloth",
+    "gemsrealm:c/cataclysm/ornate_witherite_window",
+    "gemsrealm:c/cataclysm/ornate_witherite_window_pane",
+    "gemsrealm:c/cataclysm/witherite_valve_handle"
+  ],
+  "remove": []
+}

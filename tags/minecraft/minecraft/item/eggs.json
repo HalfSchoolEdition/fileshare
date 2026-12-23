@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "naturalist:duck_egg",
+    "naturalist:ostrich_egg",
+    "naturalist:alligator_egg",
+    "naturalist:tortoise_egg",
+    "minecraft:egg"
+  ]
+}

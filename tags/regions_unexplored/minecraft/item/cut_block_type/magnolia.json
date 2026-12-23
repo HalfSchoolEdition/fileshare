@@ -1,0 +1,8 @@
+{
+  "values": [
+    "regions_unexplored:magnolia_planks",
+    "regions_unexplored:magnolia_slab",
+    "v_slab_compat:regions_unexplored/magnolia_vertical_slab"
+  ],
+  "remove": []
+}

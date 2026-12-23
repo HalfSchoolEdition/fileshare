@@ -1,0 +1,27 @@
+{
+  "values": [
+    "cataclysm:enderite_block",
+    "cataclysm:enderite_ingot",
+    "gemsrealm:c/cataclysm/enderite_casing",
+    "gemsrealm:c/cataclysm/enderite_encased_shaft",
+    "gemsrealm:c/cataclysm/enderite_encased_cogwheel",
+    "gemsrealm:c/cataclysm/enderite_encased_large_cogwheel",
+    "gemsrealm:c/cataclysm/enderite_funnel",
+    "gemsrealm:c/cataclysm/enderite_door",
+    "gemsrealm:c/cataclysm/enderite_ladder",
+    "gemsrealm:c/cataclysm/enderite_scaffolding",
+    "gemsrealm:c/cataclysm/enderite_shingles",
+    "gemsrealm:c/cataclysm/enderite_shingle_slab",
+    "gemsrealm:c/cataclysm/enderite_shingle_stairs",
+    "gemsrealm:c/cataclysm/enderite_tiles",
+    "gemsrealm:c/cataclysm/enderite_tile_slab",
+    "gemsrealm:c/cataclysm/enderite_tile_stairs",
+    "gemsrealm:c/cataclysm/enderite_table_cloth",
+    "gemsrealm:c/cataclysm/ornate_enderite_window",
+    "gemsrealm:c/cataclysm/ornate_enderite_window_pane",
+    "gemsrealm:c/cataclysm/enderite_valve_handle",
+    "gemsrealm:mc/cataclysm/enderite_nugget",
+    "gemsrealm:c/cataclysm/enderite_sheet"
+  ],
+  "remove": []
+}

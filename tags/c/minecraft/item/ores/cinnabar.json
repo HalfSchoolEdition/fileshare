@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:basalt_techreborn_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:blackstone_techreborn_cinnabar_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:twigs_bloodstone_techreborn_cinnabar_ore",
+      "required": false
+    }
+  ]
+}

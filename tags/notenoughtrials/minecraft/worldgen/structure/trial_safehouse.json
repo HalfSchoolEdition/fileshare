@@ -1,0 +1,14 @@
+{
+  "values": [
+    "notenoughtrials:trial_safehouse",
+    "notenoughtrials:trial_safehouse_nether",
+    {
+      "id": "notenoughtrials:trial_safehouse_tf",
+      "required": false
+    },
+    {
+      "id": "notenoughtrials:trial_safehouse_aether",
+      "required": false
+    }
+  ]
+}

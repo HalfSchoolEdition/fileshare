@@ -1,0 +1,25 @@
+{
+  "values": [
+    "cataclysm:ancient_metal_block",
+    "gemsrealm:c/cataclysm/ancient_metal_casing",
+    "gemsrealm:c/cataclysm/ancient_metal_encased_shaft",
+    "gemsrealm:c/cataclysm/ancient_metal_encased_cogwheel",
+    "gemsrealm:c/cataclysm/ancient_metal_encased_large_cogwheel",
+    "gemsrealm:c/cataclysm/ancient_metal_funnel",
+    "gemsrealm:c/cataclysm/ancient_metal_belt_funnel",
+    "gemsrealm:c/cataclysm/ancient_metal_door",
+    "gemsrealm:c/cataclysm/ancient_metal_ladder",
+    "gemsrealm:c/cataclysm/ancient_metal_scaffolding",
+    "gemsrealm:c/cataclysm/ancient_metal_shingles",
+    "gemsrealm:c/cataclysm/ancient_metal_shingle_slab",
+    "gemsrealm:c/cataclysm/ancient_metal_shingle_stairs",
+    "gemsrealm:c/cataclysm/ancient_metal_tiles",
+    "gemsrealm:c/cataclysm/ancient_metal_tile_slab",
+    "gemsrealm:c/cataclysm/ancient_metal_tile_stairs",
+    "gemsrealm:c/cataclysm/ancient_metal_table_cloth",
+    "gemsrealm:c/cataclysm/ornate_ancient_metal_window",
+    "gemsrealm:c/cataclysm/ornate_ancient_metal_window_pane",
+    "gemsrealm:c/cataclysm/ancient_metal_valve_handle"
+  ],
+  "remove": []
+}

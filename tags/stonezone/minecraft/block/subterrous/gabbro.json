@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/subterrous/cut_gabbro",
+    "stonezone:c/subterrous/cut_gabbro_stairs",
+    "stonezone:c/subterrous/cut_gabbro_wall",
+    "stonezone:c/subterrous/cut_gabbro_bricks",
+    "stonezone:c/subterrous/cut_gabbro_brick_stairs",
+    "stonezone:c/subterrous/cut_gabbro_brick_wall",
+    "stonezone:c/subterrous/polished_cut_gabbro",
+    "stonezone:c/subterrous/polished_cut_gabbro_stairs",
+    "stonezone:c/subterrous/polished_cut_gabbro_wall",
+    "stonezone:c/subterrous/small_gabbro_bricks",
+    "stonezone:c/subterrous/small_gabbro_brick_stairs",
+    "stonezone:c/subterrous/small_gabbro_brick_wall",
+    "stonezone:c/subterrous/layered_gabbro",
+    "stonezone:c/subterrous/gabbro_pillar",
+    "subterrous:gabbro"
+  ],
+  "remove": []
+}

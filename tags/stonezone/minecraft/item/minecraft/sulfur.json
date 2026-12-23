@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/minecraft/cut_sulfur",
+    "stonezone:c/minecraft/cut_sulfur_stairs",
+    "stonezone:c/minecraft/cut_sulfur_wall",
+    "stonezone:c/minecraft/cut_sulfur_bricks",
+    "stonezone:c/minecraft/cut_sulfur_brick_stairs",
+    "stonezone:c/minecraft/cut_sulfur_brick_wall",
+    "stonezone:c/minecraft/polished_cut_sulfur",
+    "stonezone:c/minecraft/polished_cut_sulfur_stairs",
+    "stonezone:c/minecraft/polished_cut_sulfur_wall",
+    "stonezone:c/minecraft/small_sulfur_bricks",
+    "stonezone:c/minecraft/small_sulfur_brick_stairs",
+    "stonezone:c/minecraft/small_sulfur_brick_wall",
+    "stonezone:c/minecraft/layered_sulfur",
+    "stonezone:c/minecraft/sulfur_pillar",
+    "minecraft:sulfur"
+  ],
+  "remove": []
+}

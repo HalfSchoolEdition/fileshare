@@ -1,0 +1,30 @@
+{
+  "values": [
+    "stonezone:c/minecraft/resin_door",
+    "stonezone:c/quark/permafrost_door",
+    "stonezone:c/subterrous/marlstone_door",
+    "stonezone:c/subterrous/shale_door",
+    "stonezone:c/darkerdepths/darkslate_door",
+    "stonezone:c/darkerdepths/duskrock_door",
+    "stonezone:c/creaturefeature/solar_door",
+    "stonezone:c/the_beyond/pearl_door",
+    "stonezone:c/quark/limestone_door",
+    "stonezone:c/subterrous/gabbro_door",
+    "stonezone:c/quark/soul_sandstone_door",
+    "stonezone:c/minecraft/sulfur_door",
+    "stonezone:c/regions_unexplored/chalk_door",
+    "stonezone:c/quark/myalite_door",
+    "stonezone:c/naturalist/shellstone_door",
+    "stonezone:c/creaturefeature/carapace_door",
+    "stonezone:c/quark/jasper_door",
+    "stonezone:c/minecraft/cinnabar_door",
+    "stonezone:c/quark/shale_door",
+    "stonezone:c/regions_unexplored/argillite_door",
+    "stonezone:c/darkerdepths/grimestone_door",
+    "stonezone:c/subterrous/dacite_door",
+    "stonezone:c/legendary_monsters/cloud_door",
+    "stonezone:c/darkerdepths/aridrock_door",
+    "stonezone:c/legendary_monsters/enderstone_door"
+  ],
+  "remove": []
+}

@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "seamlessores:tuff_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:dripstone_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_limestone_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:create_veridium_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:born_in_chaos_v1_black_argillite_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_limestone_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:quark_shale_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:regions_unexplored_argillite_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:spawn_reefstone_malum_brilliant_ore",
+      "required": false
+    },
+    {
+      "id": "seamlessores:darkerdepths_grimestone_malum_brilliant_ore",
+      "required": false
+    }
+  ]
+}

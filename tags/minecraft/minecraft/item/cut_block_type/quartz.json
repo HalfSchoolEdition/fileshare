@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:quartz_block",
+    "minecraft:quartz_slab",
+    "quark:quartz_vertical_slab"
+  ],
+  "remove": []
+}

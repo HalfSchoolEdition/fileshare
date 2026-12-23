@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:pale_oak_planks",
+    "minecraft:pale_oak_slab",
+    "v_slab_compat:pale_oak_vertical_slab"
+  ],
+  "remove": []
+}

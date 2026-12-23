@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:netherite_block",
+    "minecraft:netherite_ingot",
+    "gemsrealm:mc/minecraft/netherite_nugget"
+  ],
+  "remove": []
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/darkerdepths/cut_grimestone",
+    "stonezone:c/darkerdepths/cut_grimestone_stairs",
+    "stonezone:c/darkerdepths/cut_grimestone_wall",
+    "stonezone:c/darkerdepths/cut_grimestone_bricks",
+    "stonezone:c/darkerdepths/cut_grimestone_brick_stairs",
+    "stonezone:c/darkerdepths/cut_grimestone_brick_wall",
+    "stonezone:c/darkerdepths/polished_cut_grimestone",
+    "stonezone:c/darkerdepths/polished_cut_grimestone_stairs",
+    "stonezone:c/darkerdepths/polished_cut_grimestone_wall",
+    "stonezone:c/darkerdepths/small_grimestone_bricks",
+    "stonezone:c/darkerdepths/small_grimestone_brick_stairs",
+    "stonezone:c/darkerdepths/small_grimestone_brick_wall",
+    "stonezone:c/darkerdepths/layered_grimestone",
+    "stonezone:c/darkerdepths/grimestone_pillar",
+    "darkerdepths:grimestone"
+  ],
+  "remove": []
+}

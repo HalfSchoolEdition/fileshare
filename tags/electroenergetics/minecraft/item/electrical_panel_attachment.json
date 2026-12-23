@@ -1,0 +1,21 @@
+{
+  "values": [
+    "electroenergetics:ammeter",
+    "electroenergetics:voltmeter",
+    "electroenergetics:energy_meter",
+    "electroenergetics:tri_polar_energy_meter",
+    "electroenergetics:cut_off_switch",
+    "electroenergetics:emergency_stop_button",
+    "electroenergetics:momentary_switch",
+    "electroenergetics:indicator_bulb",
+    "electroenergetics:miniature_circuit_breaker",
+
+    "create:analog_lever",
+    "create:turntable",
+
+    { "id": "simulated:altitude_sensor", "required": false },
+    { "id": "simulated:velocity_sensor", "required": false },
+    "electroenergetics:synchroscope",
+    "electroenergetics:frequency_meter"
+  ]
+}

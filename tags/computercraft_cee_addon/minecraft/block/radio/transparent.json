@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:glass",
+    "minecraft:tinted_glass",
+    "minecraft:glass_pane",
+    {
+      "id": "#c:glass_blocks",
+      "required": false
+    },
+    {
+      "id": "#c:glass_panes",
+      "required": false
+    },
+    "minecraft:ice",
+    "minecraft:packed_ice",
+    "minecraft:blue_ice",
+    "minecraft:frosted_ice",
+    "#minecraft:leaves"
+  ]
+}

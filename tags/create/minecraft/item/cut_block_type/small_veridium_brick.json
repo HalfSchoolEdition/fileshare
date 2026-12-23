@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create:small_veridium_bricks",
+    "create:small_veridium_brick_slab",
+    "v_slab_compat:create/small_veridium_brick_vertical_slab"
+  ],
+  "remove": []
+}

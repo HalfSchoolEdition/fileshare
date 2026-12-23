@@ -1,0 +1,20 @@
+{
+  "values": [
+    "stonezone:c/quark/cut_myalite",
+    "stonezone:c/quark/cut_myalite_stairs",
+    "stonezone:c/quark/cut_myalite_wall",
+    "stonezone:c/quark/cut_myalite_bricks",
+    "stonezone:c/quark/cut_myalite_brick_stairs",
+    "stonezone:c/quark/cut_myalite_brick_wall",
+    "stonezone:c/quark/polished_cut_myalite",
+    "stonezone:c/quark/polished_cut_myalite_stairs",
+    "stonezone:c/quark/polished_cut_myalite_wall",
+    "stonezone:c/quark/small_myalite_bricks",
+    "stonezone:c/quark/small_myalite_brick_stairs",
+    "stonezone:c/quark/small_myalite_brick_wall",
+    "stonezone:c/quark/layered_myalite",
+    "stonezone:c/quark/myalite_pillar",
+    "quark:myalite"
+  ],
+  "remove": []
+}

@@ -1,0 +1,8 @@
+{
+  "values": [
+    "caverns_and_chasms:wolfram_bricks",
+    "caverns_and_chasms:wolfram_brick_slab",
+    "v_slab_compat:caverns_and_chasms/wolfram_brick_vertical_slab"
+  ],
+  "remove": []
+}

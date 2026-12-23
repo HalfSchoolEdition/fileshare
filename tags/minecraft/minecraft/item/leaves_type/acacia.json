@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft:acacia_leaves",
+    "minecraft:acacia_log",
+    "minecraft:acacia_sapling",
+    "quark:acacia_hedge",
+    "quark:acacia_leaf_carpet",
+    "regions_unexplored:acacia_shrub"
+  ],
+  "remove": []
+}

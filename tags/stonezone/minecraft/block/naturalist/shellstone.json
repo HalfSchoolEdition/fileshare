@@ -1,0 +1,20 @@
+{
+  "values": [
+    "naturalist:cut_shellstone",
+    "naturalist:cut_shellstone_stairs",
+    "naturalist:cut_shellstone_wall",
+    "stonezone:c/naturalist/cut_shellstone_bricks",
+    "stonezone:c/naturalist/cut_shellstone_brick_stairs",
+    "stonezone:c/naturalist/cut_shellstone_brick_wall",
+    "stonezone:c/naturalist/polished_cut_shellstone",
+    "stonezone:c/naturalist/polished_cut_shellstone_stairs",
+    "stonezone:c/naturalist/polished_cut_shellstone_wall",
+    "stonezone:c/naturalist/small_shellstone_bricks",
+    "stonezone:c/naturalist/small_shellstone_brick_stairs",
+    "stonezone:c/naturalist/small_shellstone_brick_wall",
+    "stonezone:c/naturalist/layered_shellstone",
+    "stonezone:c/naturalist/shellstone_pillar",
+    "naturalist:shellstone"
+  ],
+  "remove": []
+}
